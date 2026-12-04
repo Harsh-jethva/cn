@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-10-19T12:20:22.840520+00:00",
+  "phase": "2B: Official CHARUSAT Source Acquisition & Profiling",
+  "aoi": {
+    "west": 72.815,
+    "south": 22.596,
+    "east": 72.826,
+    "north": 22.607
+  },
+  "sources_catalog": [
+    {
+      "id": "official_campus_map_2024",
+      "title": "Official CHARUSAT University Campus & Healthcare Campus Map",
+      "file_name": "charusat_official_campus_map.jpg",
+      "relative_path": "raw/official/campus-map/charusat_official_campus_map.jpg",
+      "file_size_bytes": 164153,
+      "sha256": "eebcfd2bd1517dbbb5271ac484969ce060b90fb2cfb9f9c0edbea0119a603d9a",
+      "source_authority": "AUTHORITATIVE",
+      "source_type": "Official Web Graphic / Vector-Raster Portal Asset",
+      "source_url": "https://www.charusat.ac.in/_next/static/media/charusat-map.581645ae.jpg",
+      "publisher": "Charotar University of Science and Technology (CHARUSAT)",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 1000,
+        "height_px": 642
+      },
+      "color_mode": "CMYK",
+      "geographic_content": {
+        "campus_map": true,
+        "master_site_plan": false,
+        "named_buildings": true,
+        "entrances_gates": true,
+        "pedestrian_paths": true,
+        "roads": true,
+        "campus_boundaries": true,
+        "scale_present": false,
+        "coordinate_system": null,
+        "north_arrow": false,
+        "explicit_dimensions": false
+      },
+      "key_features_identified": [
+        "Division into Technology Zone (West) and Healthcare Campus (East)",
+        "Central Administrative Building",
+        "Indukaka Ipcowala Institute of Management (IIIM)",
+        "Chandubhai S Patel Institute of Technology (CSPIT)",
+        "Ramanbhai Patel College of Pharmacy (RPCP)",
+        "P D Patel Institute of Applied Sciences (PDPIAS)",
+        "Smt Chandaben Mohanbhai Patel Institute of Computer Applications (CMPICA)",
+        "Hostel Complex: JCP Girls Hostel, Kalsons Kashiba Girls Hostel, Girls Hostel 3",
+        "Charotar Institute of Nursing (MTIN)",
+        "Ashok & Rita Patel Institute of Physiotherapy (ARIP)",
+        "Charusat Hospital (Proposed 450-bed / 150-bed Phase 1)",
+        "Main Entry Gate along Changa-Vadtal Road",
+        "Connecting Ramol Road corridor",
+        "Sports Complex oval & Lakefront Development Zone",
+        "Hari Om Food Plaza & Workshop"
+      ],
+      "limitations": [
+        "Stylized/schematic projection without WGS84 coordinates",
+        "Lacks graphic scale bar or numerical scale",
+        "No individual door entrance nodes"
+      ]
+    },
+    {
+      "id": "official_green_audit_report_2021",
+      "title": "CHARUSAT Green Audit Report (NAAC Institutional Criterion VII 7.1.6)",
+      "file_name": "Green_Audit_Report.pdf",
+      "relative_path": "raw/official/master-plan/Green_Audit_Report.pdf",
+      "file_size_bytes": 10448759,
+      "sha256": "3839918bf098094491b4ce506ed59f234f243ceb347a3683bd66ff86d35d0bc1",
+      "source_authority": "AUTHORITATIVE",
+      "source_type": "Institutional Governance & Environmental Audit Report (PDF)",
+      "source_url": "https://charusat.ac.in/documents/pdfs/data/7/7-1-6/Green_Audit_Report.pdf",
+      "publisher": "CHARUSAT Green Audit Committee / Internal Quality Assurance Cell (IQAC)",
+      "publication_year": 2021,
+      "page_count": 70,
+      "pdf_metadata": {
+        "Author": "f1cmpica-1",
+        "Creator": "Microsoft\u00ae Word 2016",
+        "CreationDate": "D:20210630131440+05'30'",
+        "ModDate": "D:20210630131440+05'30'",
+        "Producer": "Microsoft\u00ae Word 2016"
+      },
+      "geographic_content": {
+        "campus_map": true,
+        "master_site_plan": true,
+        "named_buildings": true,
+        "entrances_gates": true,
+        "pedestrian_paths": true,
+        "roads": true,
+        "campus_boundaries": true,
+        "scale_present": true,
+        "coordinate_system": null,
+        "north_arrow": true,
+        "explicit_dimensions": true
+      },
+      "key_sections": {
+        "Annexure-V (Pages 28-30)": "Built-up Area & Campus Land Allocation Schedule: 73 detailed ground-floor sq. meter listings",
+        "Annexure-II / Fig 11 (Page 31)": "Master Plan CAD drawing by HCP Design and Project Management Pvt Ltd (Scale 1:1700)",
+        "Fig 5 (Page 22)": "Technology Zone Site Plan showing soak pits, utilities, access roads, and building footprints",
+        "Fig 12 (Page 36)": "Aerial Green Belt view of campus"
+      },
+      "land_allocation_summary": {
+        "total_campus_land_acres": 120,
+        "total_campus_land_sq_meters": 485623,
+        "total_builtup_sq_meters": 140936.53,
+        "campus_roads_sq_meters": 17235,
+        "campus_lake_surface_sq_meters": 12140.6,
+        "campus_lake_depth_meters": 2.5,
+        "main_sports_ground_sq_meters": 21978,
+        "main_entrance_gate_area_sq_meters": 77
+      },
+      "limitations": [
+        "Compiled in multi-page PDF document",
+        "Tabular built-up schedule lacks coordinates for individual polygon vertices"
+      ]
+    },
+    {
+      "id": "hcp_master_plan_cad_2011",
+      "title": "Master Plan: Technology & Healthcare Zones, CHARUSAT Campus, Changa",
+      "file_name": "charusat_site_plan_page31_Image181.jpg",
+      "relative_path": "raw/official/site-plan/charusat_site_plan_page31_Image181.jpg",
+      "file_size_bytes": 317796,
+      "sha256": "e6d474b5f57f28a43bb85089d03e8eb7c0cbb139fc743e119cb8778a89b6771b",
+      "source_authority": "AUTHORITATIVE",
+      "source_type": "Architectural Master Plan CAD Drawing (Raster Extraction)",
+      "source_origin": "Extracted from Green_Audit_Report.pdf (Page 31, Fig 11 / Annexure II)",
+      "publisher": "HCP Design and Project Management Pvt Ltd ('Paritosh', Usmanpura, Ahmedabad)",
+      "date": "December 2011",
+      "scale": "1:1700",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 1264,
+        "height_px": 1794
+      },
+      "color_mode": "RGB",
+      "geographic_content": {
+        "campus_map": true,
+        "master_site_plan": true,
+        "named_buildings": true,
+        "entrances_gates": true,
+        "pedestrian_paths": true,
+        "roads": true,
+        "campus_boundaries": true,
+        "scale_present": true,
+        "coordinate_system": null,
+        "north_arrow": true,
+        "explicit_dimensions": true
+      },
+      "key_features_identified": [
+        "Drawn to engineering architectural scale 1:1700",
+        "Explicit true North arrow indicator",
+        "Precise polygon geometry for all institute wings and courtyards",
+        "Internal radial pedestrian paths and central promenade ('CENTRAL VISTA')",
+        "Explicit road width labels: 15m wide road, 10m wide road, 8m wide road",
+        "Information & Security kiosk, Utility Entrance, Bus Bay, Passenger Disembark Area",
+        "Circular sports ground, stormwater catchment lakes, thick grove buffers"
+      ],
+      "limitations": [
+        "Does not contain embedded WGS84 geographic coordinates (requires affine GCP georeferencing)",
+        "Master plan reflects 2011 baseline design; subsequent extensions require reconciliation with modern OSM/Overture footprints",
+        "Specific entrance door leaves/latches are not shown as isolated vector points"
+      ]
+    },
+    {
+      "id": "charusat_utilities_site_plan",
+      "title": "Site Plan of CHARUSAT Mentioning Soak Pits, Sampling Points & Road Network",
+      "file_name": "charusat_utilities_soakpits_plan_page22.jpg",
+      "relative_path": "raw/official/other/charusat_utilities_soakpits_plan_page22.jpg",
+      "file_size_bytes": 188669,
+      "sha256": "dcc2431e9191ed41447b76715fdc4631d609fdec79e25c98890e5f2f752bf412",
+      "source_authority": "AUTHORITATIVE",
+      "source_type": "Infrastructure Utility & Facilities Site Plan (Raster Extraction)",
+      "source_origin": "Extracted from Green_Audit_Report.pdf (Page 22, Fig 5)",
+      "publisher": "CHARUSAT Campus Civil & Infrastructure Maintenance Department",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 1237,
+        "height_px": 1533
+      },
+      "color_mode": "RGB",
+      "geographic_content": {
+        "campus_map": true,
+        "master_site_plan": true,
+        "named_buildings": true,
+        "entrances_gates": true,
+        "pedestrian_paths": false,
+        "roads": true,
+        "campus_boundaries": true,
+        "scale_present": false,
+        "coordinate_system": null,
+        "north_arrow": false,
+        "explicit_dimensions": false
+      },
+      "key_features_identified": [
+        "Detailed vehicular spine road from Main Gate to Central Roundabout",
+        "Northern loop road servicing hostels and wastewater treatment",
+        "Accurate ground footprint outlines for all Technology Zone buildings",
+        "Solid waste disposal locations and 34 soak pit infrastructure positions"
+      ],
+      "limitations": [
+        "Greyscale scan without explicit numeric scale bar",
+        "Restricted to Technology Zone (Healthcare Zone omitted)"
+      ]
+    }
+  ],
+  "evaluation_answers": {
+    "q1_sources_found": [
+      "Official CHARUSAT University Campus Map (Web asset, charusat.ac.in)",
+      "CHARUSAT Green Audit Report PDF (NAAC Institutional Record, charusat.ac.in)",
+      "HCP Architectural Master Plan CAD Drawing (Dec 2011, 1:1700 scale, from Green Audit Report)",
+      "CHARUSAT Technology Zone Utility & Road Infrastructure Site Plan (from Green Audit Report)"
+    ],
+    "q2_downloadable": "YES. All identified sources are publicly available on charusat.ac.in and have been downloaded to tools/charusat-gis/raw/official/ without authentication barriers.",
+    "q3_campus_maps": "Official Campus Map (charusat_official_campus_map.jpg) and Green Audit Report (Green_Audit_Report.pdf, pages 22, 31, 36).",
+    "q4_master_site_plans": "HCP Master Plan Drawing (charusat_site_plan_page31_Image181.jpg, 1:1700) and Technology Zone Utility Site Plan (charusat_utilities_soakpits_plan_page22.jpg).",
+    "q5_named_buildings": "YES. Both the Official Campus Map and Green Audit Report Annexure-V name all buildings (EE/EC Building-1, DEPSTAR Building-2, ME/CL Building-3, RPCP, PDPIAS, IIIM, CMPICA, ARIP, MTIN, Central Admin, Hostels 1-4, Canteen, etc.).",
+    "q6_entrances_gates": "Campus perimeter gates are clearly documented ('MAIN ENTRY / MAIN GATE (E.C.C)', 'UTILITY ENTRANCE'). Individual building entrance door leaves are NOT designated as discrete coordinate points.",
+    "q7_pedestrian_paths": "The HCP Master Plan (1:1700) clearly depicts internal radial pedestrian pathways, courtyards, and the central promenade ('CENTRAL VISTA').",
+    "q8_roads": "YES. Both internal road alignments and surrounding public roads (Changa-Vadtal Road, Ramol Road, internal 15m/10m/8m wide roads) are documented with exact widths and aggregate surface area (17,235 sq. m.).",
+    "q9_campus_boundaries": "YES. The complete 120-acre (485,623 sq. m.) perimeter boundary is clearly demarcated in the HCP Master Plan and Green Audit Report schedule.",
+    "q10_scale_georeferencing": {
+      "scale": "Master Plan provides explicit architectural scale of 1:1700.",
+      "north_arrow": "Master Plan provides explicit true North orientation arrow.",
+      "dimensions": "Master Plan specifies road widths (15m, 10m, 8m); Annexure-V specifies square meter built-up areas for 73 structures.",
+      "coordinate_system": "NONE. No WGS84 or projected grid coordinates are embedded in official drawings. Georeferencing requires affine control-point alignment."
+    },
+    "q11_strongest_reference_building_identity": "Combined Green Audit Report Annexure-V Schedule (Pages 28-30) and Official Campus Map (charusat_official_campus_map.jpg). Annexure-V gives institutional legal naming, building numbering, and square meter footprints; the campus map provides definitive spatial placement and institute associations.",
+    "q12_strongest_reference_campus_geometry": "HCP Architectural Master Plan (charusat_site_plan_page31_Image181.jpg) at scale 1:1700 with North arrow, precise building block polygon geometries, radial paths, and road widths.",
+    "q13_missing_information": [
+      "1. Direct WGS84 coordinates on CAD drawings (requires 2D Helmert/Affine georeferencing via GCPs).",
+      "2. Discrete building entrance door locations (leaf doors/accessible portals).",
+      "3. Indoor floor plans, room numbering, and multi-level vertical routing.",
+      "4. As-built changes between 2011 CAD baseline and current 2024 campus construction.",
+      "5. Walkway surface materials and physical wheelchair accessibility attributes."
+    ]
+  },
+  "source_authority_hierarchy": [
+    {
+      "tier": "AUTHORITATIVE",
+      "description": "Official CHARUSAT University published documentation and CAD drawings",
+      "sources": [
+        "Official Campus Map (charusat.ac.in)",
+        "Green Audit Report & Annexure-V Built-up Schedule",
+        "HCP Architectural Master Plan (1:1700)"
+      ],
+      "role": "Ground truth for canonical naming, building IDs, property boundaries, and design geometry."
+    },
+    {
+      "tier": "SECONDARY",
+      "description": "Crowdsourced and open geographic datasets",
+      "sources": [
+        "OpenStreetMap (charusat_raw.osm, roads, pedestrian_paths, pois, entrances)",
+        "Overture Maps (buildings.geojson, transport_segments.geojson, transport_connectors.geojson)"
+      ],
+      "role": "Real-world WGS84 coordinate anchor points, physical road/path centerlines, and global spatial alignments."
+    },
+    {
+      "tier": "DERIVED",
+      "description": "Reconciled GIS layers produced in subsequent phases",
+      "sources": [
+        "Phase 2C Georeferenced Canonical Buildings Layer",
+        "Phase 2C Reconciled Pedestrian & Road Graph"
+      ],
+      "role": "Fused navigation model combining authoritative names/shapes with secondary spatial coordinates."
+    }
+  ],
+  "recommended_reconciliation_source": {
+    "source_id": "hcp_master_plan_cad_2011",
+    "file": "charusat_site_plan_page31_Image181.jpg",
+    "paired_metadata_source": "official_green_audit_report_2021 (Annexure-V)",
+    "rationale": "The HCP Master Plan is drawn to a true engineering scale (1:1700) with a North arrow and explicit road widths, providing unmatched polygon fidelity for building footprints and walkway corridors. When paired with Annexure-V's 73-item built-up area schedule, it provides 100% authoritative naming and geometric truth."
+  }
+}

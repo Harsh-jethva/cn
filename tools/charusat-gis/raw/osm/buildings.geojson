@@ -1,0 +1,651 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2026-10-19T12:04:43.341912+00:00",
+    "source": "OpenStreetMap API 0.6 /map endpoint",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    },
+    "feature_count": 12
+  },
+  "features": [
+    {
+      "id": "osm/way/1340574598",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.817776,
+              22.6033869
+            ],
+            [
+              72.8183404,
+              22.6027433
+            ],
+            [
+              72.8188605,
+              22.6030906
+            ],
+            [
+              72.8185436,
+              22.6034236
+            ],
+            [
+              72.8182187,
+              22.6037649
+            ],
+            [
+              72.817776,
+              22.6033869
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574598,
+        "element_type": "way",
+        "name": "CMPICA",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "CMPICA"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574599",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8191278,
+              22.6019139
+            ],
+            [
+              72.8194707,
+              22.6014182
+            ],
+            [
+              72.8197026,
+              22.6010828
+            ],
+            [
+              72.8202016,
+              22.6013632
+            ],
+            [
+              72.8196104,
+              22.6022093
+            ],
+            [
+              72.8191278,
+              22.6019139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574599,
+        "element_type": "way",
+        "name": "PDPIAS",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "PDPIAS"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574600",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8199107,
+              22.600895
+            ],
+            [
+              72.8200971,
+              22.6006418
+            ],
+            [
+              72.8201126,
+              22.6006206
+            ],
+            [
+              72.8201372,
+              22.6005873
+            ],
+            [
+              72.8201592,
+              22.6005573
+            ],
+            [
+              72.820206,
+              22.6004937
+            ],
+            [
+              72.8203947,
+              22.6002374
+            ],
+            [
+              72.820944,
+              22.6006038
+            ],
+            [
+              72.8204328,
+              22.6012163
+            ],
+            [
+              72.8199107,
+              22.600895
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574600,
+        "element_type": "way",
+        "name": "DEPSTAR",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "DEPSTAR"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574601",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.820519,
+              22.6002103
+            ],
+            [
+              72.8209255,
+              22.600496
+            ],
+            [
+              72.8214325,
+              22.5997628
+            ],
+            [
+              72.8209963,
+              22.5995012
+            ],
+            [
+              72.8208342,
+              22.599742
+            ],
+            [
+              72.8207412,
+              22.5998801
+            ],
+            [
+              72.820519,
+              22.6002103
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574601,
+        "element_type": "way",
+        "name": "IIIM",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "IIIM"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574602",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8189193,
+              22.5994527
+            ],
+            [
+              72.8194232,
+              22.5986441
+            ],
+            [
+              72.8201831,
+              22.5989801
+            ],
+            [
+              72.8199514,
+              22.5993709
+            ],
+            [
+              72.8198944,
+              22.599467
+            ],
+            [
+              72.8196992,
+              22.5997961
+            ],
+            [
+              72.8189193,
+              22.5994527
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574602,
+        "element_type": "way",
+        "name": "RPCP",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "RPCP"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574603",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8193113,
+              22.6004829
+            ],
+            [
+              72.8193954,
+              22.6003692
+            ],
+            [
+              72.8194486,
+              22.6002972
+            ],
+            [
+              72.8195628,
+              22.6001427
+            ],
+            [
+              72.8197072,
+              22.5999475
+            ],
+            [
+              72.8188433,
+              22.5994823
+            ],
+            [
+              72.8188143,
+              22.5995285
+            ],
+            [
+              72.8185114,
+              22.6000103
+            ],
+            [
+              72.8193113,
+              22.6004829
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574603,
+        "element_type": "way",
+        "name": "CSPIT",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "CSPIT"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574604",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8178794,
+              22.599881
+            ],
+            [
+              72.8184394,
+              22.5990059
+            ],
+            [
+              72.8177275,
+              22.598681
+            ],
+            [
+              72.8173315,
+              22.5992644
+            ],
+            [
+              72.8175275,
+              22.5996632
+            ],
+            [
+              72.8178794,
+              22.599881
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574604,
+        "element_type": "way",
+        "name": "CSPIT",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "CSPIT"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574605",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8180624,
+              22.6020817
+            ],
+            [
+              72.8187345,
+              22.6022133
+            ],
+            [
+              72.8189483,
+              22.6019595
+            ],
+            [
+              72.8189432,
+              22.6014941
+            ],
+            [
+              72.81932,
+              22.6010523
+            ],
+            [
+              72.8190807,
+              22.6007937
+            ],
+            [
+              72.8183679,
+              22.6003189
+            ],
+            [
+              72.8180064,
+              22.6008924
+            ],
+            [
+              72.8180522,
+              22.6012215
+            ],
+            [
+              72.8180471,
+              22.6013672
+            ],
+            [
+              72.817874,
+              22.601574
+            ],
+            [
+              72.8178332,
+              22.6018608
+            ],
+            [
+              72.8180624,
+              22.6020817
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574605,
+        "element_type": "way",
+        "name": "GIRLS HOSTEL",
+        "building": "yes",
+        "tags": {
+          "building": "yes",
+          "name": "GIRLS HOSTEL",
+          "tourism": "hostel"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574606",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8196286,
+              22.6034305
+            ],
+            [
+              72.8198423,
+              22.6035816
+            ],
+            [
+              72.8205332,
+              22.6028345
+            ],
+            [
+              72.820306,
+              22.6026667
+            ],
+            [
+              72.8196286,
+              22.6034305
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574606,
+        "element_type": "way",
+        "name": "ARIP",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "ARIP"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574607",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8202923,
+              22.6038921
+            ],
+            [
+              72.8204923,
+              22.6040432
+            ],
+            [
+              72.821106,
+              22.6033549
+            ],
+            [
+              72.820915,
+              22.603206
+            ],
+            [
+              72.8205499,
+              22.6035975
+            ],
+            [
+              72.8202923,
+              22.6038921
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574607,
+        "element_type": "way",
+        "name": "NURSING",
+        "building": "college",
+        "tags": {
+          "building": "college",
+          "name": "NURSING"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1534840621",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8222053,
+              22.597017
+            ],
+            [
+              72.8223974,
+              22.5965079
+            ],
+            [
+              72.8226281,
+              22.5965821
+            ],
+            [
+              72.8224359,
+              22.5970912
+            ],
+            [
+              72.8222053,
+              22.597017
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1534840621,
+        "element_type": "way",
+        "name": null,
+        "building": "yes",
+        "tags": {
+          "building": "yes"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1534840622",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8165743,
+              22.60152
+            ],
+            [
+              72.8165675,
+              22.6013153
+            ],
+            [
+              72.8167945,
+              22.6013089
+            ],
+            [
+              72.8168012,
+              22.601511
+            ],
+            [
+              72.81674,
+              22.6015128
+            ],
+            [
+              72.8167394,
+              22.6014941
+            ],
+            [
+              72.8167113,
+              22.6014949
+            ],
+            [
+              72.8167097,
+              22.6014442
+            ],
+            [
+              72.8166653,
+              22.6014454
+            ],
+            [
+              72.8166671,
+              22.6015016
+            ],
+            [
+              72.8166383,
+              22.6015024
+            ],
+            [
+              72.8166389,
+              22.6015182
+            ],
+            [
+              72.8165743,
+              22.60152
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1534840622,
+        "element_type": "way",
+        "name": null,
+        "building": "yes",
+        "tags": {
+          "building": "yes"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    }
+  ]
+}

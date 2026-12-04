@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2026-10-19T12:04:43.349539+00:00",
+    "source": "OpenStreetMap API 0.6 /map endpoint",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    },
+    "feature_count": 0
+  },
+  "features": []
+}

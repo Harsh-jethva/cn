@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "gateId": "GATE-01",
+        "name": "Main Entrance Gate (E.C.C Main Gate)",
+        "type": "main_campus_entrance",
+        "access": "pedestrian_and_vehicular",
+        "locationDescription": "Southern perimeter entrance on Changa-Vadtal Road",
+        "provenance": {
+          "source": "OSM Nodes 11365568360 / 11365568361 & Master Plan Annexure-V Item 36",
+          "sourceAuthority": "AUTHORITATIVE_CONFLATED",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821434,
+          22.597938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "gateId": "GATE-02",
+        "name": "Northern Campus Service Gate",
+        "type": "service_gate",
+        "access": "authorized_service_vehicles",
+        "locationDescription": "North-east internal service road near healthcare connector",
+        "provenance": {
+          "source": "OSM Node 11365568359",
+          "sourceAuthority": "SECONDARY",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206053,
+          22.6014905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "gateId": "GATE-03",
+        "name": "Healthcare Campus Utility Entrance",
+        "type": "utility_entrance",
+        "access": "hospital_utility_and_staff",
+        "locationDescription": "Healthcare Zone entrance along Ramol Road corridor",
+        "provenance": {
+          "source": "CHARUSAT Master Plan 2011 ('UTILITY ENTRANCE')",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82345,
+          22.60105
+        ]
+      }
+    }
+  ]
+}

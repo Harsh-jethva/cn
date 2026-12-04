@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-19T12:07:01.522949+00:00",
+    "extraction_method": "OpenStreetMap API 0.6 /map endpoint",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    },
+    "aoi_coverage_status": "Fully covered (100% of AOI bounding box retrieved without clipping)",
+    "api_limitations": "OSM API 0.6 has a 0.25 sq deg limit. AOI is 0.000121 sq deg and well within limits.",
+    "missing_layers": [
+      "entrances (0 features in raw OSM data)"
+    ]
+  },
+  "buildings": {
+    "total_count": 12,
+    "geometry_types": {
+      "Polygon": 12
+    },
+    "named_count": 10,
+    "unnamed_count": 2,
+    "name_distribution": {
+      "CMPICA": 1,
+      "PDPIAS": 1,
+      "DEPSTAR": 1,
+      "IIIM": 1,
+      "RPCP": 1,
+      "CSPIT": 2,
+      "GIRLS HOSTEL": 1,
+      "ARIP": 1,
+      "NURSING": 1
+    },
+    "building_type_distribution": {
+      "college": 9,
+      "yes": 3
+    },
+    "source": "OpenStreetMap API 0.6",
+    "bounding_box": [
+      72.8165675,
+      22.5965079,
+      72.8226281,
+      22.6040432
+    ]
+  },
+  "entrances": {
+    "total_count": 0,
+    "entrance_types": {},
+    "geometry_types": {},
+    "source": "OpenStreetMap API 0.6",
+    "bounding_box": null
+  },
+  "pedestrian_features": {
+    "total_count": 13,
+    "highway_distribution": {
+      "path": 3,
+      "footway": 10
+    },
+    "geometry_types": {
+      "LineString": 13
+    },
+    "named_count": 0,
+    "source": "OpenStreetMap API 0.6",
+    "bounding_box": [
+      72.8185436,
+      22.5988578,
+      72.8208342,
+      22.6034236
+    ]
+  },
+  "roads": {
+    "total_count": 67,
+    "highway_distribution": {
+      "primary": 6,
+      "tertiary": 4,
+      "service": 30,
+      "unclassified": 4,
+      "residential": 21,
+      "track": 2
+    },
+    "geometry_types": {
+      "LineString": 67
+    },
+    "pedestrian_usable_count": 53,
+    "named_count": 0,
+    "source": "OpenStreetMap API 0.6",
+    "bounding_box": [
+      72.7913265,
+      22.5929652,
+      72.8381514,
+      22.6360084
+    ]
+  },
+  "pois": {
+    "total_count": 174,
+    "category_distribution": {
+      "amenity=hospital": 1,
+      "barrier=gate": 3,
+      "amenity=college": 2,
+      "amenity=university": 3,
+      "man_made=storage_tank": 1,
+      "power=tower": 156,
+      "tourism=hostel": 1,
+      "amenity=parking": 2,
+      "barrier=fence": 1,
+      "power=line": 4
+    },
+    "geometry_types": {
+      "Point": 163,
+      "Polygon": 7,
+      "LineString": 4
+    },
+    "named_count": 8,
+    "named_pois": [
+      {
+        "name": "Charusat Hospital",
+        "category": "amenity=hospital",
+        "geometry_type": "Point"
+      },
+      {
+        "name": "Ground",
+        "category": "amenity=college",
+        "geometry_type": "Point"
+      },
+      {
+        "name": "lake",
+        "category": "amenity=university",
+        "geometry_type": "Point"
+      },
+      {
+        "name": "CHARUSAT UNIVERSITY",
+        "category": "amenity=university",
+        "geometry_type": "Polygon"
+      },
+      {
+        "name": "GIRLS HOSTEL",
+        "category": "tourism=hostel",
+        "geometry_type": "Polygon"
+      },
+      {
+        "name": "ADMINISTRATIVE BUILDING",
+        "category": "amenity=university",
+        "geometry_type": "Polygon"
+      },
+      {
+        "name": "WORKSHOP",
+        "category": "amenity=college",
+        "geometry_type": "Polygon"
+      },
+      {
+        "name": "Changa",
+        "category": "barrier=fence",
+        "geometry_type": "Polygon"
+      }
+    ],
+    "source": "OpenStreetMap API 0.6",
+    "bounding_box": [
+      72.7759145,
+      22.5381888,
+      72.8469971,
+      22.622117
+    ]
+  }
+}

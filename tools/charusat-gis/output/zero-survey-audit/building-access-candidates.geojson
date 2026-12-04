@@ -1,0 +1,778 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "auditTimestamp": "2026-10-25T18:51:51.707255+00:00",
+    "strategy": "Zero-Physical-Survey Evidence-Based Access Identification",
+    "policy": "Strict Anti-Fabrication: Points represent remote GIS walkway approach terminations, NOT verified doors.",
+    "totalCandidateFeatures": 31,
+    "unverifiedCandidateCount": 18,
+    "noEvidenceFacilityCount": 13,
+    "fieldVerifiedCount": 0
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811513-END",
+        "facilityId": "CHARUSAT-LOC-CMPICA",
+        "facilityName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "MEDIUM",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811513).",
+        "buildingFootprintDistanceMeters": 0.0,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811513",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0080",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185436,
+          22.6034236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811514-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811514).",
+        "buildingFootprintDistanceMeters": 24.18,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811514",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0027",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196913,
+          22.6003546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811515-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811515).",
+        "buildingFootprintDistanceMeters": 19.98,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811515",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0020",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198649,
+          22.6000529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811516-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "MEDIUM",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811516-seg02).",
+        "buildingFootprintDistanceMeters": 0.0,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811516-seg02",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0029",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820206,
+          22.6004937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811517-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811517).",
+        "buildingFootprintDistanceMeters": 21.87,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811517",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0025",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820122,
+          22.6002579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811518-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "MEDIUM",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811515).",
+        "buildingFootprintDistanceMeters": 0.0,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811515",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0023",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195628,
+          22.6001427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811519-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811519).",
+        "buildingFootprintDistanceMeters": 11.79,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811519",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0021",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201745,
+          22.6001136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811520-END",
+        "facilityId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+        "facilityName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811520).",
+        "buildingFootprintDistanceMeters": 9.17,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811520",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0046",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193352,
+          22.6011679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811521-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811521).",
+        "buildingFootprintDistanceMeters": 7.01,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811521",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0015",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207097,
+          22.5995234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811522-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811522).",
+        "buildingFootprintDistanceMeters": 13.08,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811522",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0013",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206976,
+          22.5993176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811523-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811523).",
+        "buildingFootprintDistanceMeters": 7.1,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811523",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0016",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200019,
+          22.5996536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811524-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811524).",
+        "buildingFootprintDistanceMeters": 23.98,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811524",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0004",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203755,
+          22.5988578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811525-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "evidence": "Surveyed OpenStreetMap pedestrian way endpoint terminating adjacent to building facade (PED-OSM-1506811525-seg02).",
+        "buildingFootprintDistanceMeters": 14.15,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811525-seg02",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0005",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820313,
+          22.5989379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+        "facilityId": "CHARUSAT-LOC-MTIN",
+        "facilityName": "Manikaka Topawala Institute of Nursing",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "evidence": "Dec 2011 HCP Architectural Master Plan (1:1700) Central Vista radial promenade spine termination.",
+        "buildingFootprintDistanceMeters": 32.06,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-VISTA-MAIN-seg04",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0085",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8210693,
+          22.60385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+        "facilityId": "CHARUSAT-LOC-IIIM",
+        "facilityName": "Indukaka Ipcowala Institute of Management",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "evidence": "Dec 2011 HCP Architectural Master Plan (1:1700) Central Vista radial promenade spine termination.",
+        "buildingFootprintDistanceMeters": 118.75,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-RADIAL-IIIM-seg02",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Outer promenade spine termination (118.8m from IIIM building). Does not represent a facility facade arrival point.",
+        "spatialRole": "OUTER_PROMENADE_WAYPOINT",
+        "nearestPlanarNodeId": "PLANAR-NODE-0032",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.822236,
+          22.6005851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-RPCP-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "evidence": "Dec 2011 HCP Architectural Master Plan (1:1700) Central Vista radial promenade spine termination.",
+        "buildingFootprintDistanceMeters": 30.38,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-RADIAL-RPCP-seg05",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0033",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197626,
+          22.6006101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+        "facilityId": "CHARUSAT-LOC-ARIP",
+        "facilityName": "Ashok & Rita Patel Institute of Physiotherapy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "evidence": "Dec 2011 HCP Architectural Master Plan (1:1700) Central Vista radial promenade spine termination.",
+        "buildingFootprintDistanceMeters": 31.02,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-RADIAL-CSPIT-seg02",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0068",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199436,
+          22.6026347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-LAKE-PROMENADE-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "confidence": "LOW",
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "evidence": "Dec 2011 HCP Architectural Master Plan (1:1700) Central Vista radial promenade spine termination.",
+        "buildingFootprintDistanceMeters": 37.98,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-LAKE-PROMENADE-seg02",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Walkway approach termination point identified via remote GIS data. Exterior door leaf latch is unverified on-ground; cannot be used for door-level navigation.",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "nearestPlanarNodeId": "PLANAR-NODE-0007",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205517,
+          22.5989592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-CSPIT-BLDG3",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG3",
+        "facilityName": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 3.0m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 3.0,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852062",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-PDPIAS",
+        "facilityId": "CHARUSAT-LOC-PDPIAS",
+        "facilityName": "P D Patel Institute of Applied Sciences",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 0.0m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-OSM-1506811520",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-WORKSHOP",
+        "facilityId": "CHARUSAT-LOC-WORKSHOP",
+        "facilityName": "Central Engineering Workshop",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 5.1m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 5.1,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852060-seg03",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-GATE-ECC",
+        "facilityId": "CHARUSAT-LOC-GATE-ECC",
+        "facilityName": "Main Entrance Gate Complex (E.C.C)",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 0.0m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852052-seg09",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-HOSPITAL",
+        "facilityId": "CHARUSAT-LOC-HOSPITAL",
+        "facilityName": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 356.5m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 356.5,
+        "nearestWalkableEdgeId": "ROAD-OSM-922536943",
+        "graphComponentId": 2,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-ANNAPURNA",
+        "facilityId": "CHARUSAT-LOC-ANNAPURNA",
+        "facilityName": "Tapas Annapurna & Dining Hall 1",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 38.9m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 38.9,
+        "nearestWalkableEdgeId": "ROAD-OSM-1506811527",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-CANTEEN",
+        "facilityId": "CHARUSAT-LOC-CANTEEN",
+        "facilityName": "Canteen & Gymnasium / Hari Om Food Plaza",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 29.2m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 29.2,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852060-seg03",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-STAFF-QTR",
+        "facilityId": "CHARUSAT-LOC-STAFF-QTR",
+        "facilityName": "Staff Quarters 1",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 671.6m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 671.6,
+        "nearestWalkableEdgeId": "ROAD-OSM-922424800-seg01",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-ANIMAL-HOUSE",
+        "facilityId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+        "facilityName": "Animal House (Research Facility)",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 3.6m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 3.6,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852060-seg01",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-WATER-WORKS",
+        "facilityId": "CHARUSAT-LOC-WATER-WORKS",
+        "facilityName": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 5.9m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 5.9,
+        "nearestWalkableEdgeId": "ROAD-OSM-1506811527",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-OAT",
+        "facilityId": "CHARUSAT-LOC-OAT",
+        "facilityName": "Open Air Theater (Technology Zone)",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 0.0m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 0.0,
+        "nearestWalkableEdgeId": "PED-CAD-LAKE-PROMENADE-seg01",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-SPORTS-GROUND",
+        "facilityId": "CHARUSAT-LOC-SPORTS-GROUND",
+        "facilityName": "Main Sports Ground (Athletics & Cricket Oval)",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 121.0m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 121.0,
+        "nearestWalkableEdgeId": "ROAD-OSM-654852052-seg09",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-LAKE",
+        "facilityId": "CHARUSAT-LOC-LAKE",
+        "facilityName": "Campus Retention Lake / Stormwater Catchment",
+        "verificationStatus": "NO_EVIDENCE",
+        "confidence": "NO_EVIDENCE",
+        "source": "None (No connected pedestrian way or door coordinate in project files)",
+        "evidence": "No traceable walkway or doorway evidence found in OSM, Overture, or CAD. Nearest graph edge is 16.1m away.",
+        "buildingFootprintDistanceMeters": null,
+        "nearestWalkablePathDistanceMeters": 16.1,
+        "nearestWalkableEdgeId": "PED-CAD-LAKE-PROMENADE-seg01",
+        "graphComponentId": 1,
+        "isFieldVerified": false,
+        "notes": "Coordinates empty per strict zero-survey anti-fabrication policy: evidence is insufficient to propose a candidate.",
+        "spatialRole": "NO_EVIDENCE"
+      },
+      "geometry": null
+    }
+  ]
+}

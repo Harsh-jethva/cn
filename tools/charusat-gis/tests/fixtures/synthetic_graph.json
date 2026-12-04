@@ -1,0 +1,220 @@
+{
+  "_notice": "SYNTHETIC_TEST_FIXTURE — Artificial fixture for unit testing only. NEVER mix with production CHARUSAT GIS data.",
+  "fixtureType": "SYNTHETIC_TEST_FIXTURE",
+  "nodes": [
+    {
+      "nodeId": "TEST-NODE-01",
+      "coordinates": [72.8200000, 22.6000000],
+      "componentId": 1,
+      "nodeType": "GATE"
+    },
+    {
+      "nodeId": "TEST-NODE-02",
+      "coordinates": [72.8205000, 22.6000000],
+      "componentId": 1,
+      "nodeType": "INTERSECTION"
+    },
+    {
+      "nodeId": "TEST-NODE-03",
+      "coordinates": [72.8205000, 22.6008000],
+      "componentId": 1,
+      "nodeType": "INTERSECTION"
+    },
+    {
+      "nodeId": "TEST-NODE-04",
+      "coordinates": [72.8210000, 22.6000000],
+      "componentId": 1,
+      "nodeType": "INTERSECTION"
+    },
+    {
+      "nodeId": "TEST-NODE-05",
+      "coordinates": [72.8210000, 22.6008000],
+      "componentId": 1,
+      "nodeType": "ENDPOINT"
+    },
+    {
+      "nodeId": "TEST-NODE-06",
+      "coordinates": [72.8202000, 22.5995000],
+      "componentId": 1,
+      "nodeType": "ENDPOINT"
+    },
+    {
+      "nodeId": "TEST-NODE-CAD",
+      "coordinates": [72.8215000, 22.6000000],
+      "componentId": 1,
+      "nodeType": "ENDPOINT"
+    },
+    {
+      "nodeId": "TEST-NODE-DISC-01",
+      "coordinates": [72.8300000, 22.6050000],
+      "componentId": 2,
+      "nodeType": "ENDPOINT"
+    },
+    {
+      "nodeId": "TEST-NODE-DISC-02",
+      "coordinates": [72.8305000, 22.6050000],
+      "componentId": 2,
+      "nodeType": "ENDPOINT"
+    },
+    {
+      "nodeId": "TEST-NODE-ISOLATED",
+      "coordinates": [72.8220000, 22.6020000],
+      "componentId": 1,
+      "nodeType": "ENDPOINT"
+    }
+  ],
+  "edges": [
+    {
+      "edgeId": "TEST-EDGE-01",
+      "fromNode": "TEST-NODE-01",
+      "toNode": "TEST-NODE-02",
+      "distanceMeters": 51.42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8200000, 22.6000000],
+          [72.8205000, 22.6000000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-01",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-02-SHORT",
+      "fromNode": "TEST-NODE-02",
+      "toNode": "TEST-NODE-04",
+      "distanceMeters": 51.42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8205000, 22.6000000],
+          [72.8210000, 22.6000000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-02-SHORT",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-03-LONG-A",
+      "fromNode": "TEST-NODE-02",
+      "toNode": "TEST-NODE-03",
+      "distanceMeters": 89.00,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8205000, 22.6000000],
+          [72.8205000, 22.6008000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-03-LONG-A",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-04-LONG-B",
+      "fromNode": "TEST-NODE-03",
+      "toNode": "TEST-NODE-04",
+      "distanceMeters": 103.00,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8205000, 22.6008000],
+          [72.8210000, 22.6000000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-04-LONG-B",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-05-DEADEND",
+      "fromNode": "TEST-NODE-03",
+      "toNode": "TEST-NODE-05",
+      "distanceMeters": 51.42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8205000, 22.6008000],
+          [72.8210000, 22.6008000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-05-DEADEND",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-06-DEADEND-SOUTH",
+      "fromNode": "TEST-NODE-01",
+      "toNode": "TEST-NODE-06",
+      "distanceMeters": 59.21,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8200000, 22.6000000],
+          [72.8202000, 22.5995000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-06-DEADEND-SOUTH",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-CAD-UNVERIFIED",
+      "fromNode": "TEST-NODE-04",
+      "toNode": "TEST-NODE-CAD",
+      "distanceMeters": 51.42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8210000, 22.6000000],
+          [72.8215000, 22.6000000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-CAD-UNVERIFIED",
+      "authority": "CHARUSAT_OFFICIAL",
+      "verificationStatus": "OFFICIAL_UNVERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 1
+    },
+    {
+      "edgeId": "TEST-EDGE-DISC",
+      "fromNode": "TEST-NODE-DISC-01",
+      "toNode": "TEST-NODE-DISC-02",
+      "distanceMeters": 51.42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8300000, 22.6050000],
+          [72.8305000, 22.6050000]
+        ]
+      },
+      "source": "SYNTHETIC_TEST_FIXTURE",
+      "sourceId": "TEST-EDGE-DISC",
+      "authority": "SECONDARY",
+      "verificationStatus": "VERIFIED",
+      "accessibility": "UNKNOWN",
+      "componentId": 2
+    }
+  ]
+}

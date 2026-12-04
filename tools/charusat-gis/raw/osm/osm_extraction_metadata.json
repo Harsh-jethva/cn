@@ -1,0 +1,20 @@
+{
+  "extraction_method": "OpenStreetMap API 0.6 /map endpoint",
+  "extracted_at": "2026-10-19T12:04:43.393243+00:00",
+  "aoi": {
+    "west": 72.815,
+    "south": 22.596,
+    "east": 72.826,
+    "north": 22.607
+  },
+  "raw_source_file": "charusat_raw.osm",
+  "counts": {
+    "raw_nodes": 1173,
+    "raw_ways": 114,
+    "buildings": 12,
+    "entrances": 0,
+    "pedestrian_paths": 13,
+    "roads": 67,
+    "pois": 174
+  }
+}

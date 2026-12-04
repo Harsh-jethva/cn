@@ -1,0 +1,9 @@
+packages:
+  - 'apps/*'
+  - 'services/*'
+  - 'packages/*'
+allowBuilds:
+  esbuild: true
+  mongodb-memory-server: true
+patchedDependencies:
+  react-native-maps@1.27.2: patches/react-native-maps@1.27.2.patch

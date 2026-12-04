@@ -1,0 +1,285 @@
+{
+  "_notice": "SYNTHETIC_TEST_FIXTURE — Artificial fixture for integration testing only. NEVER mix with production CHARUSAT GIS data.",
+  "fixtureType": "SYNTHETIC_TEST_FIXTURE",
+  "nodes": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-01",
+        "componentId": 1,
+        "nodeType": "GATE",
+        "degree": 1,
+        "gateId": "SYNTH-GATE-01",
+        "gateName": "Synthetic Main Gate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.82, 22.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-02",
+        "componentId": 1,
+        "nodeType": "INTERSECTION",
+        "degree": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.8205, 22.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-03",
+        "componentId": 1,
+        "nodeType": "ENDPOINT",
+        "degree": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.821, 22.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-CAD",
+        "componentId": 1,
+        "nodeType": "ENDPOINT",
+        "degree": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.8215, 22.6]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-DISC-01",
+        "componentId": 2,
+        "nodeType": "ENDPOINT",
+        "degree": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.83, 22.605]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-DISC-02",
+        "componentId": 2,
+        "nodeType": "ENDPOINT",
+        "degree": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.8305, 22.605]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "SYNTH-NODE-ISOLATED",
+        "componentId": 3,
+        "nodeType": "ENDPOINT",
+        "degree": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.825, 22.602]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "SYNTH-EDGE-01",
+        "fromNode": "SYNTH-NODE-01",
+        "toNode": "SYNTH-NODE-02",
+        "distanceMeters": 51.35,
+        "source": "SYNTHETIC_TEST_FIXTURE",
+        "sourceId": "SYNTH-EDGE-01",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "accessibility": "ACCESSIBLE",
+        "componentId": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.82, 22.6],
+          [72.8205, 22.6]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "SYNTH-EDGE-02",
+        "fromNode": "SYNTH-NODE-02",
+        "toNode": "SYNTH-NODE-03",
+        "distanceMeters": 51.35,
+        "source": "SYNTHETIC_TEST_FIXTURE",
+        "sourceId": "SYNTH-EDGE-02",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "accessibility": "UNKNOWN",
+        "componentId": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.8205, 22.6],
+          [72.821, 22.6]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "SYNTH-EDGE-CAD",
+        "fromNode": "SYNTH-NODE-03",
+        "toNode": "SYNTH-NODE-CAD",
+        "distanceMeters": 51.35,
+        "source": "SYNTHETIC_TEST_FIXTURE",
+        "sourceId": "SYNTH-EDGE-CAD",
+        "authority": "AUTHORITATIVE",
+        "class": "footway",
+        "verificationStatus": "OFFICIAL_UNVERIFIED",
+        "accessibility": "UNKNOWN",
+        "componentId": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.821, 22.6],
+          [72.8215, 22.6]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "SYNTH-EDGE-DISC",
+        "fromNode": "SYNTH-NODE-DISC-01",
+        "toNode": "SYNTH-NODE-DISC-02",
+        "distanceMeters": 51.35,
+        "source": "SYNTHETIC_TEST_FIXTURE",
+        "sourceId": "SYNTH-EDGE-DISC",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "accessibility": "ACCESSIBLE",
+        "componentId": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [72.83, 22.605],
+          [72.8305, 22.605]
+        ]
+      }
+    }
+  ],
+  "facilities": [
+    {
+      "facilityId": "SYNTH-FACILITY-VERIFIED",
+      "officialFacilityName": "Synthetic Verified Facility (Test Fixture)",
+      "category": "Academic",
+      "buildingGeometrySource": "SYNTHETIC_TEST_FIXTURE",
+      "currentEntranceStatus": "FIELD_VERIFIED",
+      "currentRoutingReadiness": "READY_FOR_DOOR_ROUTING",
+      "nearestGraphNode": "SYNTH-NODE-02",
+      "nearestGraphEdge": "SYNTH-EDGE-01",
+      "nearestApproachPoint": [72.8205, 22.6],
+      "approachDistanceMeters": 0.0,
+      "verificationRequired": false,
+      "verificationPriority": "PRIORITY_1",
+      "candidateCount": 1,
+      "associatedCandidateIds": ["ENT-SYNTH-01"],
+      "verifiedEntranceIds": ["ENT-SYNTH-01"],
+      "doorRoutingStatus": "AUTHORIZED"
+    },
+    {
+      "facilityId": "SYNTH-FACILITY-MISSING",
+      "officialFacilityName": "Synthetic Missing Door Facility (Test Fixture)",
+      "category": "Academic",
+      "buildingGeometrySource": "SYNTHETIC_TEST_FIXTURE",
+      "currentEntranceStatus": "MISSING",
+      "currentRoutingReadiness": "APPROACH_ONLY",
+      "nearestGraphNode": "SYNTH-NODE-03",
+      "nearestGraphEdge": "SYNTH-EDGE-02",
+      "nearestApproachPoint": [72.821, 22.6],
+      "approachDistanceMeters": 0.0,
+      "verificationRequired": true,
+      "verificationPriority": "PRIORITY_1",
+      "candidateCount": 1,
+      "associatedCandidateIds": ["ENT-CAND-01"],
+      "verifiedEntranceIds": [],
+      "doorRoutingStatus": "BLOCKED_NO_VERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "SYNTH-FACILITY-CANDIDATE",
+      "officialFacilityName": "Synthetic Candidate Door Facility (Test Fixture)",
+      "category": "Academic",
+      "buildingGeometrySource": "SYNTHETIC_TEST_FIXTURE",
+      "currentEntranceStatus": "UNVERIFIED_CANDIDATE",
+      "currentRoutingReadiness": "APPROACH_ONLY",
+      "nearestGraphNode": "SYNTH-NODE-03",
+      "nearestGraphEdge": "SYNTH-EDGE-02",
+      "nearestApproachPoint": [72.821, 22.6],
+      "approachDistanceMeters": 0.0,
+      "verificationRequired": true,
+      "verificationPriority": "PRIORITY_1",
+      "candidateCount": 1,
+      "associatedCandidateIds": ["ENT-CAND-02"],
+      "verifiedEntranceIds": [],
+      "doorRoutingStatus": "BLOCKED_NO_VERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "SYNTH-FACILITY-REJECTED",
+      "officialFacilityName": "Synthetic Rejected Door Facility (Test Fixture)",
+      "category": "Academic",
+      "buildingGeometrySource": "SYNTHETIC_TEST_FIXTURE",
+      "currentEntranceStatus": "REJECTED",
+      "currentRoutingReadiness": "APPROACH_ONLY",
+      "nearestGraphNode": "SYNTH-NODE-03",
+      "nearestGraphEdge": "SYNTH-EDGE-02",
+      "nearestApproachPoint": [72.821, 22.6],
+      "approachDistanceMeters": 0.0,
+      "verificationRequired": true,
+      "verificationPriority": "PRIORITY_1",
+      "candidateCount": 1,
+      "associatedCandidateIds": ["ENT-REJ-01"],
+      "verifiedEntranceIds": [],
+      "doorRoutingStatus": "BLOCKED_NO_VERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "SYNTH-FACILITY-DEPRECATED",
+      "officialFacilityName": "Synthetic Deprecated Door Facility (Test Fixture)",
+      "category": "Academic",
+      "buildingGeometrySource": "SYNTHETIC_TEST_FIXTURE",
+      "currentEntranceStatus": "DEPRECATED",
+      "currentRoutingReadiness": "APPROACH_ONLY",
+      "nearestGraphNode": "SYNTH-NODE-03",
+      "nearestGraphEdge": "SYNTH-EDGE-02",
+      "nearestApproachPoint": [72.821, 22.6],
+      "approachDistanceMeters": 0.0,
+      "verificationRequired": true,
+      "verificationPriority": "PRIORITY_1",
+      "candidateCount": 1,
+      "associatedCandidateIds": ["ENT-DEP-01"],
+      "verifiedEntranceIds": [],
+      "doorRoutingStatus": "BLOCKED_NO_VERIFIED_DOORWAY"
+    }
+  ]
+}

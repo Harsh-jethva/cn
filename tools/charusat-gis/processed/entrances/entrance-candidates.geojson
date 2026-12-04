@@ -1,0 +1,444 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "auditTimestamp": "2026-10-19T13:58:23.302855+00:00",
+    "overallStatus": "UNVERIFIED_CANDIDATE",
+    "totalCandidates": 18,
+    "fieldVerifiedCount": 0,
+    "warning": "All candidate points represent preliminary pathway approach terminations. No physical exterior door has been surveyed."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811513-END",
+        "facilityId": "CHARUSAT-LOC-CMPICA",
+        "facilityName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 0.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811513",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185436,
+          22.6034236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811514-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 24.2,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811514",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196913,
+          22.6003546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811515-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 20.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811515",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198649,
+          22.6000529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811516-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 0.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811516-seg02",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820206,
+          22.6004937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811517-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 21.9,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811517",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820122,
+          22.6002579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811518-END",
+        "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 0.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811515",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195628,
+          22.6001427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811519-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 11.8,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811519",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201745,
+          22.6001136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811520-END",
+        "facilityId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+        "facilityName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 9.2,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811520",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193352,
+          22.6011679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811521-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 7.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811521",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207097,
+          22.5995234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811522-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 13.1,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811522",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206976,
+          22.5993176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811523-END",
+        "facilityId": "CHARUSAT-LOC-ADMIN",
+        "facilityName": "Central Administrative Building",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 7.1,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811523",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200019,
+          22.5996536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811524-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 24.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811524",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203755,
+          22.5988578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811525-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 14.2,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-OSM-1506811525-seg02",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820313,
+          22.5989379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+        "facilityId": "CHARUSAT-LOC-MTIN",
+        "facilityName": "Manikaka Topawala Institute of Nursing",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 32.1,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-CAD-VISTA-MAIN-seg04",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8210693,
+          22.60385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+        "facilityId": "CHARUSAT-LOC-IIIM",
+        "facilityName": "Indukaka Ipcowala Institute of Management",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 118.7,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-CAD-RADIAL-IIIM-seg02",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.822236,
+          22.6005851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-RPCP-END",
+        "facilityId": "CHARUSAT-LOC-DEPSTAR",
+        "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 30.4,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-CAD-RADIAL-RPCP-seg05",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197626,
+          22.6006101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+        "facilityId": "CHARUSAT-LOC-ARIP",
+        "facilityName": "Ashok & Rita Patel Institute of Physiotherapy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 31.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-CAD-RADIAL-CSPIT-seg02",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199436,
+          22.6026347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-LAKE-PROMENADE-END",
+        "facilityId": "CHARUSAT-LOC-RPCP",
+        "facilityName": "Ramanbhai Patel College of Pharmacy",
+        "verificationStatus": "UNVERIFIED_CANDIDATE",
+        "authority": "SECONDARY_DERIVED",
+        "confidence": "LOW",
+        "accessibilityStatus": "UNKNOWN",
+        "distanceToBuildingMeters": 38.0,
+        "distanceToNearestGraphEdgeMeters": 0.0,
+        "nearestGraphEdgeId": "PED-CAD-LAKE-PROMENADE-seg02",
+        "componentId": 1,
+        "notes": "Walkway termination approach point; physical doorway latch/leaf unverified on-ground."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205517,
+          22.5989592
+        ]
+      }
+    }
+  ]
+}

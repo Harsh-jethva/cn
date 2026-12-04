@@ -1,0 +1,467 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2026-10-19T12:04:43.351234+00:00",
+    "source": "OpenStreetMap API 0.6 /map endpoint",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    },
+    "feature_count": 13
+  },
+  "features": [
+    {
+      "id": "osm/way/1506811513",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8187876,
+            22.6034159
+          ],
+          [
+            72.8185436,
+            22.6034236
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811513,
+        "element_type": "way",
+        "highway": "path",
+        "name": null,
+        "tags": {
+          "highway": "path"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811514",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.819933,
+            22.6005323
+          ],
+          [
+            72.8196913,
+            22.6003546
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811514,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811515",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195628,
+            22.6001427
+          ],
+          [
+            72.8196833,
+            22.6000322
+          ],
+          [
+            72.8198649,
+            22.6000529
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811515,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811516",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.81982,
+            22.6006964
+          ],
+          [
+            72.8199549,
+            22.6006748
+          ],
+          [
+            72.8201372,
+            22.6005873
+          ],
+          [
+            72.820206,
+            22.6004937
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811516,
+        "element_type": "way",
+        "highway": "path",
+        "name": null,
+        "tags": {
+          "highway": "path"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811517",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820206,
+            22.6004937
+          ],
+          [
+            72.820166,
+            22.6003659
+          ],
+          [
+            72.820122,
+            22.6002579
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811517,
+        "element_type": "way",
+        "highway": "path",
+        "name": null,
+        "tags": {
+          "highway": "path"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811518",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195884,
+            22.6005333
+          ],
+          [
+            72.8194452,
+            22.6004101
+          ],
+          [
+            72.8194486,
+            22.6002972
+          ],
+          [
+            72.8195628,
+            22.6001427
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811518,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811519",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8199082,
+            22.5999777
+          ],
+          [
+            72.8200886,
+            22.5999377
+          ],
+          [
+            72.8201602,
+            22.5999795
+          ],
+          [
+            72.8201779,
+            22.6000387
+          ],
+          [
+            72.8201745,
+            22.6001136
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811519,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811520",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8190566,
+            22.6015942
+          ],
+          [
+            72.8191903,
+            22.6016307
+          ],
+          [
+            72.8193635,
+            22.6016062
+          ],
+          [
+            72.8194717,
+            22.6014416
+          ],
+          [
+            72.8194412,
+            22.601263
+          ],
+          [
+            72.8193352,
+            22.6011679
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811520,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811521",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820487,
+            22.5998993
+          ],
+          [
+            72.8205977,
+            22.5999216
+          ],
+          [
+            72.8207412,
+            22.5998801
+          ],
+          [
+            72.8208342,
+            22.599742
+          ],
+          [
+            72.8207972,
+            22.5996336
+          ],
+          [
+            72.8207097,
+            22.5995234
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811521,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811522",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8204443,
+            22.5991944
+          ],
+          [
+            72.8204554,
+            22.5993182
+          ],
+          [
+            72.8205418,
+            22.5993674
+          ],
+          [
+            72.8206976,
+            22.5993176
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811522,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811523",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8201913,
+            22.5993579
+          ],
+          [
+            72.8200821,
+            22.5993376
+          ],
+          [
+            72.8199514,
+            22.5993709
+          ],
+          [
+            72.8198944,
+            22.599467
+          ],
+          [
+            72.8198965,
+            22.5995592
+          ],
+          [
+            72.8199359,
+            22.5996071
+          ],
+          [
+            72.8200019,
+            22.5996536
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811523,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811524",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8206879,
+            22.5990113
+          ],
+          [
+            72.8203755,
+            22.5988578
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811524,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1506811525",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202644,
+            22.5992438
+          ],
+          [
+            72.8202267,
+            22.5990877
+          ],
+          [
+            72.820313,
+            22.5989379
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1506811525,
+        "element_type": "way",
+        "highway": "footway",
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    }
+  ]
+}

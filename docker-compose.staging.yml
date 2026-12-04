@@ -1,0 +1,89 @@
+# ==============================================================================
+# CampusNav — Staging Environment Docker Compose
+# Architecture: Containerized Fastify/Express API + Dedicated MongoDB Instance
+# Network: Isolated Bridge Network
+# ==============================================================================
+
+services:
+  mongo:
+    image: mongo:7.0-jammy
+    container_name: campusnav-mongo-staging
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: campusnav_staging
+    volumes:
+      - mongo_staging_data:/data/db
+    networks:
+      - campusnav_staging_net
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 1536M
+        reservations:
+          memory: 512M
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: campusnav-api-staging
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      HOST: 0.0.0.0
+      API_PREFIX: /api/v1
+      MONGO_URI: mongodb://mongo:27017/campusnav_staging
+      # Secrets must be provided via .env.staging or CI/CD secret manager
+      JWT_SECRET: ${JWT_SECRET:-generate_a_cryptographically_secure_random_secret_32_chars_min}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-generate_a_cryptographically_secure_refresh_secret_32_chars_min}
+      JWT_EXPIRES_IN: 15m
+      JWT_REFRESH_EXPIRES_IN: 7d
+      ALLOWED_EMAIL_DOMAINS: charusat.edu.in,charusat.ac.in
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:4000}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000,http://localhost:5173,http://localhost:19006,exp://localhost:8081}
+      ROUTING_ENABLE_DEBUG_PROFILE: "false"
+      NAVIGATION_MAX_LIVE_GPS_ACCURACY_M: 30.0
+      NAVIGATION_MAX_ORIGIN_SNAP_DISTANCE_M: 150.0
+      ROUTING_WALKING_SPEED_MPS: 1.34
+      ROUTING_GRAPH_NODES_PATH: tools/charusat-gis/processed/graph/planarized/planarized-nodes.geojson
+      ROUTING_GRAPH_EDGES_PATH: tools/charusat-gis/processed/graph/planarized/planarized-edges.geojson
+      ROUTING_ENTRANCE_REGISTRY_PATH: tools/charusat-gis/output/zero-survey-audit/facility-capability-registry.json
+    depends_on:
+      mongo:
+        condition: service_healthy
+    networks:
+      - campusnav_staging_net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:4000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 1024M
+        reservations:
+          memory: 256M
+
+volumes:
+  mongo_staging_data:
+    name: campusnav_staging_mongo_data
+
+networks:
+  campusnav_staging_net:
+    name: campusnav_staging_network
+    driver: bridge

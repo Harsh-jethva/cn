@@ -1,0 +1,387 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "overallStatus": "MISSING",
+    "warning": "Discrete building entrance door latches/thresholds are UNMAPPED. No entrance point is verified."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811513-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185436,
+          22.6034236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811514-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196913,
+          22.6003546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811515-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198649,
+          22.6000529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811516-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820206,
+          22.6004937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811517-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820122,
+          22.6002579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811518-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195628,
+          22.6001427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811519-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201745,
+          22.6001136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811520-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193352,
+          22.6011679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811521-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207097,
+          22.5995234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811522-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206976,
+          22.5993176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811523-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200019,
+          22.5996536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811524-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203755,
+          22.5988578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811525-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820313,
+          22.5989379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8210693098161,
+          22.603850022616598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82223602533313,
+          22.60058507892935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-RPCP-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81976260695596,
+          22.600610144208254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81994361783967,
+          22.60263466429829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidateId": "ENT-CAND-PED-CAD-LAKE-PROMENADE-END",
+        "type": "potential_building_approach_node",
+        "notes": "Derived from pedestrian walkway termination; requires on-ground door leaf survey.",
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "DERIVED_UNVERIFIED",
+          "verificationStatus": "UNVERIFIED_CANDIDATE",
+          "confidence": "LOW"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82055172940917,
+          22.598959157272965
+        ]
+      }
+    }
+  ]
+}

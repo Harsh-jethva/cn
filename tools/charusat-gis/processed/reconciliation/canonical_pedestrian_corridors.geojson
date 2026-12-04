@@ -1,0 +1,669 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811513",
+        "corridorType": "path",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 25.11,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811513",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8187876,
+            22.6034159
+          ],
+          [
+            72.8185436,
+            22.6034236
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811514",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 31.71,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811514",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.819933,
+            22.6005323
+          ],
+          [
+            72.8196913,
+            22.6003546
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811515",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 36.23,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811515",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195628,
+            22.6001427
+          ],
+          [
+            72.8196833,
+            22.6000322
+          ],
+          [
+            72.8198649,
+            22.6000529
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811516",
+        "corridorType": "path",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 47.74,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811516",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.81982,
+            22.6006964
+          ],
+          [
+            72.8199549,
+            22.6006748
+          ],
+          [
+            72.8201372,
+            22.6005873
+          ],
+          [
+            72.820206,
+            22.6004937
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811517",
+        "corridorType": "path",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 27.53,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811517",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820206,
+            22.6004937
+          ],
+          [
+            72.820166,
+            22.6003659
+          ],
+          [
+            72.820122,
+            22.6002579
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811518",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 53.34,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811518",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195884,
+            22.6005333
+          ],
+          [
+            72.8194452,
+            22.6004101
+          ],
+          [
+            72.8194486,
+            22.6002972
+          ],
+          [
+            72.8195628,
+            22.6001427
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811519",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 42.88,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811519",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8199082,
+            22.5999777
+          ],
+          [
+            72.8200886,
+            22.5999377
+          ],
+          [
+            72.8201602,
+            22.5999795
+          ],
+          [
+            72.8201779,
+            22.6000387
+          ],
+          [
+            72.8201745,
+            22.6001136
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811520",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 88.9,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811520",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8190566,
+            22.6015942
+          ],
+          [
+            72.8191903,
+            22.6016307
+          ],
+          [
+            72.8193635,
+            22.6016062
+          ],
+          [
+            72.8194717,
+            22.6014416
+          ],
+          [
+            72.8194412,
+            22.601263
+          ],
+          [
+            72.8193352,
+            22.6011679
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811521",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 72.91,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811521",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820487,
+            22.5998993
+          ],
+          [
+            72.8205977,
+            22.5999216
+          ],
+          [
+            72.8207412,
+            22.5998801
+          ],
+          [
+            72.8208342,
+            22.599742
+          ],
+          [
+            72.8207972,
+            22.5996336
+          ],
+          [
+            72.8207097,
+            22.5995234
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811522",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 41.13,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811522",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8204443,
+            22.5991944
+          ],
+          [
+            72.8204554,
+            22.5993182
+          ],
+          [
+            72.8205418,
+            22.5993674
+          ],
+          [
+            72.8206976,
+            22.5993176
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811523",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 62.96,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811523",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8201913,
+            22.5993579
+          ],
+          [
+            72.8200821,
+            22.5993376
+          ],
+          [
+            72.8199514,
+            22.5993709
+          ],
+          [
+            72.8198944,
+            22.599467
+          ],
+          [
+            72.8198965,
+            22.5995592
+          ],
+          [
+            72.8199359,
+            22.5996071
+          ],
+          [
+            72.8200019,
+            22.5996536
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811524",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 36.35,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811524",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8206879,
+            22.5990113
+          ],
+          [
+            72.8203755,
+            22.5988578
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-OSM-1506811525",
+        "corridorType": "footway",
+        "name": "Campus Walkway",
+        "surface": "paved",
+        "lengthMeters": 36.54,
+        "provenance": {
+          "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+          "sourceAuthority": "SECONDARY",
+          "osmWayId": "1506811525",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202644,
+            22.5992438
+          ],
+          [
+            72.8202267,
+            22.5990877
+          ],
+          [
+            72.820313,
+            22.5989379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-CAD-VISTA-MAIN",
+        "corridorType": "radial_walkway",
+        "name": "Central Vista Main Pedestrian Spine",
+        "surface": "architectural_pavers_plan",
+        "lengthMeters": 264.47,
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "CAD Affine Projection (Unsurveyed on Ground)"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.82121016614394,
+            22.602731361945224
+          ],
+          [
+            72.8210693098161,
+            22.603850022616598
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-CAD-RADIAL-IIIM",
+        "corridorType": "radial_walkway",
+        "name": "IIIM East Radial Walkway",
+        "surface": "architectural_pavers_plan",
+        "lengthMeters": 134.02,
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "CAD Affine Projection (Unsurveyed on Ground)"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.8218884162158,
+            22.601037685506537
+          ],
+          [
+            72.82223602533313,
+            22.60058507892935
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-CAD-RADIAL-RPCP",
+        "corridorType": "radial_walkway",
+        "name": "RPCP West Radial Walkway",
+        "surface": "architectural_pavers_plan",
+        "lengthMeters": 192.68,
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "CAD Affine Projection (Unsurveyed on Ground)"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.82059414981617,
+            22.600930315483748
+          ],
+          [
+            72.81976260695596,
+            22.600610144208254
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-CAD-RADIAL-CSPIT",
+        "corridorType": "radial_walkway",
+        "name": "CSPIT North-West Walkway",
+        "surface": "architectural_pavers_plan",
+        "lengthMeters": 138.38,
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "CAD Affine Projection (Unsurveyed on Ground)"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82121016614394,
+            22.602731361945224
+          ],
+          [
+            72.82054493185576,
+            22.602475224924827
+          ],
+          [
+            72.81994361783967,
+            22.60263466429829
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridorId": "PED-CAD-LAKE-PROMENADE",
+        "corridorType": "radial_walkway",
+        "name": "Southern Lakefront Perimeter Walkway",
+        "surface": "architectural_pavers_plan",
+        "lengthMeters": 289.77,
+        "provenance": {
+          "source": "CHARUSAT_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "CAD Affine Projection (Unsurveyed on Ground)"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8192597288607,
+            22.597679764699556
+          ],
+          [
+            72.8187782244776,
+            22.598041720708448
+          ],
+          [
+            72.81954403438483,
+            22.598883933630585
+          ],
+          [
+            72.82055172940917,
+            22.598959157272965
+          ]
+        ]
+      }
+    }
+  ]
+}

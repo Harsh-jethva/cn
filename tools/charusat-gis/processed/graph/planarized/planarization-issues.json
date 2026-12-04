@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-10-19T13:44:10.363801+00:00",
+  "validationSummary": {
+    "validationTimestamp": "2026-10-19T13:44:10.339386+00:00",
+    "totalNodes": 88,
+    "totalEdges": 108,
+    "totalLengthMeters": 5888.2,
+    "connectedComponentsCount": 2,
+    "invalidEndpointsCount": 0,
+    "duplicateNodesCount": 0,
+    "duplicateEdgesCount": 0,
+    "zeroLengthEdgesCount": 0,
+    "selfLoopsCount": 0,
+    "invalidLineStringsCount": 0,
+    "unsegmentedCrossingsCount": 0,
+    "lengthConsistency": "PASS"
+  },
+  "selfLoops": [],
+  "duplicateNodes": [],
+  "duplicateEdges": [],
+  "zeroLengthEdges": [],
+  "unsegmentedCrossings": []
+}

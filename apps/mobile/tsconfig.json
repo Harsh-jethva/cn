@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",
+    "outDir": "./dist",
+    "rootDir": "."
+  },
+  "references": [{ "path": "../../packages/shared" }, { "path": "../../packages/config" }],
+  "include": ["src/**/*", "App.tsx"]
+}

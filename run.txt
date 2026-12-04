@@ -1,0 +1,70 @@
+Follow these steps from the project root folder (c:\Users\Dax Chauhan\Downloads\xyz-main\xyz-main, where package.json is located). On Windows PowerShell, use corepack pnpm if pnpm is not directly on your PATH.
+
+Prerequisites
+Node.js >= 20 and corepack pnpm
+MongoDB running locally (defaults to mongodb://localhost:27017/campusnav_dev)
+Android Studio / Android SDK (adb on PATH, plus either an Android Emulator or a physical Android device with USB Debugging enabled)
+1. Build Workspace Packages
+
+Since the API and mobile app consume the shared workspace packages (@campusnav/shared, @campusnav/navigation, @campusnav/config), build them first:
+
+powershell
+cd "c:\Users\Dax Chauhan\Downloads\xyz-main\xyz-main"
+corepack pnpm install
+corepack pnpm --recursive run build
+2. Set Up .env and Seed Campus GIS Data
+
+Copy .env.example to .env in both the root folder and services/api/.env (because @campusnav/config in env.ts reads .env from the current package working directory):
+
+powershell
+Copy-Item .env.example .env
+Copy-Item .env.example services\api\.env
+
+Tip: Student login/registration restricts emails to ALLOWED_EMAIL_DOMAINS=charusat.edu.in,charusat.ac.in. Add another domain in services/api\.env if testing with non-CHARUSAT emails, and optionally add SEED_DEV_FIXTURES=true if you also want synthetic sample facilities/events seeded on an empty DB.
+
+Make sure MongoDB is running, then seed the canonical CHARUSAT campus buildings, pedestrian graph, and gates via seed-charusat-gis.ts:
+
+powershell
+corepack pnpm --filter @campusnav/api exec tsx src/scripts/seed-charusat-gis.ts
+3. Start the Backend API Server (Terminal 1)
+powershell
+cd "c:\Users\Dax Chauhan\Downloads\xyz-main\xyz-main"
+corepack pnpm --filter @campusnav/api dev
+
+Confirm http://localhost:4000/health works in your browser (or Invoke-WebRequest http://localhost:4000/health). Keep this terminal running.
+
+4. Point the Mobile App to Your Backend (apps/mobile/.env)
+
+Per apps/mobile/src/config/env.ts and apps/mobile/README.md, choose the option matching how you run Android:
+
+Option A — Physical Android phone via USB (default):
+No apps/mobile/.env URL needed (defaults to http://127.0.0.1:4000/api/v1), just forward port 4000 over USB:
+powershell
+adb reverse tcp:4000 tcp:4000
+Option B — Android Emulator (Android Studio AVD):
+Create apps/mobile/.env with QEMU's host loopback IP:
+ini
+EXPO_PUBLIC_API_URL=http://10.0.2.2:4000/api/v1
+Option C — Physical Android phone on the same Wi-Fi (no USB):
+Find your PC IPv4 address (ipconfig) and set it in apps/mobile/.env (the API binds to HOST=0.0.0.0):
+ini
+EXPO_PUBLIC_API_URL=http://<YOUR_PC_LAN_IP>:4000/api/v1
+
+(Optional: If Google Map tiles appear blank on Android, set EXPO_PUBLIC_GOOGLE_MAPS_ANDROID_API_KEY=<YOUR_KEY> in apps/mobile/.env, read by app.config.ts.)
+
+5. Run the Mobile App on Android (Terminal 2)
+
+Make sure your emulator is open or your phone shows up in adb devices, then run:
+
+powershell
+cd "c:\Users\Dax Chauhan\Downloads\xyz-main\xyz-main"
+corepack pnpm --filter @campusnav/mobile android
+
+This runs expo run:android (apps/mobile/package.json) to compile and install the native Android dev build (with react-native-maps, expo-location, and expo-sqlite) and launch Metro.
+
+For subsequent runs once the app is already installed on your phone/emulator, you can just start Metro:
+
+powershell
+corepack pnpm --filter @campusnav/mobile dev
+
+(If you change anything in apps/mobile/.env, restart Metro with --clear: corepack pnpm --filter @campusnav/mobile exec expo start --clear.)

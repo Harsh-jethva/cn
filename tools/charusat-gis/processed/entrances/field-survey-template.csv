@@ -1,0 +1,23 @@
+facilityId,officialFacilityName,entranceId,latitude,longitude,gpsAccuracyMeters,timestamp,entranceType,publicAccess,pedestrianAccessible,accessibilityStatus,photoReference,surveyorId,notes
+CHARUSAT-LOC-ADMIN,Central Administrative Building,ENT-ADMIN-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-DEPSTAR,Devang Patel Institute of Advance Technology and Research (DEPSTAR),ENT-DEPSTAR-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-CSPIT-BLDG1,Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering,ENT-CSPIT-BLDG1-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-CSPIT-BLDG3,Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering,ENT-CSPIT-BLDG3-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-RPCP,Ramanbhai Patel College of Pharmacy,ENT-RPCP-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-PDPIAS,P D Patel Institute of Applied Sciences,ENT-PDPIAS-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-IIIM,Indukaka Ipcowala Institute of Management,ENT-IIIM-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-CMPICA,Smt. Chandaben Mohanbhai Patel Institute of Computer Applications,ENT-CMPICA-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-ARIP,Ashok & Rita Patel Institute of Physiotherapy,ENT-ARIP-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-MTIN,Manikaka Topawala Institute of Nursing,ENT-MTIN-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_1. Record physical doorway leaf/latch.
+CHARUSAT-LOC-WORKSHOP,Central Engineering Workshop,ENT-WORKSHOP-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-GIRLS-HOSTEL,"CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",ENT-GIRLS-HOSTEL-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-GATE-ECC,Main Entrance Gate Complex (E.C.C),ENT-GATE-ECC-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_3. Record physical doorway leaf/latch.
+CHARUSAT-LOC-HOSPITAL,CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block),ENT-HOSPITAL-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_3. Record physical doorway leaf/latch.
+CHARUSAT-LOC-ANNAPURNA,Tapas Annapurna & Dining Hall 1,ENT-ANNAPURNA-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-CANTEEN,Canteen & Gymnasium / Hari Om Food Plaza,ENT-CANTEEN-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-STAFF-QTR,Staff Quarters 1,ENT-STAFF-QTR-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_3. Record physical doorway leaf/latch.
+CHARUSAT-LOC-ANIMAL-HOUSE,Animal House (Research Facility),ENT-ANIMAL-HOUSE-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-WATER-WORKS,Chanchalben Jivabhai Patel Water Works & Overhead Tank,ENT-WATER-WORKS-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-OAT,Open Air Theater (Technology Zone),ENT-OAT-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.
+CHARUSAT-LOC-SPORTS-GROUND,Main Sports Ground (Athletics & Cricket Oval),ENT-SPORTS-GROUND-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_3. Record physical doorway leaf/latch.
+CHARUSAT-LOC-LAKE,Campus Retention Lake / Stormwater Catchment,ENT-LAKE-01,,,,,MAIN_ENTRANCE,true,true,UNKNOWN,,,Survey Priority: PRIORITY_2. Record physical doorway leaf/latch.

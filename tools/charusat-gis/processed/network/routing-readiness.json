@@ -1,0 +1,533 @@
+{
+  "auditTimestamp": "2026-10-19T13:08:36.483908+00:00",
+  "totalFacilitiesAudited": 22,
+  "readinessDistribution": {
+    "READY_FOR_GRAPH": 0,
+    "APPROACH_ONLY": 16,
+    "NETWORK_DISCONNECTED": 1,
+    "MISSING_APPROACH": 3,
+    "UNVERIFIED": 2
+  },
+  "entranceAudit": {
+    "totalVerifiedEntrances": 0,
+    "entranceStatus": "MISSING",
+    "facilitiesRequiringEntranceSurvey": 22
+  },
+  "accessibilityCoverage": {
+    "verifiedAccessibleEdgesCount": 0,
+    "unknownAccessibilityEdgesCount": 43,
+    "coveragePercentage": 0.0
+  },
+  "gateConnectivity": [
+    {
+      "gateId": "GATE-01",
+      "gateName": "Main Entrance Gate (E.C.C Main Gate)",
+      "coordinates": [
+        72.821434,
+        22.597938
+      ],
+      "nearestPedestrianEdge": "ROAD-OSM-1225576890",
+      "nearestPedestrianNode": "NODE-0170",
+      "distanceToEdgeMeters": 4.36,
+      "networkComponent": 1,
+      "connectivityStatus": "CONNECTED_TO_MAIN_NETWORK"
+    },
+    {
+      "gateId": "GATE-02",
+      "gateName": "Northern Campus Service Gate",
+      "coordinates": [
+        72.8206053,
+        22.6014905
+      ],
+      "nearestPedestrianEdge": "ROAD-OSM-654852056",
+      "nearestPedestrianNode": "NODE-0076",
+      "distanceToEdgeMeters": 0.0,
+      "networkComponent": 1,
+      "connectivityStatus": "CONNECTED_TO_MAIN_NETWORK"
+    },
+    {
+      "gateId": "GATE-03",
+      "gateName": "Healthcare Campus Utility Entrance",
+      "coordinates": [
+        72.82345,
+        22.60105
+      ],
+      "nearestPedestrianEdge": "PED-CAD-RADIAL-IIIM",
+      "nearestPedestrianNode": "NODE-0054",
+      "distanceToEdgeMeters": 135.06,
+      "networkComponent": 1,
+      "connectivityStatus": "CONNECTED_TO_MAIN_NETWORK"
+    }
+  ],
+  "facilityReadinessMatrix": [
+    {
+      "locationId": "CHARUSAT-LOC-ADMIN",
+      "name": "Central Administrative Building",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8203177,
+        22.5996633
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811519",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0028",
+      "nearestNodeDistanceMeters": 31.4,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811523-END",
+      "entranceCandidateDistanceMeters": 32.5,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-DEPSTAR",
+      "name": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8204225,
+        22.6007332
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811516",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0055",
+      "nearestNodeDistanceMeters": 28.09,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811516-END",
+      "entranceCandidateDistanceMeters": 34.63,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-CSPIT-BLDG1",
+      "name": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8190989,
+        22.5999808
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811515",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0016",
+      "nearestNodeDistanceMeters": 50.21,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811518-END",
+      "entranceCandidateDistanceMeters": 50.97,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-CSPIT-BLDG3",
+      "name": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8178444,
+        22.59925
+      ],
+      "nearestApproachDistanceMeters": 3.05,
+      "nearestApproachEdgeId": "ROAD-OSM-654852062",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0103",
+      "nearestNodeDistanceMeters": 43.68,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811518-END",
+      "entranceCandidateDistanceMeters": 202.51,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-RPCP",
+      "name": "Ramanbhai Patel College of Pharmacy",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8195551,
+        22.5992199
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811523",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0061",
+      "nearestNodeDistanceMeters": 37.23,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811523-END",
+      "entranceCandidateDistanceMeters": 66.48,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-PDPIAS",
+      "name": "P D Patel Institute of Applied Sciences",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8196619,
+        22.6016422
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811520",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0025",
+      "nearestNodeDistanceMeters": 29.6,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811520-END",
+      "entranceCandidateDistanceMeters": 62.36,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-IIIM",
+      "name": "Indukaka Ipcowala Institute of Management",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8209707,
+        22.5999922
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811521",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0030",
+      "nearestNodeDistanceMeters": 26.67,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811521-END",
+      "entranceCandidateDistanceMeters": 58.45,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-CMPICA",
+      "name": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8183052,
+        22.6032455
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-OSM-1506811513",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0002",
+      "nearestNodeDistanceMeters": 31.47,
+      "nearestNetworkComponent": 2,
+      "connectedToLargestComponent": false,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811513-END",
+      "entranceCandidateDistanceMeters": 31.47,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "NETWORK_DISCONNECTED"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-ARIP",
+      "name": "Ashok & Rita Patel Institute of Physiotherapy",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8200819,
+        22.6031233
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "ROAD-OSM-1506811526",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0177",
+      "nearestNodeDistanceMeters": 17.37,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+      "entranceCandidateDistanceMeters": 55.96,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-MTIN",
+      "name": "Manikaka Topawala Institute of Nursing",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.820698,
+        22.603625
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "ROAD-OSM-1506811528",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0180",
+      "nearestNodeDistanceMeters": 15.53,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+      "entranceCandidateDistanceMeters": 45.6,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-WORKSHOP",
+      "name": "Central Engineering Workshop",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8185323,
+        22.599677
+      ],
+      "nearestApproachDistanceMeters": 5.15,
+      "nearestApproachEdgeId": "ROAD-OSM-654852060",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0098",
+      "nearestNodeDistanceMeters": 33.48,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811518-END",
+      "entranceCandidateDistanceMeters": 117.87,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+      "name": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8185167,
+        22.6013264
+      ],
+      "nearestApproachDistanceMeters": 2.31,
+      "nearestApproachEdgeId": "ROAD-OSM-922403516",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0136",
+      "nearestNodeDistanceMeters": 50.54,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811520-END",
+      "entranceCandidateDistanceMeters": 85.99,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-GATE-ECC",
+      "name": "Main Entrance Gate Complex (E.C.C)",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8208763,
+        22.5974031
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "ROAD-OSM-654852052",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0169",
+      "nearestNodeDistanceMeters": 75.58,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": false,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811524-END",
+      "entranceCandidateDistanceMeters": 169.15,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-HOSPITAL",
+      "name": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8269823,
+        22.6038591
+      ],
+      "nearestApproachDistanceMeters": 356.54,
+      "nearestApproachEdgeId": "ROAD-OSM-922536943",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0168",
+      "nearestNodeDistanceMeters": 415.66,
+      "nearestNetworkComponent": 3,
+      "connectedToLargestComponent": false,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+      "entranceCandidateDistanceMeters": 608.08,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-ANNAPURNA",
+      "name": "Tapas Annapurna & Dining Hall 1",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8195162,
+        22.6037212
+      ],
+      "nearestApproachDistanceMeters": 38.92,
+      "nearestApproachEdgeId": "ROAD-OSM-1506811527",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0178",
+      "nearestNodeDistanceMeters": 57.88,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811513-END",
+      "entranceCandidateDistanceMeters": 105.31,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-CANTEEN",
+      "name": "Canteen & Gymnasium / Hari Om Food Plaza",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8187008,
+        22.5998104
+      ],
+      "nearestApproachDistanceMeters": 29.21,
+      "nearestApproachEdgeId": "ROAD-OSM-654852060",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0098",
+      "nearestNodeDistanceMeters": 52.31,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811518-END",
+      "entranceCandidateDistanceMeters": 95.99,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-STAFF-QTR",
+      "name": "Staff Quarters 1",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8280408,
+        22.6087237
+      ],
+      "nearestApproachDistanceMeters": 671.6,
+      "nearestApproachEdgeId": "ROAD-OSM-922424800",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0152",
+      "nearestNodeDistanceMeters": 691.1,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": false,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+      "entranceCandidateDistanceMeters": 897.45,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+      "name": "Animal House (Research Facility)",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8184871,
+        22.6003536
+      ],
+      "nearestApproachDistanceMeters": 3.64,
+      "nearestApproachEdgeId": "ROAD-OSM-654852060",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0092",
+      "nearestNodeDistanceMeters": 22.28,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811518-END",
+      "entranceCandidateDistanceMeters": 113.07,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-WATER-WORKS",
+      "name": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8199695,
+        22.603583
+      ],
+      "nearestApproachDistanceMeters": 5.86,
+      "nearestApproachEdgeId": "ROAD-OSM-1506811527",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0178",
+      "nearestNodeDistanceMeters": 14.54,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+      "entranceCandidateDistanceMeters": 105.07,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-OAT",
+      "name": "Open Air Theater (Technology Zone)",
+      "officialStatus": "LIKELY",
+      "buildingCentroid": [
+        72.8189544,
+        22.5977968
+      ],
+      "nearestApproachDistanceMeters": 0.0,
+      "nearestApproachEdgeId": "PED-CAD-LAKE-PROMENADE",
+      "nearestApproachEdgeTier": "C_OFFICIAL_UNVERIFIED",
+      "nearestNetworkNodeId": "NODE-0060",
+      "nearestNodeDistanceMeters": 32.62,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811524-END",
+      "entranceCandidateDistanceMeters": 187.55,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "UNVERIFIED"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-SPORTS-GROUND",
+      "name": "Main Sports Ground (Athletics & Cricket Oval)",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8225479,
+        22.5990318
+      ],
+      "nearestApproachDistanceMeters": 121.0,
+      "nearestApproachEdgeId": "ROAD-OSM-654852052",
+      "nearestApproachEdgeTier": "A_SURVEYED_SECONDARY",
+      "nearestNetworkNodeId": "NODE-0070",
+      "nearestNodeDistanceMeters": 162.41,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+      "entranceCandidateDistanceMeters": 175.01,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "locationId": "CHARUSAT-LOC-LAKE",
+      "name": "Campus Retention Lake / Stormwater Catchment",
+      "officialStatus": "VERIFIED",
+      "buildingCentroid": [
+        72.8198177,
+        22.5984419
+      ],
+      "nearestApproachDistanceMeters": 16.07,
+      "nearestApproachEdgeId": "PED-CAD-LAKE-PROMENADE",
+      "nearestApproachEdgeTier": "C_OFFICIAL_UNVERIFIED",
+      "nearestNetworkNodeId": "NODE-0061",
+      "nearestNodeDistanceMeters": 56.47,
+      "nearestNetworkComponent": 1,
+      "connectedToLargestComponent": true,
+      "withinCampusBoundary": true,
+      "entranceCandidateId": "ENT-CAND-PED-OSM-1506811524-END",
+      "entranceCandidateDistanceMeters": 73.58,
+      "entranceStatus": "MISSING",
+      "routingReadiness": "UNVERIFIED"
+    }
+  ],
+  "criticalGapsList": [
+    "GAP-1: Zero verified building entrance door latches/thresholds (all 22 facilities require on-ground doorway geocoding).",
+    "GAP-2: CMPICA pedestrian walkway (PED-OSM-1506811513) is isolated by a ~45m gap from the central service road network.",
+    "GAP-3: Complete lack of digitized pedestrian pathways in the eastern Healthcare Zone (Hospital and Staff Quarters lack approach paths).",
+    "GAP-4: Central Vista radial walkway spines exist only as unverified CAD geometry and have not been surveyed on the ground.",
+    "GAP-5: Zero accessibility/wheelchair attributes exist in raw OSM/Overture datasets."
+  ]
+}

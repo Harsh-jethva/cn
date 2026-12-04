@@ -1,0 +1,155 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "comparison": {
+      "officialTitleDeedAreaSqM": 485623.0,
+      "officialTitleDeedAcres": 120.0,
+      "osmDigitizedAreaSqM": 463638.7,
+      "osmDigitizedAcres": 114.57,
+      "areaDifferenceSqM": 21984.3,
+      "areaDifferenceAcres": 5.43,
+      "areaDifferencePercentage": 4.53,
+      "explanation": "OSM boundary Way 1340566550 primarily encloses the Technology Zone (114.57 acres). The official 120-acre institutional boundary includes the contiguous Healthcare Zone parcels to the east."
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "boundaryType": "OFFICIAL_INSTITUTIONAL_PARCEL",
+        "source": "CHARUSAT Green Audit Report Annexure-V & Master Plan 2011",
+        "areaAcres": 120.0,
+        "areaSqM": 485623.0,
+        "provenance": {
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81726344667301,
+              22.60199367548301
+            ],
+            [
+              72.81825721957323,
+              22.604487521604725
+            ],
+            [
+              72.82136741131143,
+              22.60748348640281
+            ],
+            [
+              72.82288212836654,
+              22.609302151527647
+            ],
+            [
+              72.82329789979664,
+              22.609462237165395
+            ],
+            [
+              72.82665489612101,
+              22.60819006050748
+            ],
+            [
+              72.82967085662335,
+              22.607318286262085
+            ],
+            [
+              72.83121639856193,
+              22.606584089627024
+            ],
+            [
+              72.82863239746499,
+              22.604025304480206
+            ],
+            [
+              72.82544934820308,
+              22.60045393615623
+            ],
+            [
+              72.82423247102946,
+              22.59857792455809
+            ],
+            [
+              72.82406804054179,
+              22.598498974827372
+            ],
+            [
+              72.8192632257426,
+              22.59730578472094
+            ],
+            [
+              72.81787382409367,
+              22.597146145907065
+            ],
+            [
+              72.81726344667301,
+              22.60199367548301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundaryType": "OPENSTREETMAP_CAMPUS_BOUNDARY",
+        "source": "OpenStreetMap Way 1340566550",
+        "areaAcres": 114.57,
+        "areaSqM": 463638.7,
+        "provenance": {
+          "sourceAuthority": "SECONDARY",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8168978,
+              22.6056439
+            ],
+            [
+              72.8178979,
+              22.6002802
+            ],
+            [
+              72.8169879,
+              22.5995333
+            ],
+            [
+              72.8177168,
+              22.5983717
+            ],
+            [
+              72.8186007,
+              22.5988031
+            ],
+            [
+              72.8195786,
+              22.5967833
+            ],
+            [
+              72.8233418,
+              22.5985617
+            ],
+            [
+              72.8233507,
+              22.6039116
+            ],
+            [
+              72.8168978,
+              22.6056439
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

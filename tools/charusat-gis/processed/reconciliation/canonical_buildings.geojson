@@ -1,0 +1,3433 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-ADMIN",
+        "officialName": "Central Administrative Building",
+        "officialBuildingNumber": null,
+        "abbreviation": "ADMIN",
+        "category": "Administration",
+        "officialAreaSqM": 2105.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 1, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574608",
+        "matchedOverture": true,
+        "centroid": [
+          72.8203177,
+          22.5996633
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8199439,
+              22.5998532
+            ],
+            [
+              72.8200332,
+              22.5999053
+            ],
+            [
+              72.8200886,
+              22.5999377
+            ],
+            [
+              72.8201602,
+              22.5999795
+            ],
+            [
+              72.8203059,
+              22.6000646
+            ],
+            [
+              72.8206786,
+              22.5994453
+            ],
+            [
+              72.8205418,
+              22.5993674
+            ],
+            [
+              72.8204554,
+              22.5993182
+            ],
+            [
+              72.8203591,
+              22.5992634
+            ],
+            [
+              72.8199439,
+              22.5998532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-DEPSTAR",
+        "officialName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+        "officialBuildingNumber": "Building 2",
+        "abbreviation": "DEPSTAR",
+        "category": "Academic / Engineering",
+        "officialAreaSqM": 3017.36,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 2, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574600",
+        "matchedOverture": true,
+        "centroid": [
+          72.8204225,
+          22.6007332
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8199107,
+              22.600895
+            ],
+            [
+              72.8200971,
+              22.6006418
+            ],
+            [
+              72.8201126,
+              22.6006206
+            ],
+            [
+              72.8201372,
+              22.6005873
+            ],
+            [
+              72.8201592,
+              22.6005573
+            ],
+            [
+              72.820206,
+              22.6004937
+            ],
+            [
+              72.8203947,
+              22.6002374
+            ],
+            [
+              72.820944,
+              22.6006038
+            ],
+            [
+              72.8204328,
+              22.6012163
+            ],
+            [
+              72.8199107,
+              22.600895
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-CSPIT-BLDG1",
+        "officialName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+        "officialBuildingNumber": "Building 1",
+        "abbreviation": "CSPIT-1",
+        "category": "Academic / Engineering",
+        "officialAreaSqM": 4151.91,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 3, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574603",
+        "matchedOverture": true,
+        "centroid": [
+          72.8190989,
+          22.5999808
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8193113,
+              22.6004829
+            ],
+            [
+              72.8193954,
+              22.6003692
+            ],
+            [
+              72.8194486,
+              22.6002972
+            ],
+            [
+              72.8195628,
+              22.6001427
+            ],
+            [
+              72.8197072,
+              22.5999475
+            ],
+            [
+              72.8188433,
+              22.5994823
+            ],
+            [
+              72.8188143,
+              22.5995285
+            ],
+            [
+              72.8185114,
+              22.6000103
+            ],
+            [
+              72.8193113,
+              22.6004829
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-CSPIT-BLDG3",
+        "officialName": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+        "officialBuildingNumber": "Building 3",
+        "abbreviation": "CSPIT-3",
+        "category": "Academic / Engineering",
+        "officialAreaSqM": 4577.19,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 4, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574604",
+        "matchedOverture": true,
+        "centroid": [
+          72.8178444,
+          22.59925
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8178794,
+              22.599881
+            ],
+            [
+              72.8184394,
+              22.5990059
+            ],
+            [
+              72.8177275,
+              22.598681
+            ],
+            [
+              72.8173315,
+              22.5992644
+            ],
+            [
+              72.8175275,
+              22.5996632
+            ],
+            [
+              72.8178794,
+              22.599881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-RPCP",
+        "officialName": "Ramanbhai Patel College of Pharmacy",
+        "officialBuildingNumber": null,
+        "abbreviation": "RPCP",
+        "category": "Academic / Pharmacy",
+        "officialAreaSqM": 4124.45,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 5, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574602",
+        "matchedOverture": true,
+        "centroid": [
+          72.8195551,
+          22.5992199
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8189193,
+              22.5994527
+            ],
+            [
+              72.8194232,
+              22.5986441
+            ],
+            [
+              72.8201831,
+              22.5989801
+            ],
+            [
+              72.8199514,
+              22.5993709
+            ],
+            [
+              72.8198944,
+              22.599467
+            ],
+            [
+              72.8196992,
+              22.5997961
+            ],
+            [
+              72.8189193,
+              22.5994527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-PDPIAS",
+        "officialName": "P D Patel Institute of Applied Sciences",
+        "officialBuildingNumber": null,
+        "abbreviation": "PDPIAS",
+        "category": "Academic / Applied Sciences",
+        "officialAreaSqM": 4040.86,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 6, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574599",
+        "matchedOverture": true,
+        "centroid": [
+          72.8196619,
+          22.6016422
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8191278,
+              22.6019139
+            ],
+            [
+              72.8194707,
+              22.6014182
+            ],
+            [
+              72.8197026,
+              22.6010828
+            ],
+            [
+              72.8202016,
+              22.6013632
+            ],
+            [
+              72.8196104,
+              22.6022093
+            ],
+            [
+              72.8191278,
+              22.6019139
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-IIIM",
+        "officialName": "Indukaka Ipcowala Institute of Management",
+        "officialBuildingNumber": null,
+        "abbreviation": "IIIM",
+        "category": "Academic / Management",
+        "officialAreaSqM": 3136.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 7, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574601",
+        "matchedOverture": true,
+        "centroid": [
+          72.8209707,
+          22.5999922
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.820519,
+              22.6002103
+            ],
+            [
+              72.8209255,
+              22.600496
+            ],
+            [
+              72.8214325,
+              22.5997628
+            ],
+            [
+              72.8209963,
+              22.5995012
+            ],
+            [
+              72.8208342,
+              22.599742
+            ],
+            [
+              72.8207412,
+              22.5998801
+            ],
+            [
+              72.820519,
+              22.6002103
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-CMPICA",
+        "officialName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+        "officialBuildingNumber": null,
+        "abbreviation": "CMPICA",
+        "category": "Academic / Computer Applications",
+        "officialAreaSqM": 3076.99,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 8, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574598",
+        "matchedOverture": true,
+        "centroid": [
+          72.8183052,
+          22.6032455
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.817776,
+              22.6033869
+            ],
+            [
+              72.8183404,
+              22.6027433
+            ],
+            [
+              72.8188605,
+              22.6030906
+            ],
+            [
+              72.8185436,
+              22.6034236
+            ],
+            [
+              72.8182187,
+              22.6037649
+            ],
+            [
+              72.817776,
+              22.6033869
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-ARIP",
+        "officialName": "Ashok & Rita Patel Institute of Physiotherapy",
+        "officialBuildingNumber": null,
+        "abbreviation": "ARIP",
+        "category": "Academic / Healthcare",
+        "officialAreaSqM": 1748.61,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 9, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574606",
+        "matchedOverture": true,
+        "centroid": [
+          72.8200819,
+          22.6031233
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8196286,
+              22.6034305
+            ],
+            [
+              72.8198423,
+              22.6035816
+            ],
+            [
+              72.8205332,
+              22.6028345
+            ],
+            [
+              72.820306,
+              22.6026667
+            ],
+            [
+              72.8196286,
+              22.6034305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-MTIN",
+        "officialName": "Manikaka Topawala Institute of Nursing",
+        "officialBuildingNumber": null,
+        "abbreviation": "MTIN",
+        "category": "Academic / Nursing",
+        "officialAreaSqM": 1815.73,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 10, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574607",
+        "matchedOverture": true,
+        "centroid": [
+          72.820698,
+          22.603625
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8202923,
+              22.6038921
+            ],
+            [
+              72.8204923,
+              22.6040432
+            ],
+            [
+              72.821106,
+              22.6033549
+            ],
+            [
+              72.820915,
+              22.603206
+            ],
+            [
+              72.8205499,
+              22.6035975
+            ],
+            [
+              72.8202923,
+              22.6038921
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-WORKSHOP",
+        "officialName": "Central Engineering Workshop",
+        "officialBuildingNumber": null,
+        "abbreviation": "WORKSHOP",
+        "category": "Academic Support / Workshop",
+        "officialAreaSqM": 1325.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 11, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574611",
+        "matchedOverture": true,
+        "centroid": [
+          72.8185323,
+          22.599677
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81847,
+              22.5999702
+            ],
+            [
+              72.8182618,
+              22.5998395
+            ],
+            [
+              72.8185658,
+              22.5993896
+            ],
+            [
+              72.8188143,
+              22.5995285
+            ],
+            [
+              72.81847,
+              22.5999702
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+        "officialName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+        "officialBuildingNumber": "Hostels 1-4",
+        "abbreviation": "GH-COMPLEX",
+        "category": "Residential / Hostels",
+        "officialAreaSqM": 5808.57,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 13-16, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574605",
+        "matchedOverture": true,
+        "centroid": [
+          72.8185167,
+          22.6013264
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8180624,
+              22.6020817
+            ],
+            [
+              72.8187345,
+              22.6022133
+            ],
+            [
+              72.8189483,
+              22.6019595
+            ],
+            [
+              72.8189432,
+              22.6014941
+            ],
+            [
+              72.81932,
+              22.6010523
+            ],
+            [
+              72.8190807,
+              22.6007937
+            ],
+            [
+              72.8183679,
+              22.6003189
+            ],
+            [
+              72.8180064,
+              22.6008924
+            ],
+            [
+              72.8180522,
+              22.6012215
+            ],
+            [
+              72.8180471,
+              22.6013672
+            ],
+            [
+              72.817874,
+              22.601574
+            ],
+            [
+              72.8178332,
+              22.6018608
+            ],
+            [
+              72.8180624,
+              22.6020817
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-GATE-ECC",
+        "officialName": "Main Entrance Gate Complex (E.C.C)",
+        "officialBuildingNumber": null,
+        "abbreviation": "GATE-ECC",
+        "category": "Security / Entry Gate",
+        "officialAreaSqM": 77.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 36, Page 29) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1225577693",
+        "matchedOverture": false,
+        "centroid": [
+          72.8208763,
+          22.5974031
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8217399,
+              22.5978689
+            ],
+            [
+              72.8215919,
+              22.5977879
+            ],
+            [
+              72.8215126,
+              22.5977445
+            ],
+            [
+              72.8205391,
+              22.5972116
+            ],
+            [
+              72.8203509,
+              22.5971295
+            ],
+            [
+              72.8217399,
+              22.5978689
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-HOSPITAL",
+        "officialName": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+        "officialBuildingNumber": null,
+        "abbreviation": "HOSPITAL",
+        "category": "Healthcare / Hospital",
+        "officialAreaSqM": 11000.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 71-72, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8269823,
+          22.6038591
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.82755758092577,
+              22.603866896689922
+            ],
+            [
+              72.82755563282625,
+              22.60381450098378
+            ],
+            [
+              72.82754816287851,
+              22.603762534869063
+            ],
+            [
+              72.82753524302844,
+              22.603711498807606
+            ],
+            [
+              72.82751699770708,
+              22.60366188430373
+            ],
+            [
+              72.82749360263216,
+              22.60361416917087
+            ],
+            [
+              72.82746528311557,
+              22.60356881293
+            ],
+            [
+              72.8274323118933,
+              22.603526252384256
+            ],
+            [
+              72.82739500649876,
+              22.603486897412427
+            ],
+            [
+              72.8273537262046,
+              22.603451127021597
+            ],
+            [
+              72.82730886856272,
+              22.603419285697303
+            ],
+            [
+              72.8272608655756,
+              22.603391680086002
+            ],
+            [
+              72.82721017953592,
+              22.60336857604204
+            ],
+            [
+              72.82715729857455,
+              22.603350196067417
+            ],
+            [
+              72.82710273195964,
+              22.60333671716908
+            ],
+            [
+              72.82704700519236,
+              22.603328269154346
+            ],
+            [
+              72.82699065494614,
+              22.603324933380822
+            ],
+            [
+              72.82693422389853,
+              22.603326741972992
+            ],
+            [
+              72.82687825550505,
+              22.603333677512822
+            ],
+            [
+              72.82682328876571,
+              22.603345673207546
+            ],
+            [
+              72.82676985303443,
+              22.60336261353291
+            ],
+            [
+              72.8267184629212,
+              22.60338433534569
+            ],
+            [
+              72.82666961333642,
+              22.603410629454782
+            ],
+            [
+              72.82662377472468,
+              22.603441242635782
+            ],
+            [
+              72.82658138853438,
+              22.603475880069603
+            ],
+            [
+              72.82654286296636,
+              22.603514208181583
+            ],
+            [
+              72.82650856904284,
+              22.60355585785396
+            ],
+            [
+              72.82647883703417,
+              22.60360042798051
+            ],
+            [
+              72.82645395327818,
+              22.603647489329333
+            ],
+            [
+              72.82643415742241,
+              22.60369658867649
+            ],
+            [
+              72.82641964011623,
+              22.60374725317068
+            ],
+            [
+              72.82641054117435,
+              22.603798994886997
+            ],
+            [
+              72.82640694823041,
+              22.603851315525773
+            ],
+            [
+              72.82640889589251,
+              22.60390371121153
+            ],
+            [
+              72.82641636540994,
+              22.60395567734546
+            ],
+            [
+              72.82642928485335,
+              22.60400671346501
+            ],
+            [
+              72.82644752980731,
+              22.60405632806362
+            ],
+            [
+              72.8264709245682,
+              22.604104043324206
+            ],
+            [
+              72.82649924383622,
+              22.604149399720903
+            ],
+            [
+              72.82653221488492,
+              22.60419196044455
+            ],
+            [
+              72.82656952018756,
+              22.604231315609567
+            ],
+            [
+              72.82661080047504,
+              22.604267086201418
+            ],
+            [
+              72.82665565819569,
+              22.604298927726838
+            ],
+            [
+              72.82670366134403,
+              22.604326533531665
+            ],
+            [
+              72.82675434762116,
+              22.604349637754094
+            ],
+            [
+              72.82680722888709,
+              22.604368017885278
+            ],
+            [
+              72.82686179586197,
+              22.604381496912243
+            ],
+            [
+              72.82691752303082,
+              22.60438994502274
+            ],
+            [
+              72.82697387370472,
+              22.604393280855476
+            ],
+            [
+              72.82703030518974,
+              22.60439147228369
+            ],
+            [
+              72.82708627401354,
+              22.604384536724645
+            ],
+            [
+              72.82714124115955,
+              22.604372540971827
+            ],
+            [
+              72.82719467725823,
+              22.604355600551724
+            ],
+            [
+              72.82724606768548,
+              22.604333878611225
+            ],
+            [
+              72.82729491751883,
+              22.60430758434632
+            ],
+            [
+              72.82734075630415,
+              22.6042769709874
+            ],
+            [
+              72.82738314258634,
+              22.604242333360396
+            ],
+            [
+              72.82742166816104,
+              22.6042040050474
+            ],
+            [
+              72.82745596200579,
+              22.60416235517389
+            ],
+            [
+              72.82748569385325,
+              22.604117784853816
+            ],
+            [
+              72.82751057737181,
+              22.604070723326526
+            ],
+            [
+              72.827530372923,
+              22.604021623822803
+            ],
+            [
+              72.82754488986922,
+              22.603970959199984
+            ],
+            [
+              72.8275539884095,
+              22.603919217387915
+            ],
+            [
+              72.82755758092577,
+              22.603866896689922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-ANNAPURNA",
+        "officialName": "Tapas Annapurna & Dining Hall 1",
+        "officialBuildingNumber": null,
+        "abbreviation": "ANNAPURNA",
+        "category": "Dining / Food Service",
+        "officialAreaSqM": 1132.34,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 17-18, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8195162,
+          22.6037212
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81970077506308,
+              22.603723686603644
+            ],
+            [
+              72.81970015098703,
+              22.603706875871197
+            ],
+            [
+              72.81969775526771,
+              22.60369020288276
+            ],
+            [
+              72.81969361097782,
+              22.603673828208287
+            ],
+            [
+              72.81968775802974,
+              22.60365790954476
+            ],
+            [
+              72.81968025279114,
+              22.60364260019747
+            ],
+            [
+              72.81967116754201,
+              22.60362804760361
+            ],
+            [
+              72.81966058977864,
+              22.603614391912394
+            ],
+            [
+              72.81964862137093,
+              22.60360176463532
+            ],
+            [
+              72.81963537758132,
+              22.603590287379678
+            ],
+            [
+              72.81962098595476,
+              22.60358007067743
+            ],
+            [
+              72.81960558509036,
+              22.603571212920688
+            ],
+            [
+              72.81958932330664,
+              22.60356379941422
+            ],
+            [
+              72.81957235721309,
+              22.60355790155388
+            ],
+            [
+              72.81955485020204,
+              22.603553576139046
+            ],
+            [
+              72.81953697087502,
+              22.603550864825642
+            ],
+            [
+              72.81951889141914,
+              22.603549793724955
+            ],
+            [
+              72.8195007859488,
+              22.60355037315218
+            ],
+            [
+              72.81948282882897,
+              22.603552597527088
+            ],
+            [
+              72.81946519299582,
+              22.60355644542776
+            ],
+            [
+              72.8194480482915,
+              22.6035618797969
+            ],
+            [
+              72.81943155982837,
+              22.603568848298703
+            ],
+            [
+              72.81941588639884,
+              22.603577283822865
+            ],
+            [
+              72.81940117894624,
+              22.60358710513091
+            ],
+            [
+              72.81938757911111,
+              22.60359821763855
+            ],
+            [
+              72.81937521786718,
+              22.603610514326533
+            ],
+            [
+              72.81936421425998,
+              22.60362387677134
+            ],
+            [
+              72.81935467426035,
+              22.60363817628562
+            ],
+            [
+              72.819346689744,
+              22.603653275157512
+            ],
+            [
+              72.81934033760646,
+              22.6036690279769
+            ],
+            [
+              72.8193356790228,
+              22.603685283035748
+            ],
+            [
+              72.81933275885821,
+              22.603701883789142
+            ],
+            [
+              72.81933160523612,
+              22.603718670362902
+            ],
+            [
+              72.81933222926715,
+              22.603735481093235
+            ],
+            [
+              72.81933462494217,
+              22.60375215408364
+            ],
+            [
+              72.8193387691902,
+              22.603768528764075
+            ],
+            [
+              72.81934462210043,
+              22.60378444743734
+            ],
+            [
+              72.8193521273067,
+              22.60379975679777
+            ],
+            [
+              72.81936121253023,
+              22.60381430940766
+            ],
+            [
+              72.81937179027571,
+              22.60382796511719
+            ],
+            [
+              72.81938375867395,
+              22.60384059241415
+            ],
+            [
+              72.81939700246285,
+              22.603852069690486
+            ],
+            [
+              72.8194113940975,
+              22.603862286413438
+            ],
+            [
+              72.81942679497848,
+              22.60387114419011
+            ],
+            [
+              72.81944305678662,
+              22.603878557714953
+            ],
+            [
+              72.81946002291151,
+              22.603884455591427
+            ],
+            [
+              72.81947752995963,
+              22.60388878101951
+            ],
+            [
+              72.81949540932796,
+              22.603891492342786
+            ],
+            [
+              72.81951348882787,
+              22.60389256344958
+            ],
+            [
+              72.81953159434322,
+              22.603891984024468
+            ],
+            [
+              72.81954955150738,
+              22.603889759647597
+            ],
+            [
+              72.81956718738239,
+              22.603885911740953
+            ],
+            [
+              72.81958433212452,
+              22.603880477362075
+            ],
+            [
+              72.81960082062001,
+              22.603873508847137
+            ],
+            [
+              72.81961649407515,
+              22.603865073306945
+            ],
+            [
+              72.81963120154563,
+              22.603855251980583
+            ],
+            [
+              72.81964480139024,
+              22.60384413945306
+            ],
+            [
+              72.81965716263487,
+              22.603831842744384
+            ],
+            [
+              72.81966816623398,
+              22.603818480278868
+            ],
+            [
+              72.819677706217,
+              22.603804180744664
+            ],
+            [
+              72.81968569070897,
+              22.603789081854387
+            ],
+            [
+              72.81969204281515,
+              22.60377332901888
+            ],
+            [
+              72.81969670136176,
+              22.603757073946777
+            ],
+            [
+              72.81969962148501,
+              22.603740473183507
+            ],
+            [
+              72.81970077506308,
+              22.603723686603644
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-CANTEEN",
+        "officialName": "Canteen & Gymnasium / Hari Om Food Plaza",
+        "officialBuildingNumber": null,
+        "abbreviation": "CANTEEN",
+        "category": "Amenities / Food Service",
+        "officialAreaSqM": 537.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 19 & 46, Pages 28-29)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8187008,
+          22.5998104
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81882794604665,
+              22.599812089814417
+            ],
+            [
+              72.81882751633206,
+              22.59980051309824
+            ],
+            [
+              72.81882586660954,
+              22.59978903123557
+            ],
+            [
+              72.81882301276713,
+              22.59977775480303
+            ],
+            [
+              72.81881898228919,
+              22.59976679239877
+            ],
+            [
+              72.81881381399164,
+              22.599756249596687
+            ],
+            [
+              72.81880755764827,
+              22.599746227929625
+            ],
+            [
+              72.81880027351126,
+              22.599736823911606
+            ],
+            [
+              72.81879203173094,
+              22.59972812810835
+            ],
+            [
+              72.81878291168022,
+              22.599720224265052
+            ],
+            [
+              72.8187730011902,
+              22.59971318849991
+            ],
+            [
+              72.81876239570424,
+              22.59970708857104
+            ],
+            [
+              72.81875119735886,
+              22.599701983223955
+            ],
+            [
+              72.81873951400009,
+              22.59969792162582
+            ],
+            [
+              72.81872745814485,
+              22.599694942891926
+            ],
+            [
+              72.81871514589734,
+              22.599693075709023
+            ],
+            [
+              72.81870269583098,
+              22.599692338059043
+            ],
+            [
+              72.8186902278464,
+              22.5996927370459
+            ],
+            [
+              72.8186778620168,
+              22.599694268827136
+            ],
+            [
+              72.81866571743157,
+              22.59969691865086
+            ],
+            [
+              72.81865391104945,
+              22.599700660997865
+            ],
+            [
+              72.81864255657206,
+              22.59970545982738
+            ],
+            [
+              72.818631763349,
+              22.59971126892413
+            ],
+            [
+              72.81862163532477,
+              22.599718032343457
+            ],
+            [
+              72.81861227003762,
+              22.599725684950045
+            ],
+            [
+              72.81860375768036,
+              22.59973415304526
+            ],
+            [
+              72.8185961802316,
+              22.599743355076864
+            ],
+            [
+              72.8185896106664,
+              22.599753202424385
+            ],
+            [
+              72.81858411225333,
+              22.599763600252626
+            ],
+            [
+              72.81857973794534,
+              22.599774448424938
+            ],
+            [
+              72.81857652986959,
+              22.599785642467623
+            ],
+            [
+              72.81857451892186,
+              22.599797074575996
+            ],
+            [
+              72.81857372446895,
+              22.59980863465268
+            ],
+            [
+              72.81857415416218,
+              22.599820211367867
+            ],
+            [
+              72.8185758038637,
+              22.599831693231454
+            ],
+            [
+              72.81857865768626,
+              22.59984296966683
+            ],
+            [
+              72.81858268814628,
+              22.599853932075703
+            ],
+            [
+              72.81858785642848,
+              22.59986447488402
+            ],
+            [
+              72.81859411275971,
+              22.59987449655868
+            ],
+            [
+              72.81860139688824,
+              22.59988390058538
+            ],
+            [
+              72.81860963866407,
+              22.599892596398067
+            ],
+            [
+              72.81861875871445,
+              22.599900500251174
+            ],
+            [
+              72.81862866920832,
+              22.599907536026137
+            ],
+            [
+              72.81863927470212,
+              22.599913635964455
+            ],
+            [
+              72.81865047305908,
+              22.599918741320256
+            ],
+            [
+              72.81866215643271,
+              22.59992280292604
+            ],
+            [
+              72.81867421230552,
+              22.59992578166622
+            ],
+            [
+              72.81868652457261,
+              22.599927648853797
+            ],
+            [
+              72.81869897465985,
+              22.59992838650668
+            ],
+            [
+              72.81871144266579,
+              22.599927987520818
+            ],
+            [
+              72.8187238085164,
+              22.599926455738657
+            ],
+            [
+              72.81873595312146,
+              22.599923805912105
+            ],
+            [
+              72.81874775952154,
+              22.599920063560482
+            ],
+            [
+              72.81875911401427,
+              22.59991526472474
+            ],
+            [
+              72.81876990724945,
+              22.599909455620384
+            ],
+            [
+              72.81878003528217,
+              22.599902692192384
+            ],
+            [
+              72.8187894005738,
+              22.599895039576364
+            ],
+            [
+              72.81879791293142,
+              22.599886571471327
+            ],
+            [
+              72.81880549037633,
+              22.599877369429915
+            ],
+            [
+              72.81881205993368,
+              22.599867522072945
+            ],
+            [
+              72.81881755833516,
+              22.599857124235985
+            ],
+            [
+              72.8188219326283,
+              22.599846276056027
+            ],
+            [
+              72.81882514068647,
+              22.599835082007054
+            ],
+            [
+              72.81882715161461,
+              22.599823649894002
+            ],
+            [
+              72.81882794604665,
+              22.599812089814417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-STAFF-QTR",
+        "officialName": "Staff Quarters 1",
+        "officialBuildingNumber": null,
+        "abbreviation": "STAFF-QTR",
+        "category": "Residential",
+        "officialAreaSqM": 1195.42,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 62, Page 30)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8280408,
+          22.6087237
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.82823046546828,
+              22.608726246688963
+            ],
+            [
+              72.82822982320961,
+              22.60870897401753
+            ],
+            [
+              72.82822736056295,
+              22.608691842967048
+            ],
+            [
+              72.82822310124558,
+              22.608675018518905
+            ],
+            [
+              72.82821708627773,
+              22.608658662701618
+            ],
+            [
+              72.82820937358737,
+              22.608642933030513
+            ],
+            [
+              72.82820003745243,
+              22.60862798099071
+            ],
+            [
+              72.82818916778541,
+              22.608613950578306
+            ],
+            [
+              72.82817686926737,
+              22.608600976913532
+            ],
+            [
+              72.82816326033992,
+              22.608589184939596
+            ],
+            [
+              72.82814847206448,
+              22.608578688219325
+            ],
+            [
+              72.82813264686014,
+              22.60856958784156
+            ],
+            [
+              72.82811593713195,
+              22.60856197144762
+            ],
+            [
+              72.8280985038034,
+              22.608555912387246
+            ],
+            [
+              72.82808051476651,
+              22.60855146901227
+            ],
+            [
+              72.82806214326494,
+              22.60854868411462
+            ],
+            [
+              72.82804356622567,
+              22.60854758451422
+            ],
+            [
+              72.82802496255509,
+              22.60854818080075
+            ],
+            [
+              72.82800651141604,
+              22.608550467231595
+            ],
+            [
+              72.82798839050237,
+              22.608554421787215
+            ],
+            [
+              72.82797077432775,
+              22.608560006383176
+            ],
+            [
+              72.82795383254505,
+              22.60856716723689
+            ],
+            [
+              72.82793772831234,
+              22.608575835385643
+            ],
+            [
+              72.82792261672184,
+              22.608585927350667
+            ],
+            [
+              72.82790864330612,
+              22.608597345941096
+            ],
+            [
+              72.8278959426367,
+              22.608609981189954
+            ],
+            [
+              72.82788463702795,
+              22.60862371141322
+            ],
+            [
+              72.82787483535918,
+              22.608638404381644
+            ],
+            [
+              72.82786663202609,
+              22.60865391859421
+            ],
+            [
+              72.8278601060316,
+              22.60867010464085
+            ],
+            [
+              72.8278553202251,
+              22.60868680664133
+            ],
+            [
+              72.82785232069708,
+              22.60870386374647
+            ],
+            [
+              72.82785113633527,
+              22.608721111687156
+            ],
+            [
+              72.82785177854639,
+              22.608738384356382
+            ],
+            [
+              72.82785424114628,
+              22.60875551540895
+            ],
+            [
+              72.82785850041944,
+              22.608772339863417
+            ],
+            [
+              72.82786451534736,
+              22.608788695690997
+            ],
+            [
+              72.82787222800359,
+              22.60880442537599
+            ],
+            [
+              72.82788156411151,
+              22.608819377432727
+            ],
+            [
+              72.82789243375967,
+              22.608833407864477
+            ],
+            [
+              72.82790473226773,
+              22.608846381550247
+            ],
+            [
+              72.82791834119445,
+              22.608858173546036
+            ],
+            [
+              72.82793312947844,
+              22.60886867028817
+            ],
+            [
+              72.82794895470033,
+              22.60887777068697
+            ],
+            [
+              72.82796566445431,
+              22.608885387100305
+            ],
+            [
+              72.82798309781597,
+              22.608891446177694
+            ],
+            [
+              72.82800108689202,
+              22.60889588956665
+            ],
+            [
+              72.82801945843723,
+              22.608898674474705
+            ],
+            [
+              72.82803803552298,
+              22.608899774081536
+            ],
+            [
+              72.82805663924113,
+              22.60889917779722
+            ],
+            [
+              72.82807509042695,
+              22.60889689136429
+            ],
+            [
+              72.82809321138484,
+              22.608892936802345
+            ],
+            [
+              72.82811082759936,
+              22.608887352196092
+            ],
+            [
+              72.82812776941623,
+              22.60888019132849
+            ],
+            [
+              72.82814387367594,
+              22.6088715231628
+            ],
+            [
+              72.82815898528531,
+              22.608861431178433
+            ],
+            [
+              72.82817295871101,
+              22.608850012567007
+            ],
+            [
+              72.82818565938115,
+              22.60883737729629
+            ],
+            [
+              72.82819696498133,
+              22.60882364705116
+            ],
+            [
+              72.82820676663258,
+              22.60880895406171
+            ],
+            [
+              72.82821496993986,
+              22.608793439829746
+            ],
+            [
+              72.82822149590125,
+              22.60877725376609
+            ],
+            [
+              72.8282262816686,
+              22.60876055175163
+            ],
+            [
+              72.82822928115297,
+              22.60874349463608
+            ],
+            [
+              72.82823046546828,
+              22.608726246688963
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+        "officialName": "Animal House (Research Facility)",
+        "officialBuildingNumber": null,
+        "abbreviation": "ANIMAL-HOUSE",
+        "category": "Research Facility",
+        "officialAreaSqM": 64.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 20, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8184871,
+          22.6003536
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81853100345003,
+              22.60035421590018
+            ],
+            [
+              72.81853085511106,
+              22.60035021932337
+            ],
+            [
+              72.81853028559256,
+              22.600346255491495
+            ],
+            [
+              72.81852930037935,
+              22.600342362578424
+            ],
+            [
+              72.81852790895961,
+              22.60033857807502
+            ],
+            [
+              72.81852612473347,
+              22.600334938428126
+            ],
+            [
+              72.81852396488406,
+              22.600331478689526
+            ],
+            [
+              72.8185214502119,
+              22.600328232178367
+            ],
+            [
+              72.81851860493472,
+              22.60032523016032
+            ],
+            [
+              72.81851545645407,
+              22.600322501546433
+            ],
+            [
+              72.81851203509154,
+              22.600320072614743
+            ],
+            [
+              72.81850837379673,
+              22.60031796675716
+            ],
+            [
+              72.81850450782989,
+              22.600316204254252
+            ],
+            [
+              72.81850047442236,
+              22.600314802079854
+            ],
+            [
+              72.81849631241806,
+              22.600313773737653
+            ],
+            [
+              72.8184920618993,
+              22.60031312913115
+            ],
+            [
+              72.81848776380092,
+              22.60031287446824
+            ],
+            [
+              72.81848345951587,
+              22.60031301220146
+            ],
+            [
+              72.81847919049676,
+              22.600313541004372
+            ],
+            [
+              72.81847499785653,
+              22.600314455784304
+            ],
+            [
+              72.81847092197256,
+              22.600315747731447
+            ],
+            [
+              72.81846700209782,
+              22.600317404403633
+            ],
+            [
+              72.81846327598281,
+              22.600319409846232
+            ],
+            [
+              72.81845977951205,
+              22.600321744745735
+            ],
+            [
+              72.81845654635845,
+              22.600324386615796
+            ],
+            [
+              72.81845360765901,
+              22.600327310013792
+            ],
+            [
+              72.81845099171503,
+              22.60033048678581
+            ],
+            [
+              72.81844872371948,
+              22.60033388633781
+            ],
+            [
+              72.81844682551444,
+              22.600337475930285
+            ],
+            [
+              72.81844531538066,
+              22.600341220993496
+            ],
+            [
+              72.81844420786157,
+              22.600345085460447
+            ],
+            [
+              72.81844351362322,
+              22.60034903211422
+            ],
+            [
+              72.81844323935155,
+              22.6003530229464
+            ],
+            [
+              72.81844338768796,
+              22.6003570195231
+            ],
+            [
+              72.81844395720397,
+              22.600360983355092
+            ],
+            [
+              72.8184449424148,
+              22.6003648762685
+            ],
+            [
+              72.81844633383241,
+              22.60036866077245
+            ],
+            [
+              72.81844811805672,
+              22.600372300420087
+            ],
+            [
+              72.8184502779047,
+              22.600375760159594
+            ],
+            [
+              72.81845279257583,
+              22.600379006671787
+            ],
+            [
+              72.81845563785248,
+              22.600382008690968
+            ],
+            [
+              72.8184587863331,
+              22.60038473730602
+            ],
+            [
+              72.81846220769607,
+              22.600387166238878
+            ],
+            [
+              72.81846586899182,
+              22.600389272097583
+            ],
+            [
+              72.81846973496006,
+              22.60039103460153
+            ],
+            [
+              72.81847376836934,
+              22.600392436776843
+            ],
+            [
+              72.81847793037575,
+              22.600393465119794
+            ],
+            [
+              72.81848218089682,
+              22.60039410972686
+            ],
+            [
+              72.81848647899771,
+              22.60039436439011
+            ],
+            [
+              72.8184907832853,
+              22.60039422665701
+            ],
+            [
+              72.81849505230691,
+              22.600393697853985
+            ],
+            [
+              72.81849924494952,
+              22.600392783073712
+            ],
+            [
+              72.81850332083563,
+              22.600391491126018
+            ],
+            [
+              72.8185072407122,
+              22.600389834453097
+            ],
+            [
+              72.81851096682864,
+              22.60038782900959
+            ],
+            [
+              72.81851446330042,
+              22.60038549410905
+            ],
+            [
+              72.81851769645456,
+              22.600382852237864
+            ],
+            [
+              72.81852063515403,
+              22.6003799288387
+            ],
+            [
+              72.81852325109755,
+              22.600376752065507
+            ],
+            [
+              72.81852551909215,
+              22.60037335251238
+            ],
+            [
+              72.81852741729583,
+              22.600369762918866
+            ],
+            [
+              72.81852892742785,
+              22.60036601785475
+            ],
+            [
+              72.81853003494483,
+              22.600362153387053
+            ],
+            [
+              72.81853072918085,
+              22.600358206732714
+            ],
+            [
+              72.81853100345003,
+              22.60035421590018
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-WATER-WORKS",
+        "officialName": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+        "officialBuildingNumber": null,
+        "abbreviation": "WATER-WORKS",
+        "category": "Utilities",
+        "officialAreaSqM": 237.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 37, Page 29) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8199695,
+          22.603583
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.82005396975568,
+              22.603584101898317
+            ],
+            [
+              72.82005368422429,
+              22.60357641108195
+            ],
+            [
+              72.82005258817678,
+              22.603568783284548
+            ],
+            [
+              72.82005069216888,
+              22.60356129196598
+            ],
+            [
+              72.82004801446026,
+              22.603554009271708
+            ],
+            [
+              72.82004458083884,
+              22.60354700533803
+            ],
+            [
+              72.82004042437238,
+              22.60354034761662
+            ],
+            [
+              72.82003558509,
+              22.603534100224927
+            ],
+            [
+              72.8200301095967,
+              22.603528323328685
+            ],
+            [
+              72.82002405062447,
+              22.60352307256251
+            ],
+            [
+              72.82001746652455,
+              22.603518398494096
+            ],
+            [
+              72.8200104207054,
+              22.603514346137196
+            ],
+            [
+              72.82000298102204,
+              22.603510954518175
+            ],
+            [
+              72.81999521912265,
+              22.603508256300124
+            ],
+            [
+              72.81998720975842,
+              22.603506277468295
+            ],
+            [
+              72.81997903006383,
+              22.603505037079906
+            ],
+            [
+              72.81997075881368,
+              22.60350454708051
+            ],
+            [
+              72.81996247566448,
+              22.603504812189083
+            ],
+            [
+              72.81995426038739,
+              22.603505829852462
+            ],
+            [
+              72.81994619209985,
+              22.603507590270013
+            ],
+            [
+              72.81993834850375,
+              22.603510076487947
+            ],
+            [
+              72.81993080513712,
+              22.603513264562668
+            ],
+            [
+              72.81992363464659,
+              22.603517123791317
+            ],
+            [
+              72.81991690608781,
+              22.603521617007452
+            ],
+            [
+              72.81991068426048,
+              22.603526700939014
+            ],
+            [
+              72.81990502908411,
+              22.60353232662501
+            ],
+            [
+              72.81989999502117,
+              22.603538439887075
+            ],
+            [
+              72.81989563055247,
+              22.60354498185121
+            ],
+            [
+              72.81989197771024,
+              22.603551889514804
+            ],
+            [
+              72.81988907167346,
+              22.603559096353308
+            ],
+            [
+              72.81988694042893,
+              22.603566532960997
+            ],
+            [
+              72.8198856045018,
+              22.603574127719313
+            ],
+            [
+              72.81988507675794,
+              22.603581807486595
+            ],
+            [
+              72.81988536227992,
+              22.603589498302526
+            ],
+            [
+              72.81988645831814,
+              22.603597126100333
+            ],
+            [
+              72.81988835431729,
+              22.603604617420153
+            ],
+            [
+              72.81989103201799,
+              22.603611900116462
+            ],
+            [
+              72.81989446563264,
+              22.603618904052897
+            ],
+            [
+              72.81989862209375,
+              22.60362556177766
+            ],
+            [
+              72.81990346137238,
+              22.603631809173187
+            ],
+            [
+              72.81990893686371,
+              22.603637586073585
+            ],
+            [
+              72.81991499583579,
+              22.603642836844088
+            ],
+            [
+              72.8199215799374,
+              22.603647510916844
+            ],
+            [
+              72.81992862576001,
+              22.603651563277914
+            ],
+            [
+              72.81993606544849,
+              22.603654954900776
+            ],
+            [
+              72.81994382735445,
+              22.60365765312221
+            ],
+            [
+              72.81995183672643,
+              22.603659631956802
+            ],
+            [
+              72.81996001642966,
+              22.603660872347266
+            ],
+            [
+              72.81996828768904,
+              22.603661362347935
+            ],
+            [
+              72.81997657084764,
+              22.603661097239797
+            ],
+            [
+              72.81998478613403,
+              22.60366007957601
+            ],
+            [
+              72.81999285443032,
+              22.603658319157223
+            ],
+            [
+              72.82000069803433,
+              22.603655832937243
+            ],
+            [
+              72.82000824140775,
+              22.60365264485978
+            ],
+            [
+              72.82001541190363,
+              22.60364878562777
+            ],
+            [
+              72.82002214046614,
+              22.603644292407797
+            ],
+            [
+              72.82002836229546,
+              22.60363920847208
+            ],
+            [
+              72.82003401747198,
+              22.60363358278175
+            ],
+            [
+              72.82003905153321,
+              22.603627469515345
+            ],
+            [
+              72.82004341599847,
+              22.60362092754704
+            ],
+            [
+              72.82004706883556,
+              22.6036140198796
+            ],
+            [
+              72.82004997486578,
+              22.603606813037725
+            ],
+            [
+              72.82005210610257,
+              22.603599376427262
+            ],
+            [
+              72.82005344202102,
+              22.603591781666882
+            ],
+            [
+              72.82005396975568,
+              22.603584101898317
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-OAT",
+        "officialName": "Open Air Theater (Technology Zone)",
+        "officialBuildingNumber": null,
+        "abbreviation": "OAT",
+        "category": "Assembly / Theater",
+        "officialAreaSqM": 2800.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 22, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "centroid": [
+          72.8189544,
+          22.5977968
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "LIKELY",
+          "confidence": "MEDIUM",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81924462387722,
+              22.59780071687088
+            ],
+            [
+              72.81924364254385,
+              22.597774281987256
+            ],
+            [
+              72.81923987542237,
+              22.5977480637076
+            ],
+            [
+              72.81923335879381,
+              22.59772231452819
+            ],
+            [
+              72.81922415541837,
+              22.59769728242752
+            ],
+            [
+              72.81921235393092,
+              22.59767320847803
+            ],
+            [
+              72.81919806798739,
+              22.597650324524558
+            ],
+            [
+              72.81918143517012,
+              22.597628850951512
+            ],
+            [
+              72.81916261566292,
+              22.597608994560485
+            ],
+            [
+              72.8191417907082,
+              22.597590946578677
+            ],
+            [
+              72.81911916086173,
+              22.59757488081727
+            ],
+            [
+              72.81909494406099,
+              22.5975609519976
+            ],
+            [
+              72.81906937352646,
+              22.5975492942611
+            ],
+            [
+              72.81904269551545,
+              22.597540019877503
+            ],
+            [
+              72.81901516695069,
+              22.5975332181636
+            ],
+            [
+              72.818987052946,
+              22.597528954623165
+            ],
+            [
+              72.81895862425313,
+              22.597527270316046
+            ],
+            [
+              72.81893015465437,
+              22.597528181462856
+            ],
+            [
+              72.8189019183259,
+              22.59753167928864
+            ],
+            [
+              72.81887418719747,
+              22.597537730107522
+            ],
+            [
+              72.81884722833345,
+              22.597546275647005
+            ],
+            [
+              72.81882130136114,
+              22.597557233609233
+            ],
+            [
+              72.81879665597029,
+              22.597570498463497
+            ],
+            [
+              72.81877352950858,
+              22.597585942462572
+            ],
+            [
+              72.81875214469582,
+              22.597603416872957
+            ],
+            [
+              72.81873270747914,
+              22.597622753407233
+            ],
+            [
+              72.81871540504953,
+              22.59764376584474
+            ],
+            [
+              72.81870040403912,
+              22.597666251824965
+            ],
+            [
+              72.81868784891644,
+              22.597689994796323
+            ],
+            [
+              72.81867786059505,
+              22.597714766101674
+            ],
+            [
+              72.81867053526905,
+              22.5977403271804
+            ],
+            [
+              72.81866594348669,
+              22.597766431865796
+            ],
+            [
+              72.81866412947078,
+              22.59779282875582
+            ],
+            [
+              72.81866511069285,
+              22.597819263634214
+            ],
+            [
+              72.81866887770481,
+              22.597845481918725
+            ],
+            [
+              72.81867539422987,
+              22.59787123111287
+            ],
+            [
+              72.81868459751179,
+              22.59789626323762
+            ],
+            [
+              72.8186963989193,
+              22.597920337219584
+            ],
+            [
+              72.81871068479954,
+              22.59794322121269
+            ],
+            [
+              72.81872731757258,
+              22.597964694830996
+            ],
+            [
+              72.81874613705638,
+              22.59798455127117
+            ],
+            [
+              72.81876696200933,
+              22.598002599304145
+            ],
+            [
+              72.8187895918758,
+              22.598018665116744
+            ],
+            [
+              72.81881380871751,
+              22.59803259398568
+            ],
+            [
+              72.81883937931244,
+              22.598044251767607
+            ],
+            [
+              72.81886605740091,
+              22.59805352619108
+            ],
+            [
+              72.81889358605724,
+              22.598060327937745
+            ],
+            [
+              72.8189217001641,
+              22.598064591502588
+            ],
+            [
+              72.81895012896578,
+              22.598066275824813
+            ],
+            [
+              72.81897859867587,
+              22.598065364683237
+            ],
+            [
+              72.81900683511383,
+              22.598061866852593
+            ],
+            [
+              72.81903456634578,
+              22.598055816018967
+            ],
+            [
+              72.8190615253033,
+              22.598047270455407
+            ],
+            [
+              72.81908745235555,
+              22.598036312460707
+            ],
+            [
+              72.8191120978097,
+              22.598023047566816
+            ],
+            [
+              72.81913522431562,
+              22.598007603522483
+            ],
+            [
+              72.8191566091518,
+              22.59799012906294
+            ],
+            [
+              72.81917604637023,
+              22.59797079247751
+            ],
+            [
+              72.81919334877986,
+              22.597949779988813
+            ],
+            [
+              72.81920834974929,
+              22.597927293959327
+            ],
+            [
+              72.81922090481159,
+              22.597903550942526
+            ],
+            [
+              72.81923089305552,
+              22.597878779597302
+            ],
+            [
+              72.81923821828993,
+              22.59785321848581
+            ],
+            [
+              72.81924280997013,
+              22.597827113776017
+            ],
+            [
+              72.81924462387722,
+              22.59780071687088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-SPORTS-GROUND",
+        "officialName": "Main Sports Ground (Athletics & Cricket Oval)",
+        "officialBuildingNumber": null,
+        "abbreviation": "SPORTS-GROUND",
+        "category": "Sports / Outdoor Facility",
+        "officialAreaSqM": 21978.0,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 58, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "POI-Ground",
+        "matchedOverture": false,
+        "centroid": [
+          72.8225479,
+          22.5990318
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.82288813317857,
+              22.599036428692113
+            ],
+            [
+              72.82288698189065,
+              22.599005437245296
+            ],
+            [
+              72.82288256460458,
+              22.598974699810427
+            ],
+            [
+              72.8228749238634,
+              22.5989445124057
+            ],
+            [
+              72.82286413325366,
+              22.598915165752043
+            ],
+            [
+              72.8228502966967,
+              22.5988869424733
+            ],
+            [
+              72.82283354744771,
+              22.598860114374432
+            ],
+            [
+              72.82281404681235,
+              22.598834939823895
+            ],
+            [
+              72.82279198259327,
+              22.598811661265483
+            ],
+            [
+              72.82276756728147,
+              22.59879050288348
+            ],
+            [
+              72.82274103600972,
+              22.598771668443646
+            ],
+            [
+              72.8227126442883,
+              22.59875533933092
+            ],
+            [
+              72.82268266554422,
+              22.59874167280261
+            ],
+            [
+              72.82265138848794,
+              22.598730800473966
+            ],
+            [
+              72.82261911433311,
+              22.598722827050647
+            ],
+            [
+              72.82258615389566,
+              22.598717829320446
+            ],
+            [
+              72.82255282460056,
+              22.598715855413744
+            ],
+            [
+              72.82251944742505,
+              22.59871692434006
+            ],
+            [
+              72.82248634380733,
+              22.598721025804927
+            ],
+            [
+              72.82245383255119,
+              22.598728120309097
+            ],
+            [
+              72.82242222675575,
+              22.598738139528916
+            ],
+            [
+              72.82239183080023,
+              22.598750986974295
+            ],
+            [
+              72.82236293741273,
+              22.59876653891795
+            ],
+            [
+              72.82233582485111,
+              22.598784645586942
+            ],
+            [
+              72.82231075422328,
+              22.598805132605055
+            ],
+            [
+              72.82228796697262,
+              22.598827802672087
+            ],
+            [
+              72.8222676825528,
+              22.59885243746389
+            ],
+            [
+              72.82225009631426,
+              22.59887879973498
+            ],
+            [
+              72.8222353776229,
+              22.59890663560325
+            ],
+            [
+              72.82222366822896,
+              22.59893567699497
+            ],
+            [
+              72.82221508090181,
+              22.598965644226443
+            ],
+            [
+              72.82220969834397,
+              22.598996248697507
+            ],
+            [
+              72.8222075723944,
+              22.599027195670853
+            ],
+            [
+              72.82220872352933,
+              22.599058187110508
+            ],
+            [
+              72.82221314066487,
+              22.599088924552074
+            ],
+            [
+              72.82222078126381,
+              22.599119111977085
+            ],
+            [
+              72.82223157174501,
+              22.59914845866385
+            ],
+            [
+              72.8222454081921,
+              22.599176681987252
+            ],
+            [
+              72.82226215735413,
+              22.599203510140608
+            ],
+            [
+              72.82228165792874,
+              22.599228684753367
+            ],
+            [
+              72.82230372211563,
+              22.599251963379345
+            ],
+            [
+              72.82232813742509,
+              22.59927312183166
+            ],
+            [
+              72.82235466872434,
+              22.599291956341855
+            ],
+            [
+              72.82238306050209,
+              22.59930828552228
+            ],
+            [
+              72.8224130393292,
+              22.59932195211303
+            ],
+            [
+              72.82244431649198,
+              22.59933282449646
+            ],
+            [
+              72.82247659077271,
+              22.599340797964803
+            ],
+            [
+              72.8225095513506,
+              22.599345795728524
+            ],
+            [
+              72.82254288079527,
+              22.599347769655964
+            ],
+            [
+              72.82257625812377,
+              22.599346700736813
+            ],
+            [
+              72.822609361892,
+              22.59934259926526
+            ],
+            [
+              72.82264187329041,
+              22.599335504740793
+            ],
+            [
+              72.82267347921437,
+              22.599325485487867
+            ],
+            [
+              72.82270387527976,
+              22.599312637997837
+            ],
+            [
+              72.82273276875424,
+              22.5992970859997
+            ],
+            [
+              72.8227598813766,
+              22.59927897926848
+            ],
+            [
+              72.82278495203661,
+              22.599258492182795
+            ],
+            [
+              72.82280773928963,
+              22.59923582204546
+            ],
+            [
+              72.82282802368194,
+              22.599211187183286
+            ],
+            [
+              72.82284560986413,
+              22.599184824844496
+            ],
+            [
+              72.82286032847247,
+              22.599156988913784
+            ],
+            [
+              72.82287203775992,
+              22.599127947467284
+            ],
+            [
+              72.82288062496117,
+              22.599097980190784
+            ],
+            [
+              72.82288600737859,
+              22.599067375686204
+            ],
+            [
+              72.82288813317857,
+              22.599036428692113
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "canonicalLocationId": "CHARUSAT-LOC-LAKE",
+        "officialName": "Campus Retention Lake / Stormwater Catchment",
+        "officialBuildingNumber": null,
+        "abbreviation": "LAKE",
+        "category": "Water Body",
+        "officialAreaSqM": 12140.6,
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "POI-Lake",
+        "matchedOverture": false,
+        "centroid": [
+          72.8198177,
+          22.5984419
+        ],
+        "provenance": {
+          "source": "CHARUSAT_OFFICIAL_GREEN_AUDIT_&_MASTER_PLAN_2011",
+          "sourceAuthority": "AUTHORITATIVE",
+          "verificationStatus": "VERIFIED",
+          "confidence": "HIGH",
+          "reconciliationMethod": "Authoritative Facility Inventory Multi-Source Alignment"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8201579314195,
+              22.59844655662503
+            ],
+            [
+              72.82015678073817,
+              22.59841556520504
+            ],
+            [
+              72.82015236407275,
+              22.59838482774212
+            ],
+            [
+              72.82014472396034,
+              22.59835464025474
+            ],
+            [
+              72.82013393398144,
+              22.598325293464608
+            ],
+            [
+              72.8201200980513,
+              22.59829706999689
+            ],
+            [
+              72.82010334941906,
+              22.59827024165837
+            ],
+            [
+              72.82008384938446,
+              22.59824506681981
+            ],
+            [
+              72.82006178574439,
+              22.598221787927784
+            ],
+            [
+              72.82003737098418,
+              22.598200629169778
+            ],
+            [
+              72.8200108402314,
+              22.598181794315177
+            ],
+            [
+              72.81998244899128,
+              22.598165464752924
+            ],
+            [
+              72.81995247068619,
+              22.598151797744645
+            ],
+            [
+              72.81992119402238,
+              22.598140924910215
+            ],
+            [
+              72.81988892020972,
+              22.598132950960167
+            ],
+            [
+              72.81985596006082,
+              22.59812795268736
+            ],
+            [
+              72.81982263099792,
+              22.598125978227408
+            ],
+            [
+              72.81978925399598,
+              22.598127046595145
+            ],
+            [
+              72.81975615049153,
+              22.5981311475015
+            ],
+            [
+              72.81972363928729,
+              22.598138241452595
+            ],
+            [
+              72.81969203348186,
+              22.598148260130095
+            ],
+            [
+              72.81966163745457,
+              22.59816110704915
+            ],
+            [
+              72.81963274393422,
+              22.59817665848753
+            ],
+            [
+              72.81960563117994,
+              22.59819476467718
+            ],
+            [
+              72.81958056030147,
+              22.59821525124649
+            ],
+            [
+              72.81955777274466,
+              22.598237920899557
+            ],
+            [
+              72.81953748796609,
+              22.598262555316253
+            ],
+            [
+              72.81951990131962,
+              22.598288917254703
+            ],
+            [
+              72.81950518217515,
+              22.598316752835984
+            ],
+            [
+              72.81949347228723,
+              22.598345793989143
+            ],
+            [
+              72.81948488443004,
+              22.598375761032784
+            ],
+            [
+              72.81947950131114,
+              22.598406365368543
+            ],
+            [
+              72.81947737477495,
+              22.598437312260423
+            ],
+            [
+              72.8194785253033,
+              22.598468303673233
+            ],
+            [
+              72.8194829418182,
+              22.59849904114283
+            ],
+            [
+              72.81949058178834,
+              22.59852922865048
+            ],
+            [
+              72.81950137163871,
+              22.598558575473707
+            ],
+            [
+              72.81951520745898,
+              22.598586798986066
+            ],
+            [
+              72.81953195600423,
+              22.59861362737907
+            ],
+            [
+              72.81955145597806,
+              22.598638802279833
+            ],
+            [
+              72.81957351958594,
+              22.59866208123942
+            ],
+            [
+              72.81959793434373,
+              22.598683240067746
+            ],
+            [
+              72.81962446512401,
+              22.5987020749927
+            ],
+            [
+              72.81965285642045,
+              22.59871840462266
+            ],
+            [
+              72.81968283480855,
+              22.59873207169339
+            ],
+            [
+              72.81971411157883,
+              22.59874294458263
+            ],
+            [
+              72.81974638551738,
+              22.5987509185777
+            ],
+            [
+              72.81977934580671,
+              22.598755916884052
+            ],
+            [
+              72.81981267501918,
+              22.598757891364762
+            ],
+            [
+              72.81984605217413,
+              22.598756823004205
+            ],
+            [
+              72.81987915582907,
+              22.598752722091174
+            ],
+            [
+              72.81991166717557,
+              22.5987456281198
+            ],
+            [
+              72.81994327310954,
+              22.598735609409204
+            ],
+            [
+              72.8199736692467,
+              22.59872276244551
+            ],
+            [
+              72.82000256285404,
+              22.598707210952654
+            ],
+            [
+              72.8200296756691,
+              22.598689104700796
+            ],
+            [
+              72.82005474657976,
+              22.598668618063932
+            ],
+            [
+              72.82007753413897,
+              22.598645948340547
+            ],
+            [
+              72.82009781889006,
+              22.598621313853485
+            ],
+            [
+              72.82011540548017,
+              22.598594951847332
+            ],
+            [
+              72.82013012454166,
+              22.598567116203593
+            ],
+            [
+              72.8201418343231,
+              22.598538074995638
+            ],
+            [
+              72.82015042205441,
+              22.598508107906973
+            ],
+            [
+              72.82015580503288,
+              22.598477503537673
+            ],
+            [
+              72.8201579314195,
+              22.59844655662503
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

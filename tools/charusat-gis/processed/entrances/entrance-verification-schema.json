@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CampusNav Entrance Verification Data Model",
+  "description": "Formal schema for exterior pedestrian entrance entities in CampusNav.",
+  "type": "object",
+  "properties": {
+    "entranceId": {
+      "type": "string",
+      "pattern": "^ENT-[A-Z0-9-]+$",
+      "description": "Unique entrance identifier (e.g. ENT-ADMIN-01)."
+    },
+    "facilityId": {
+      "type": "string",
+      "enum": [
+        "CHARUSAT-LOC-ADMIN",
+        "CHARUSAT-LOC-DEPSTAR",
+        "CHARUSAT-LOC-CSPIT-BLDG1",
+        "CHARUSAT-LOC-CSPIT-BLDG3",
+        "CHARUSAT-LOC-RPCP",
+        "CHARUSAT-LOC-PDPIAS",
+        "CHARUSAT-LOC-IIIM",
+        "CHARUSAT-LOC-CMPICA",
+        "CHARUSAT-LOC-ARIP",
+        "CHARUSAT-LOC-MTIN",
+        "CHARUSAT-LOC-WORKSHOP",
+        "CHARUSAT-LOC-GIRLS-HOSTEL",
+        "CHARUSAT-LOC-GATE-ECC",
+        "CHARUSAT-LOC-HOSPITAL",
+        "CHARUSAT-LOC-ANNAPURNA",
+        "CHARUSAT-LOC-CANTEEN",
+        "CHARUSAT-LOC-STAFF-QTR",
+        "CHARUSAT-LOC-ANIMAL-HOUSE",
+        "CHARUSAT-LOC-WATER-WORKS",
+        "CHARUSAT-LOC-OAT",
+        "CHARUSAT-LOC-SPORTS-GROUND",
+        "CHARUSAT-LOC-LAKE"
+      ],
+      "description": "Canonical facility ID."
+    },
+    "coordinates": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "[longitude, latitude] in WGS84 (EPSG:4326)."
+    },
+    "entranceType": {
+      "type": "string",
+      "enum": [
+        "MAIN_ENTRANCE",
+        "SECONDARY_ENTRANCE",
+        "SERVICE_ENTRANCE",
+        "EMERGENCY_ENTRANCE",
+        "HOSTEL_ENTRANCE",
+        "GATE_ACCESS",
+        "UNKNOWN"
+      ]
+    },
+    "verificationStatus": {
+      "type": "string",
+      "enum": [
+        "MISSING",
+        "UNVERIFIED_CANDIDATE",
+        "FIELD_VERIFIED",
+        "OFFICIAL_SOURCE_VERIFIED",
+        "REJECTED"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "sourceId": {
+      "type": "string"
+    },
+    "authority": {
+      "type": "string",
+      "enum": [
+        "AUTHORITATIVE",
+        "SECONDARY",
+        "SECONDARY_DERIVED",
+        "FIELD_SURVEY"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "UNCONFIRMED"
+      ]
+    },
+    "verifiedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "verifiedBy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "accessibilityStatus": {
+      "type": "string",
+      "enum": [
+        "UNKNOWN",
+        "ACCESSIBLE_VERIFIED",
+        "NOT_ACCESSIBLE_VERIFIED"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "evidenceType": {
+          "type": "string",
+          "enum": [
+            "FIELD_PHOTO",
+            "OFFICIAL_DOCUMENT",
+            "GIS_SOURCE",
+            "SURVEY_NOTE"
+          ]
+        },
+        "evidenceReference": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidenceType",
+        "evidenceReference"
+      ]
+    }
+  },
+  "required": [
+    "entranceId",
+    "facilityId",
+    "coordinates",
+    "entranceType",
+    "verificationStatus",
+    "source",
+    "authority",
+    "confidence",
+    "accessibilityStatus"
+  ]
+}

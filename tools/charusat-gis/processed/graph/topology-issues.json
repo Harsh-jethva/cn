@@ -1,0 +1,305 @@
+{
+  "auditTimestamp": "2026-10-19T13:34:38.007344+00:00",
+  "summary": {
+    "duplicateNodesCount": 0,
+    "duplicateEdgesCount": 0,
+    "zeroLengthEdgesCount": 0,
+    "selfLoopsCount": 1,
+    "invalidGeometryCount": 0,
+    "danglingNodesCount": 26,
+    "interiorCrossingsCount": 53,
+    "unmatchedEndpointsCount": 0,
+    "inconsistentComponentIdsCount": 0,
+    "invalidSourceReferencesCount": 0,
+    "totalUnresolvedIssues": 4
+  },
+  "selfLoops": [
+    {
+      "edgeId": "ROAD-OSM-654852064",
+      "name": "service",
+      "reason": "Closed ring loop where start coordinate equals end coordinate",
+      "lengthMeters": 125.15,
+      "coordinatesCount": 21
+    }
+  ],
+  "interiorCrossings": [
+    {
+      "edgeId1": "PED-OSM-1506811514",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.819933,
+        22.6005323
+      ],
+      "nodeId": "GRAPH-NODE-0003",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811514",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8196913,
+        22.6003546
+      ],
+      "nodeId": "GRAPH-NODE-0004",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811515",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8198649,
+        22.6000529
+      ],
+      "nodeId": "GRAPH-NODE-0006",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811516",
+      "edgeId2": "PED-CAD-RADIAL-RPCP",
+      "coordinates": [
+        72.8199377,
+        22.6006776
+      ],
+      "nodeId": "GRAPH-NODE-0076",
+      "isEndpointEdge1": false,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811516",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.81982,
+        22.6006964
+      ],
+      "nodeId": "GRAPH-NODE-0007",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811517",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.820122,
+        22.6002579
+      ],
+      "nodeId": "GRAPH-NODE-0009",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811518",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8195884,
+        22.6005333
+      ],
+      "nodeId": "GRAPH-NODE-0010",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811519",
+      "edgeId2": "ROAD-OSM-654852054",
+      "coordinates": [
+        72.8201745,
+        22.6001136
+      ],
+      "nodeId": "GRAPH-NODE-0012",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811519",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8199082,
+        22.5999777
+      ],
+      "nodeId": "GRAPH-NODE-0011",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811520",
+      "edgeId2": "ROAD-OSM-654852057",
+      "coordinates": [
+        72.8190566,
+        22.6015942
+      ],
+      "nodeId": "GRAPH-NODE-0013",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811520",
+      "edgeId2": "ROAD-OSM-654852057",
+      "coordinates": [
+        72.8193352,
+        22.6011679
+      ],
+      "nodeId": "GRAPH-NODE-0014",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811521",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.8207097,
+        22.5995234
+      ],
+      "nodeId": "GRAPH-NODE-0016",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811521",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.820487,
+        22.5998993
+      ],
+      "nodeId": "GRAPH-NODE-0015",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811522",
+      "edgeId2": "ROAD-OSM-654852052",
+      "coordinates": [
+        72.8206976,
+        22.5993176
+      ],
+      "nodeId": "GRAPH-NODE-0018",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811522",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8204443,
+        22.5991944
+      ],
+      "nodeId": "GRAPH-NODE-0017",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811523",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8201913,
+        22.5993579
+      ],
+      "nodeId": "GRAPH-NODE-0019",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811523",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8200019,
+        22.5996536
+      ],
+      "nodeId": "GRAPH-NODE-0020",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811524",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8206879,
+        22.5990113
+      ],
+      "nodeId": "GRAPH-NODE-0021",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811525",
+      "edgeId2": "PED-CAD-LAKE-PROMENADE",
+      "coordinates": [
+        72.8203111,
+        22.5989412
+      ],
+      "nodeId": "GRAPH-NODE-0024",
+      "isEndpointEdge1": false,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    },
+    {
+      "edgeId1": "PED-OSM-1506811525",
+      "edgeId2": "ROAD-OSM-1225576890",
+      "coordinates": [
+        72.8202644,
+        22.5992438
+      ],
+      "nodeId": "GRAPH-NODE-0023",
+      "isEndpointEdge1": true,
+      "isEndpointEdge2": false,
+      "isInteriorCrossing": true
+    }
+  ],
+  "unresolvedIssues": [
+    {
+      "issueId": "TOPO-UNRES-01",
+      "category": "MISSING_APPROACH_NETWORK",
+      "zone": "Healthcare Zone",
+      "description": "Hospital (CHARUSAT-LOC-HOSPITAL) and Staff Quarters (CHARUSAT-LOC-STAFF-QTR) lack digitized internal approach corridors connecting to the Technology Zone or Ramol Road.",
+      "evidenceEvaluation": "OSM and Overture lack internal hospital pathways. Satellite imagery suggests circulation exists, but vectors are ABSENT_FROM_SOURCE.",
+      "status": "UNRESOLVED",
+      "actionRequired": "Phase 4 field survey / GPS path recording."
+    },
+    {
+      "issueId": "TOPO-UNRES-02",
+      "category": "GATE_NETWORK_SEPARATION",
+      "zone": "Healthcare Utility Gate",
+      "description": "GATE-03 is separated by 135.05m from the nearest CAD walkway (PED-CAD-RADIAL-IIIM) and lacks an authorized surveyed approach connector.",
+      "evidenceEvaluation": "No connector geometry exists in source datasets. Fabricating a link violates Strict Data Rules.",
+      "status": "UNRESOLVED",
+      "actionRequired": "On-ground gate approach survey."
+    },
+    {
+      "issueId": "TOPO-UNRES-03",
+      "category": "SELF_LOOP_EDGE",
+      "zone": "Central Campus Roundabout",
+      "description": "ROAD-OSM-654852064 forms a closed ring loop (fromNode == toNode).",
+      "evidenceEvaluation": "Valid circular service road in OSM. Requires topological bisection during routing planarization.",
+      "status": "UNRESOLVED",
+      "actionRequired": "Topological bisection in Phase 3C planarization."
+    },
+    {
+      "issueId": "TOPO-UNRES-04",
+      "category": "UNSEGMENTED_INTERIOR_CROSSINGS",
+      "zone": "Technology Zone Walkways & Service Roads",
+      "description": "53 geometric crossings occur along interior polylines where edges intersect without topological node division.",
+      "evidenceEvaluation": "Source geometries preserve original unsegmented OSM way definitions. Automated splitting without ground validation deferred to planarization preprocessor.",
+      "status": "UNRESOLVED",
+      "actionRequired": "Edge planarization / sub-segmentation in Phase 3C."
+    }
+  ]
+}

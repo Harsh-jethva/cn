@@ -1,0 +1,499 @@
+{
+  "generatedAt": "2026-10-25T19:11:52.165708+00:00",
+  "phase": "Phase 4 Zero-Survey Routing Coverage Expansion",
+  "policy": "Strict Zero-Physical-Survey Anti-Fabrication Standards",
+  "totalFacilities": 22,
+  "reachableFacilityCount": 9,
+  "blockedFacilityCount": 13,
+  "facilities": [
+    {
+      "facilityId": "CHARUSAT-LOC-ADMIN",
+      "facilityName": "Central Administrative Building",
+      "category": "Administration",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 217.2,
+        "fromGate02": 217.7
+      },
+      "graphComponent": 1,
+      "candidateCount": 4,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811519",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "footway"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+      "facilityName": "Animal House (Research Facility)",
+      "category": "Research Facility",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852060-seg01",
+        "distanceMeters": 3.64,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Building perimeter is 3.64m from service road ROAD-OSM-654852060-seg01. Dedicated research facility; no public approach path mapped.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ANNAPURNA",
+      "facilityName": "Tapas Annapurna & Dining Hall 1",
+      "category": "Dining / Food Service",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-1506811527",
+        "distanceMeters": 38.92,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Dining hall is situated 38.92m across open plaza from ROAD-OSM-1506811527. No paved footway mapped in vector sources.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ARIP",
+      "facilityName": "Ashok & Rita Patel Institute of Physiotherapy",
+      "category": "Academic / Healthcare",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 718.7,
+        "fromGate02": 191.6
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-1506811526-seg02",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CANTEEN",
+      "facilityName": "Canteen & Gymnasium / Hari Om Food Plaza",
+      "category": "Amenities / Food Service",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852060-seg03",
+        "distanceMeters": 29.21,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Campus canteen is 29.21m across open courtyard from ROAD-OSM-654852060-seg03. No paved footway mapped in vector sources.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CMPICA",
+      "facilityName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+      "category": "Academic / Computer Applications",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 775.2,
+        "fromGate02": 323.7
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811513",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "path"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+      "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+      "category": "Academic / Engineering",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 296.6,
+        "fromGate02": 192.6
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811515",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "footway"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CSPIT-BLDG3",
+      "facilityName": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+      "category": "Academic / Engineering",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852062",
+        "distanceMeters": 3.05,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Building perimeter is 3.05m from service road ROAD-OSM-654852062, but no dedicated footway or doorway is mapped in OSM or CAD. Anti-fabrication policy prohibits synthesizing entrances without evidence.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-DEPSTAR",
+      "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+      "category": "Academic / Engineering",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 339.1,
+        "fromGate02": 156.3
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811516-seg02",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "path"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-GATE-ECC",
+      "facilityName": "Main Entrance Gate Complex (E.C.C)",
+      "category": "Security / Entry Gate",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852052-seg09",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Perimeter Gatehouse Complex sits directly on main entrance driveway ROAD-OSM-654852052-seg09 (0.00m). Serves as campus entry portal GATE-01 rather than an institutional destination.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+      "facilityName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+      "category": "Residential / Hostels",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 442.7,
+        "fromGate02": 163.8
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-922403516",
+        "distanceMeters": 2.31,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-HOSPITAL",
+      "facilityName": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+      "category": "Healthcare / Hospital",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-922536943",
+        "distanceMeters": 356.54,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "CHARUSAT Multi-Speciality Hospital is 356.54m from Component 2 (ROAD-OSM-922536943) and 372.15m from Component 1. External Ramol Road is 15.81m away, but lacks connecting pedestrian ways and has a 15.61m gap to campus core.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-IIIM",
+      "facilityName": "Indukaka Ipcowala Institute of Management",
+      "category": "Academic / Management",
+      "routeStatus": "REACHABLE_OUTER_WAYPOINT",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 697.6,
+        "fromGate02": 243.2
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "spatialRoles": [
+        "OUTER_PROMENADE_WAYPOINT"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811521",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "footway"
+      },
+      "blockageReason": "Path terminates at outer promenade spine 118.8m from building; no direct walkway mapped to building entrance.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-LAKE",
+      "facilityName": "Campus Retention Lake / Stormwater Catchment",
+      "category": "Water Body",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-CAD-LAKE-PROMENADE-seg01",
+        "distanceMeters": 16.07,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "highwayClass": "radial_walkway"
+      },
+      "blockageReason": "Stormwater catchment lake retention basin. Shoreline is 16.07m from CAD promenade corridor; no pedestrian access point mapped.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-MTIN",
+      "facilityName": "Manikaka Topawala Institute of Nursing",
+      "category": "Academic / Nursing",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 828.0,
+        "fromGate02": 325.0
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-1506811528-seg01",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-OAT",
+      "facilityName": "Open Air Theater (Technology Zone)",
+      "category": "Assembly / Theater",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-CAD-LAKE-PROMENADE-seg01",
+        "distanceMeters": 0.0,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "highwayClass": "radial_walkway"
+      },
+      "blockageReason": "Open Air Theater borders CAD promenade corridor PED-CAD-LAKE-PROMENADE-seg01 (0.00m), but promenade terminates at RPCP with no mapped OAT entrance feature.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-PDPIAS",
+      "facilityName": "P D Patel Institute of Applied Sciences",
+      "category": "Academic / Applied Sciences",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811520",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "footway"
+      },
+      "blockageReason": "Footway PED-OSM-1506811520 touches south boundary, but footway terminus is 25.3m away near Girls Hostel. No mapped footway branches to PDPIAS facade.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-RPCP",
+      "facilityName": "Ramanbhai Patel College of Pharmacy",
+      "category": "Academic / Pharmacy",
+      "routeStatus": "REACHABLE_APPROACH",
+      "isReachable": true,
+      "walkingDistanceMeters": {
+        "fromGate01": 177.8,
+        "fromGate02": 368.3
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "spatialRoles": [
+        "FACILITY_APPROACH_CANDIDATE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "PED-OSM-1506811523",
+        "distanceMeters": 0.0,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "highwayClass": "footway"
+      },
+      "blockageReason": null,
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-SPORTS-GROUND",
+      "facilityName": "Main Sports Ground (Athletics & Cricket Oval)",
+      "category": "Sports / Outdoor Facility",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852052-seg09",
+        "distanceMeters": 121.0,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Main athletic oval is 121.00m from Component 1 edge ROAD-OSM-654852052-seg09. South boundary touches State Highway SH139, but highway is external to campus fence.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-STAFF-QTR",
+      "facilityName": "Staff Quarters 1",
+      "category": "Residential",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-922424800-seg01",
+        "distanceMeters": 671.6,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Staff residential quarters located 671.60m from Component 1 edge. Eastern perimeter zone entirely lacking mapped pedestrian walkways in vector datasets.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-WATER-WORKS",
+      "facilityName": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+      "category": "Utilities",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-1506811527",
+        "distanceMeters": 5.86,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Utility pump house and overhead tank 5.86m from service road ROAD-OSM-1506811527. Restricted infrastructure, no pedestrian approach path mapped.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-WORKSHOP",
+      "facilityName": "Central Engineering Workshop",
+      "category": "Academic Support / Workshop",
+      "routeStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "isReachable": false,
+      "walkingDistanceMeters": null,
+      "graphComponent": null,
+      "candidateCount": 0,
+      "spatialRoles": [
+        "NO_EVIDENCE"
+      ],
+      "nearestEvidenceBackedPath": {
+        "edgeId": "ROAD-OSM-654852060-seg03",
+        "distanceMeters": 5.15,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "highwayClass": "service_road"
+      },
+      "blockageReason": "Central Engineering Workshop is 5.15m from ROAD-OSM-654852060-seg03. No dedicated footway or door mapped.",
+      "doorToDoorStatus": "BLOCKED_UNVERIFIED_DOORWAY"
+    }
+  ]
+}

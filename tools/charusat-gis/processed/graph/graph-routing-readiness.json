@@ -1,0 +1,366 @@
+{
+  "auditTimestamp": "2026-10-19T13:34:38.136459+00:00",
+  "summary": {
+    "totalFacilities": 22,
+    "READY_FOR_GRAPH": 0,
+    "APPROACH_ONLY": 17,
+    "NETWORK_DISCONNECTED": 0,
+    "MISSING_APPROACH": 3,
+    "UNVERIFIED": 2,
+    "requiringEntranceVerification": 22
+  },
+  "facilities": [
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-ADMIN",
+      "officialName": "Central Administrative Building",
+      "nearestGraphNode": "GRAPH-NODE-0016",
+      "nearestGraphNodeDistanceMeters": 7.0,
+      "nearestGraphEdge": "PED-OSM-1506811519",
+      "nearestApproachPoint": [
+        72.8201197,
+        22.5999558
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-DEPSTAR",
+      "officialName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+      "nearestGraphNode": "GRAPH-NODE-0008",
+      "nearestGraphNodeDistanceMeters": 0.0,
+      "nearestGraphEdge": "PED-OSM-1506811516",
+      "nearestApproachPoint": [
+        72.8201547,
+        22.6005635
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-CSPIT-BLDG1",
+      "officialName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+      "nearestGraphNode": "GRAPH-NODE-0005",
+      "nearestGraphNodeDistanceMeters": 0.0,
+      "nearestGraphEdge": "PED-OSM-1506811515",
+      "nearestApproachPoint": [
+        72.8195628,
+        22.6001427
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-CSPIT-BLDG3",
+      "officialName": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+      "nearestGraphNode": "GRAPH-NODE-0043",
+      "nearestGraphNodeDistanceMeters": 26.3,
+      "nearestGraphEdge": "ROAD-OSM-654852062",
+      "nearestApproachPoint": [
+        72.8181928,
+        22.5994505
+      ],
+      "approachDistanceMeters": 3.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-RPCP",
+      "officialName": "Ramanbhai Patel College of Pharmacy",
+      "nearestGraphNode": "GRAPH-NODE-0024",
+      "nearestGraphNodeDistanceMeters": 14.2,
+      "nearestGraphEdge": "PED-OSM-1506811523",
+      "nearestApproachPoint": [
+        72.8199279,
+        22.5994105
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-PDPIAS",
+      "officialName": "P D Patel Institute of Applied Sciences",
+      "nearestGraphNode": "GRAPH-NODE-0036",
+      "nearestGraphNodeDistanceMeters": 16.0,
+      "nearestGraphEdge": "PED-OSM-1506811520",
+      "nearestApproachPoint": [
+        72.8194272,
+        22.6015092
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-IIIM",
+      "officialName": "Indukaka Ipcowala Institute of Management",
+      "nearestGraphNode": "GRAPH-NODE-0015",
+      "nearestGraphNodeDistanceMeters": 21.0,
+      "nearestGraphEdge": "PED-OSM-1506811521",
+      "nearestApproachPoint": [
+        72.8207514,
+        22.5998649
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-CMPICA",
+      "officialName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+      "nearestGraphNode": "GRAPH-NODE-0002",
+      "nearestGraphNodeDistanceMeters": 0.0,
+      "nearestGraphEdge": "PED-OSM-1506811513",
+      "nearestApproachPoint": [
+        72.8185436,
+        22.6034236
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-ARIP",
+      "officialName": "Ashok & Rita Patel Institute of Physiotherapy",
+      "nearestGraphNode": "GRAPH-NODE-0072",
+      "nearestGraphNodeDistanceMeters": 2.5,
+      "nearestGraphEdge": "ROAD-OSM-1506811526",
+      "nearestApproachPoint": [
+        72.8202151,
+        22.6032197
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-MTIN",
+      "officialName": "Manikaka Topawala Institute of Nursing",
+      "nearestGraphNode": "GRAPH-NODE-0073",
+      "nearestGraphNodeDistanceMeters": 0.0,
+      "nearestGraphEdge": "ROAD-OSM-1506811528",
+      "nearestApproachPoint": [
+        72.8205987,
+        22.6035452
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-WORKSHOP",
+      "officialName": "Central Engineering Workshop",
+      "nearestGraphNode": "GRAPH-NODE-0043",
+      "nearestGraphNodeDistanceMeters": 8.6,
+      "nearestGraphEdge": "ROAD-OSM-654852060",
+      "nearestApproachPoint": [
+        72.8183668,
+        22.5995853
+      ],
+      "approachDistanceMeters": 5.1,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+      "officialName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+      "nearestGraphNode": "GRAPH-NODE-0014",
+      "nearestGraphNodeDistanceMeters": 9.2,
+      "nearestGraphEdge": "ROAD-OSM-922403516",
+      "nearestApproachPoint": [
+        72.8180269,
+        22.6012898
+      ],
+      "approachDistanceMeters": 2.3,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-GATE-ECC",
+      "officialName": "Main Entrance Gate Complex (E.C.C)",
+      "nearestGraphNode": "GRAPH-NODE-0034",
+      "nearestGraphNodeDistanceMeters": 0.0,
+      "nearestGraphEdge": "ROAD-OSM-654852052",
+      "nearestApproachPoint": [
+        72.8215678,
+        22.5978222
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-HOSPITAL",
+      "officialName": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+      "nearestGraphNode": "GRAPH-NODE-0066",
+      "nearestGraphNodeDistanceMeters": 356.5,
+      "nearestGraphEdge": "ROAD-OSM-922536943",
+      "nearestApproachPoint": [
+        72.8230687,
+        22.6029217
+      ],
+      "approachDistanceMeters": 356.5,
+      "graphComponent": 2,
+      "approachStatus": "MISSING_APPROACH",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-ANNAPURNA",
+      "officialName": "Tapas Annapurna & Dining Hall 1",
+      "nearestGraphNode": "GRAPH-NODE-0071",
+      "nearestGraphNodeDistanceMeters": 38.9,
+      "nearestGraphEdge": "ROAD-OSM-1506811527",
+      "nearestApproachPoint": [
+        72.8200004,
+        22.6034548
+      ],
+      "approachDistanceMeters": 38.9,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-CANTEEN",
+      "officialName": "Canteen & Gymnasium / Hari Om Food Plaza",
+      "nearestGraphNode": "GRAPH-NODE-0043",
+      "nearestGraphNodeDistanceMeters": 40.4,
+      "nearestGraphEdge": "ROAD-OSM-654852060",
+      "nearestApproachPoint": [
+        72.8183478,
+        22.5996149
+      ],
+      "approachDistanceMeters": 29.2,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-STAFF-QTR",
+      "officialName": "Staff Quarters 1",
+      "nearestGraphNode": "GRAPH-NODE-0057",
+      "nearestGraphNodeDistanceMeters": 671.6,
+      "nearestGraphEdge": "ROAD-OSM-922424800",
+      "nearestApproachPoint": [
+        72.8223615,
+        22.6053882
+      ],
+      "approachDistanceMeters": 671.6,
+      "graphComponent": 1,
+      "approachStatus": "MISSING_APPROACH",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+      "officialName": "Animal House (Research Facility)",
+      "nearestGraphNode": "GRAPH-NODE-0047",
+      "nearestGraphNodeDistanceMeters": 17.8,
+      "nearestGraphEdge": "ROAD-OSM-654852060",
+      "nearestApproachPoint": [
+        72.8185293,
+        22.6002913
+      ],
+      "approachDistanceMeters": 3.6,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-WATER-WORKS",
+      "officialName": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+      "nearestGraphNode": "GRAPH-NODE-0071",
+      "nearestGraphNodeDistanceMeters": 5.9,
+      "nearestGraphEdge": "ROAD-OSM-1506811527",
+      "nearestApproachPoint": [
+        72.8200004,
+        22.6034548
+      ],
+      "approachDistanceMeters": 5.9,
+      "graphComponent": 1,
+      "approachStatus": "GRAPH_CONNECTED",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "APPROACH_ONLY"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-OAT",
+      "officialName": "Open Air Theater (Technology Zone)",
+      "nearestGraphNode": "GRAPH-NODE-0031",
+      "nearestGraphNodeDistanceMeters": 4.1,
+      "nearestGraphEdge": "PED-CAD-LAKE-PROMENADE",
+      "nearestApproachPoint": [
+        72.8190136,
+        22.5978648
+      ],
+      "approachDistanceMeters": 0.0,
+      "graphComponent": 1,
+      "approachStatus": "UNVERIFIED_APPROACH",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "UNVERIFIED"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-SPORTS-GROUND",
+      "officialName": "Main Sports Ground (Athletics & Cricket Oval)",
+      "nearestGraphNode": "GRAPH-NODE-0052",
+      "nearestGraphNodeDistanceMeters": 129.2,
+      "nearestGraphEdge": "ROAD-OSM-654852052",
+      "nearestApproachPoint": [
+        72.8212462,
+        22.5983091
+      ],
+      "approachDistanceMeters": 121.0,
+      "graphComponent": 1,
+      "approachStatus": "MISSING_APPROACH",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "MISSING_APPROACH"
+    },
+    {
+      "canonicalLocationId": "CHARUSAT-LOC-LAKE",
+      "officialName": "Campus Retention Lake / Stormwater Catchment",
+      "nearestGraphNode": "GRAPH-NODE-0022",
+      "nearestGraphNodeDistanceMeters": 38.6,
+      "nearestGraphEdge": "PED-CAD-LAKE-PROMENADE",
+      "nearestApproachPoint": [
+        72.8197779,
+        22.5989014
+      ],
+      "approachDistanceMeters": 16.1,
+      "graphComponent": 1,
+      "approachStatus": "UNVERIFIED_APPROACH",
+      "entranceStatus": "MISSING",
+      "routingReadiness": "UNVERIFIED"
+    }
+  ]
+}

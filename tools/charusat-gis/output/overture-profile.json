@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-19T11:48:45.711277+00:00",
+    "overture_release": "2026-09-23.1",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    }
+  },
+  "buildings": {
+    "total_features": 425,
+    "geometry_types": {
+      "Polygon": 425
+    },
+    "named_building_count": 8,
+    "unnamed_building_count": 417,
+    "named_buildings_list": [
+      "ARIP",
+      "CMPICA",
+      "CSPIT",
+      "DEPSTAR",
+      "GIRLS HOSTEL",
+      "NURSING",
+      "RPCP"
+    ],
+    "named_buildings_samples": [
+      {
+        "id": "3a5ce6c9-fc9e-49ed-a97e-b869c8cb1c0f",
+        "name": "CMPICA",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "e412cae7-631f-4a2e-ae91-d00f3314a21e",
+        "name": "ARIP",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "a6769484-e327-4233-8098-acdf8a4c58c5",
+        "name": "NURSING",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "f2d72638-44bf-4525-aaa4-5e4123adf141",
+        "name": "DEPSTAR",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "6882fa60-2d88-4ba7-aab7-d01f3e6fb08f",
+        "name": "CSPIT",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "bd750b76-5c8a-4e77-8ab4-eeb913e47d83",
+        "name": "RPCP",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "eaec41df-ab0f-408f-8b82-d2c6102e8782",
+        "name": "CSPIT",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      },
+      {
+        "id": "e8792463-319b-4dfc-9bcc-b39a6561dcec",
+        "name": "GIRLS HOSTEL",
+        "sources": [
+          "OpenStreetMap"
+        ]
+      }
+    ],
+    "height_available_count": 0,
+    "height_availability_percentage": 0.0,
+    "level_or_floor_available_count": 0,
+    "level_or_floor_availability_percentage": 0.0,
+    "source_availability": {
+      "Google Open Buildings": 219,
+      "Microsoft ML Buildings": 193,
+      "OpenStreetMap": 13
+    },
+    "bounding_box": [
+      72.8149648,
+      22.5959159,
+      72.8262043,
+      22.6070536
+    ],
+    "release": "2026-09-23.1"
+  },
+  "transport_segments": {
+    "total_features": 86,
+    "geometry_types": {
+      "LineString": 86
+    },
+    "subtype_distribution": {
+      "rail": 7,
+      "road": 79
+    },
+    "class_distribution": {
+      "unknown": 8,
+      "narrow_gauge": 1,
+      "unclassified": 4,
+      "tertiary": 3,
+      "primary": 9,
+      "residential": 22,
+      "service": 25,
+      "footway": 9,
+      "path": 2,
+      "track": 1,
+      "standard_gauge": 2
+    },
+    "subclass_distribution": {
+      "none": 86
+    },
+    "pedestrian_segments_count": 11,
+    "pedestrian_segments_percentage": 12.79,
+    "named_segments_count": 5,
+    "named_segments": [
+      {
+        "id": "e7a9815b-c49d-4165-bc80-974cdddb8ff1",
+        "name": "Mumbai–Ahmedabad high-speed rail (under construction)",
+        "subtype": "rail",
+        "class": "unknown"
+      },
+      {
+        "id": "08e03cc6-14f8-41fb-b25d-1254b54e2152",
+        "name": "Western Dedicated Freight Corridor",
+        "subtype": "rail",
+        "class": "unknown"
+      },
+      {
+        "id": "ec2c84de-14b5-4098-bac1-64a4655d154e",
+        "name": "Western Dedicated Freight Corridor",
+        "subtype": "rail",
+        "class": "unknown"
+      },
+      {
+        "id": "9e8ad952-a959-4319-878c-8e8634fe6a23",
+        "name": "Mumbai–Ahmedabad high-speed rail (under construction)",
+        "subtype": "rail",
+        "class": "unknown"
+      },
+      {
+        "id": "672c46b6-a6ef-4244-a0e5-c11e58e92eaf",
+        "name": "Western Railway Line",
+        "subtype": "rail",
+        "class": "standard_gauge"
+      }
+    ],
+    "source_availability": {
+      "OpenStreetMap": 303,
+      "TomTom": 4
+    },
+    "bounding_box": [
+      72.3676305,
+      19.0665982,
+      73.1812229,
+      24.2156571
+    ],
+    "release": "2026-09-23.1"
+  },
+  "connectors": {
+    "total_features": 101,
+    "geometry_types": {
+      "Point": 101
+    },
+    "source_availability": {
+      "OpenStreetMap": 101
+    },
+    "bounding_box": [
+      72.8161954,
+      22.5960686,
+      72.8256981,
+      22.60697
+    ],
+    "release": "2026-09-23.1"
+  },
+  "explicit_questions_analysis": {
+    "q1_buildings_count": 425,
+    "q2_named_buildings_count": 8,
+    "q3_height_floor_count": {
+      "height": 0,
+      "floors": 0
+    },
+    "q4_transport_segments_count": 86,
+    "q5_transport_subtypes": {
+      "rail": 7,
+      "road": 79
+    },
+    "q6_connectors_count": 101,
+    "q7_campus_coverage_assessment": "Partial coverage only. Major internal spine and perimeter roads exist, but detailed intra-campus walkways are missing.",
+    "q8_pedestrian_specific_segments": {
+      "total": 11,
+      "classes": {
+        "footway": 9,
+        "path": 2
+      }
+    },
+    "q9_limitations_and_gaps": [
+      "98.1% of buildings are unnamed polygons",
+      "0% height/floor data available for multi-story routing",
+      "Pedestrian network is sparse (11 segments) and disconnected",
+      "Regional rail corridors intersect the AOI and extend far beyond campus boundaries",
+      "No entrance node coordinates are provided in Overture building schemas"
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "reconciliation_timestamp": "2026-10-19T12:57:24.754157+00:00",
+  "phase": "2C: Georeferenced Canonical Campus GIS",
+  "aoi": {
+    "west": 72.815,
+    "south": 22.596,
+    "east": 72.826,
+    "north": 22.607
+  },
+  "metrics": {
+    "official_facilities_identified": 22,
+    "matched_to_geometry": 22,
+    "status_verified": 15,
+    "status_likely": 7,
+    "status_ambiguous": 0,
+    "status_unmatched": 0,
+    "osm_matches": 15,
+    "overture_matches": 12,
+    "gcp_count": 7,
+    "transformation_type": "6-Parameter Affine Transformation (Ordinary Least Squares)",
+    "rms_georeferencing_error_meters": 85.53,
+    "max_residual_error_meters": 113.47,
+    "campus_boundary_comparison": {
+      "official_area_acres": 120.0,
+      "osm_area_acres": 114.57,
+      "difference_acres": 5.43,
+      "difference_percentage": 4.53
+    },
+    "reconciled_roads_count": 67,
+    "internal_roads_count": 25,
+    "perimeter_roads_count": 42,
+    "reconciled_pedestrian_corridors_count": 18,
+    "gates_count": 3,
+    "building_entrance_status": "MISSING",
+    "remaining_geographic_gaps": [
+      "Discrete building entrance door leaves (latches, accessible ramps, thresholds) remain unmapped.",
+      "Multi-level vertical indoor geometry (floors, elevators, stairways, room polygons) is unmapped.",
+      "Recent construction post-2011 in Healthcare Zone requires localized orthophoto digitizing."
+    ],
+    "data_quality_limitations": [
+      "Master Plan 2011 is an architectural drawing with ~85m RMS distortion against modern geodetic OSM GPS road alignments.",
+      "Pedestrian walkway network is preliminary and NOT compiled into a routable topological graph.",
+      "Railway infrastructure was identified in regional layers and explicitly excluded from campus routing candidate networks."
+    ],
+    "output_files": [
+      "tools/charusat-gis/processed/reconciliation/canonical_buildings.geojson",
+      "tools/charusat-gis/processed/reconciliation/canonical_roads.geojson",
+      "tools/charusat-gis/processed/reconciliation/canonical_pedestrian_corridors.geojson",
+      "tools/charusat-gis/processed/reconciliation/canonical_campus_boundary.geojson",
+      "tools/charusat-gis/processed/reconciliation/gates.geojson",
+      "tools/charusat-gis/processed/reconciliation/entrance_candidates.geojson",
+      "tools/charusat-gis/processed/reconciliation/reconciliation-report.json",
+      "tools/charusat-gis/processed/reconciliation/reconciliation-report.md"
+    ]
+  },
+  "georeferencing_details": {
+    "transformation_type": "6-Parameter Affine Transformation (Ordinary Least Squares)",
+    "gcp_count": 7,
+    "affine_matrix": {
+      "lon_coefficients": [
+        1.385904767036093e-05,
+        9.390421856214637e-07,
+        72.81448030788324
+      ],
+      "lat_coefficients": [
+        5.3361879249272254e-06,
+        -7.4577378091494895e-06,
+        22.606786550651133
+      ]
+    },
+    "rmse_meters": 85.53,
+    "max_residual_meters": 113.47,
+    "units": "meters",
+    "gcp_residuals": [
+      {
+        "gcp_id": "GCP_01",
+        "name": "South-East Highway Junction (Ramol Road & Changa-Vadtal Highway)",
+        "source_px": [
+          588.0,
+          1532.0
+        ],
+        "target_wgs84": [
+          72.8239161,
+          22.5990619
+        ],
+        "predicted_wgs84": [
+          72.82406804054179,
+          22.598498974827372
+        ],
+        "residual_dx_m": 15.61,
+        "residual_dy_m": -62.34,
+        "residual_total_m": 64.27,
+        "target_source": "OSM Node 8563118975 / Way 922424803 & Way 924159290",
+        "feature_used": "Road centerline T-intersection",
+        "confidence": "HIGH",
+        "explanation": "Primary road junction where the central north-south campus access road (Ramol road) intersects the southern arterial highway."
+      },
+      {
+        "gcp_id": "GCP_02",
+        "name": "North Canal Bridge Crossing",
+        "source_px": [
+          600.0,
+          92.0
+        ],
+        "target_wgs84": [
+          72.823943,
+          22.6093817
+        ],
+        "predicted_wgs84": [
+          72.82288212836654,
+          22.609302151527647
+        ],
+        "residual_dx_m": -109.03,
+        "residual_dy_m": -8.81,
+        "residual_total_m": 109.38,
+        "target_source": "OSM Canal Way 1340071716 / Road Way 922424804",
+        "feature_used": "Canal bridge crossing centerline",
+        "confidence": "HIGH",
+        "explanation": "Centerline intersection of the northern canal and the northern Ramol road alignment."
+      },
+      {
+        "gcp_id": "GCP_03",
+        "name": "Ramol Road Mid-Campus East Branch Junction",
+        "source_px": [
+          602.0,
+          875.0
+        ],
+        "target_wgs84": [
+          72.8230687,
+          22.6029217
+        ],
+        "predicted_wgs84": [
+          72.82364511649322,
+          22.603473415198934
+        ],
+        "residual_dx_m": 59.24,
+        "residual_dy_m": 61.1,
+        "residual_total_m": 85.1,
+        "target_source": "OSM Node 8563118984 / Ways 922424803, 922424804, 922424801",
+        "feature_used": "Road corridor junction",
+        "confidence": "HIGH",
+        "explanation": "Midway intersection along Ramol road providing vehicular access branching east to the Healthcare Zone."
+      },
+      {
+        "gcp_id": "GCP_04",
+        "name": "Main Sports Ground Center",
+        "source_px": [
+          488.0,
+          1389.0
+        ],
+        "target_wgs84": [
+          72.8217808,
+          22.5990096
+        ],
+        "predicted_wgs84": [
+          72.8225478527422,
+          22.59903181254159
+        ],
+        "residual_dx_m": 78.83,
+        "residual_dy_m": 2.46,
+        "residual_total_m": 78.87,
+        "target_source": "OSM POI Ground Node",
+        "feature_used": "Sports oval geometric center",
+        "confidence": "HIGH",
+        "explanation": "Geometric center of the circular running track and primary athletics field in Technology Zone."
+      },
+      {
+        "gcp_id": "GCP_05",
+        "name": "Southern Lake Centroid",
+        "source_px": [
+          295.0,
+          1330.0
+        ],
+        "target_wgs84": [
+          72.8200181,
+          22.598341
+        ],
+        "predicted_wgs84": [
+          72.81981765305288,
+          22.598441934802818
+        ],
+        "residual_dx_m": -20.6,
+        "residual_dy_m": 11.18,
+        "residual_total_m": 23.44,
+        "target_source": "OSM POI Lake Node",
+        "feature_used": "Water body centroid",
+        "confidence": "HIGH",
+        "explanation": "Center of the peanut-shaped retention lake and stormwater catchment basin near the southern gate."
+      },
+      {
+        "gcp_id": "GCP_06",
+        "name": "Campus South Entrance Gate Portal (Main Gate E.C.C)",
+        "source_px": [
+          247.0,
+          1448.0
+        ],
+        "target_wgs84": [
+          72.8203509,
+          22.5971295
+        ],
+        "predicted_wgs84": [
+          72.8192632257426,
+          22.59730578472094
+        ],
+        "residual_dx_m": -111.78,
+        "residual_dy_m": 19.52,
+        "residual_total_m": 113.47,
+        "target_source": "OSM Junction Node 11365580243 / Way 1340566550",
+        "feature_used": "Entrance portal along boundary road",
+        "confidence": "HIGH",
+        "explanation": "Official entrance gateway connecting the southern perimeter road to the main campus internal avenue."
+      },
+      {
+        "gcp_id": "GCP_07",
+        "name": "Northwest Canal Highway Bridge",
+        "source_px": [
+          180.0,
+          160.0
+        ],
+        "target_wgs84": [
+          72.8162716,
+          22.6067625
+        ],
+        "predicted_wgs84": [
+          72.8171251832136,
+          22.606553826428158
+        ],
+        "residual_dx_m": 87.72,
+        "residual_dy_m": -23.11,
+        "residual_total_m": 90.72,
+        "target_source": "OSM Bridge Way 228742236 / Canal Way 1340071716",
+        "feature_used": "Highway canal bridge intersection",
+        "confidence": "HIGH",
+        "explanation": "Northwestern corner boundary control point where State Highway / main highway crosses the canal."
+      }
+    ],
+    "assumptions": [
+      "HCP Master Plan drawing reflects December 2011 architectural CAD design geometry at 1:1700 scale.",
+      "Cartesian pixel space assumes linear scaling across the scanned/rasterized CAD layout.",
+      "WGS84 projection local metric conversion: 1 deg lat = 110,750 m, 1 deg lon = 102,770 m at 22.6 deg N."
+    ],
+    "limitations": [
+      "Architectural CAD drawing is an unorthorectified 2D design plan rather than a geodetic land survey; an ~85m RMS residual reflects real-world parcel deviations and subsequent construction variations.",
+      "For centimeter/meter GPS navigation, secondary surveyed layers (OSM/Overture) are preserved as spatial anchors."
+    ]
+  }
+}

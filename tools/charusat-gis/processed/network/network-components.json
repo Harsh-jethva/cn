@@ -1,0 +1,40 @@
+{
+  "auditTimestamp": "2026-10-19T13:08:36.442992+00:00",
+  "networkClassification": "PARTIALLY_CONNECTED",
+  "totalEdges": 43,
+  "totalNodes": 192,
+  "totalWalkableLengthMeters": 5846.92,
+  "connectedComponentsCount": 3,
+  "deadEndCount": 133,
+  "isolatedEdgesCount": 2,
+  "largestConnectedComponent": {
+    "componentId": 1,
+    "nodeCount": 185,
+    "edgeCount": 41,
+    "walkableLengthMeters": 5816.44,
+    "percentageOfNetworkLength": 99.48
+  },
+  "componentsBreakdown": [
+    {
+      "componentId": 1,
+      "nodeCount": 185,
+      "edgeCount": 41,
+      "walkableLengthMeters": 5816.44,
+      "percentageOfNetworkLength": 99.48
+    },
+    {
+      "componentId": 2,
+      "nodeCount": 2,
+      "edgeCount": 1,
+      "walkableLengthMeters": 25.11,
+      "percentageOfNetworkLength": 0.43
+    },
+    {
+      "componentId": 3,
+      "nodeCount": 2,
+      "edgeCount": 1,
+      "walkableLengthMeters": 5.37,
+      "percentageOfNetworkLength": 0.09
+    }
+  ]
+}

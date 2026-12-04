@@ -1,0 +1,84 @@
+# ==============================================================================
+# CampusNav Staging — Render Infrastructure-as-Code Blueprint
+# Platform: Render Web Service (Docker Runtime)
+# Service: @campusnav/api
+# ==============================================================================
+
+version: "1"
+
+services:
+  - type: web
+    name: campusnav-staging-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free # Can be upgraded to starter ($7/mo) for 24/7 always-on zero-cold-start
+    region: oregon
+    healthCheckPath: /health
+    envVars:
+      # --- Runtime Server Configuration ---
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "10000"
+      - key: API_PREFIX
+        value: /api/v1
+
+      # --- Institutional Authorization Policy ---
+      - key: ALLOWED_EMAIL_DOMAINS
+        value: charusat.edu.in,charusat.ac.in
+
+      # --- Cryptographic JWT Tokens (Generated automatically by Render) ---
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 15m
+      - key: JWT_REFRESH_EXPIRES_IN
+        value: 7d
+      - key: REFRESH_TOKEN_EXPIRES_IN_DAYS
+        value: "7"
+
+      # --- Database Connection (Provided securely via Render Dashboard) ---
+      # Set to your MongoDB Atlas M0 cluster connection string:
+      # mongodb+srv://<user>:<password>@<cluster>.mongodb.net/campusnav_staging?retryWrites=true&w=majority
+      - key: MONGO_URI
+        sync: false
+
+      # --- Rate Limiting Thresholds ---
+      - key: RATE_LIMIT_WINDOW_MS
+        value: "900000"
+      - key: RATE_LIMIT_MAX_REQUESTS
+        value: "30"
+      - key: RATE_LIMIT_LOGIN_MAX_REQUESTS
+        value: "10"
+      - key: RATE_LIMIT_REGISTER_MAX_REQUESTS
+        value: "10"
+      - key: RATE_LIMIT_REFRESH_MAX_REQUESTS
+        value: "20"
+
+      # --- CORS Allowed Origins (Comma-separated list of web origins allowed to call API) ---
+      # Default covers local development/testing origins. When a public web admin domain is
+      # established, append it here (e.g. https://your-admin-app.onrender.com) or in Render Dashboard.
+      - key: ALLOWED_ORIGINS
+        value: "http://localhost:3000,http://localhost:5173,http://localhost:19006,exp://localhost:8081"
+
+      # --- Spatial Navigation & Safety Governance (Strict Zero Physical Survey) ---
+      # Unverified CAD routing is strictly prohibited in production and staging
+      - key: ROUTING_ENABLE_DEBUG_PROFILE
+        value: "false"
+      - key: NAVIGATION_MAX_LIVE_GPS_ACCURACY_M
+        value: "30.0"
+      - key: NAVIGATION_MAX_ORIGIN_SNAP_DISTANCE_M
+        value: "150.0"
+      - key: ROUTING_WALKING_SPEED_MPS
+        value: "1.34"
+      - key: ROUTING_GRAPH_NODES_PATH
+        value: tools/charusat-gis/processed/graph/planarized/planarized-nodes.geojson
+      - key: ROUTING_GRAPH_EDGES_PATH
+        value: tools/charusat-gis/processed/graph/planarized/planarized-edges.geojson
+      - key: ROUTING_ENTRANCE_REGISTRY_PATH
+        value: tools/charusat-gis/output/zero-survey-audit/facility-capability-registry.json

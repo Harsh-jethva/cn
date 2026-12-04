@@ -1,0 +1,4672 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0001",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811513"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8187876,
+          22.6034159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0002",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811513"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185436,
+          22.6034236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0003",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811514",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.819933,
+          22.6005323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0004",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811514",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196913,
+          22.6003546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0005",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811515",
+          "PED-OSM-1506811518"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195628,
+          22.6001427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0006",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196833,
+          22.6000322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0007",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811515",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198649,
+          22.6000529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0008",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811516",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81982,
+          22.6006964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0009",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199549,
+          22.6006748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0010",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201372,
+          22.6005873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0011",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811516",
+          "PED-OSM-1506811517"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820206,
+          22.6004937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0012",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811517"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820166,
+          22.6003659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0013",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811517",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820122,
+          22.6002579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0014",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811518",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195884,
+          22.6005333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0015",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811518"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194452,
+          22.6004101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0016",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811518"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194486,
+          22.6002972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0017",
+        "nodeType": "endpoint",
+        "degree": 3,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811519",
+          "ROAD-OSM-1225576890",
+          "ROAD-OSM-654852054"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199082,
+          22.5999777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0018",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811519"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200886,
+          22.5999377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0019",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811519"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201602,
+          22.5999795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0020",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811519"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201779,
+          22.6000387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0021",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811519",
+          "ROAD-OSM-654852054"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201745,
+          22.6001136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0022",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520",
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8190566,
+          22.6015942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0023",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8191903,
+          22.6016307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0024",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193635,
+          22.6016062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0025",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194717,
+          22.6014416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0026",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194412,
+          22.601263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0027",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811520",
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193352,
+          22.6011679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0028",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820487,
+          22.5998993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0029",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205977,
+          22.5999216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0030",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207412,
+          22.5998801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0031",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8208342,
+          22.599742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0032",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207972,
+          22.5996336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0033",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811521",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207097,
+          22.5995234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0034",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811522",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8204443,
+          22.5991944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0035",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811522"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8204554,
+          22.5993182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0036",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811522"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205418,
+          22.5993674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0037",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811522",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206976,
+          22.5993176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0038",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201913,
+          22.5993579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0039",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200821,
+          22.5993376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0040",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199514,
+          22.5993709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0041",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198944,
+          22.599467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0042",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198965,
+          22.5995592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0043",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199359,
+          22.5996071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0044",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811523",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200019,
+          22.5996536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0045",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811524",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206879,
+          22.5990113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0046",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811524"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203755,
+          22.5988578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0047",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811525",
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202644,
+          22.5992438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0048",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-OSM-1506811525"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202267,
+          22.5990877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0049",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-LAKE-PROMENADE",
+          "PED-OSM-1506811525"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820313,
+          22.5989379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0050",
+        "nodeType": "endpoint",
+        "degree": 3,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-IIIM",
+          "PED-CAD-RADIAL-RPCP",
+          "PED-CAD-VISTA-MAIN"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8213679,
+          22.6014785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0051",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-CSPIT",
+          "PED-CAD-VISTA-MAIN"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8212102,
+          22.6027314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0052",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-VISTA-MAIN"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8210693,
+          22.60385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0053",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-IIIM"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8218884,
+          22.6010377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0054",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-IIIM"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.822236,
+          22.6005851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0055",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205941,
+          22.6009303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0056",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197626,
+          22.6006101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0057",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-CSPIT"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205449,
+          22.6024752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0058",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-CSPIT"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199436,
+          22.6026347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0059",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-LAKE-PROMENADE"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8192597,
+          22.5976798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0060",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-LAKE-PROMENADE"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8187782,
+          22.5980417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0061",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-LAKE-PROMENADE"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.819544,
+          22.5988839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0062",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "PED-CAD-LAKE-PROMENADE"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205517,
+          22.5989592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0063",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052",
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197509,
+          22.6007967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0064",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198448,
+          22.6006603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0065",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198824,
+          22.6006058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0066",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200318,
+          22.6003889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0067",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052",
+          "ROAD-OSM-654852054"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202092,
+          22.6001313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0068",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203682,
+          22.6000912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0069",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206745,
+          22.5991968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0070",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821472,
+          22.5979585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0071",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8215919,
+          22.5977879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0072",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852054"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201357,
+          22.6000938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0073",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852054"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199528,
+          22.6000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0074",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852056",
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197203,
+          22.6009394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0075",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852056",
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8204782,
+          22.6014113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0076",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852056"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206053,
+          22.6014905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0077",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852056",
+          "ROAD-OSM-922536942"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207323,
+          22.6015696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0078",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057",
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194537,
+          22.6009866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0079",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.819336,
+          22.6011666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0080",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8190082,
+          22.6016682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0081",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8190039,
+          22.6019242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0082",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81893,
+          22.6021053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0083",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185844,
+          22.6024887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0084",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057",
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.818546,
+          22.6025753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0085",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185631,
+          22.6026882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0086",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8186299,
+          22.6027762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0087",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852057",
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8190679,
+          22.603149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0088",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8191561,
+          22.6030361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0089",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195002,
+          22.6025084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0090",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821427,
+          22.6003239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0091",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060",
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193736,
+          22.6007847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0092",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060",
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8183587,
+          22.6001916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0093",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181602,
+          22.6000763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0094",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181272,
+          22.6000323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0095",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181245,
+          22.5999836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0096",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.818151,
+          22.5999213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0097",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060",
+          "ROAD-OSM-654852062"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181846,
+          22.599869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0098",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185011,
+          22.5993761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0099",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060",
+          "ROAD-OSM-654852062"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8185711,
+          22.5992891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0100",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8186121,
+          22.5992382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0101",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852060"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.818768,
+          22.5990004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0102",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852062"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181113,
+          22.5995725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0103",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852062"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8182514,
+          22.5993627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0104",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197281,
+          22.6007438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0105",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196886,
+          22.6007002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0106",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196363,
+          22.6006701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0107",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195764,
+          22.6006566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0108",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890",
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195149,
+          22.600661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0109",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194529,
+          22.6006859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0110",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194038,
+          22.6007289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0111",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193656,
+          22.6008416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0112",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193774,
+          22.6008979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0113",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194078,
+          22.600948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0114",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195081,
+          22.6010095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0115",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195675,
+          22.601016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0116",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196263,
+          22.6010056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0117",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196788,
+          22.6009792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0118",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197448,
+          22.6008951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0119",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852064"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8197553,
+          22.6008463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0120",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8182374,
+          22.6021954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0121",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8182179,
+          22.6021823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0122",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8181967,
+          22.6021758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0123",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180533,
+          22.6021497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0124",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180374,
+          22.6021431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0125",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180215,
+          22.6021301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0126",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8178144,
+          22.6019307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0127",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8177967,
+          22.6019062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0128",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8177879,
+          22.601885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0129",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515",
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.817798,
+          22.6015272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0130",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8178066,
+          22.6012254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0131",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8178206,
+          22.6011521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0132",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403515",
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8178416,
+          22.6010766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0133",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8179781,
+          22.6013735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0134",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180099,
+          22.6013343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0135",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180259,
+          22.6013016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0136",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180276,
+          22.601282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0137",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403516"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8180223,
+          22.6012624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0138",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403517"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203078,
+          22.6020211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0139",
+        "nodeType": "vertex",
+        "degree": 3,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403517",
+          "ROAD-OSM-922403518",
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205557,
+          22.6022064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0140",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403517",
+          "ROAD-OSM-922403519"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820779,
+          22.6023735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0141",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403517"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8218198,
+          22.603152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0142",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403517",
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.822602,
+          22.603706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0143",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403518"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8220713,
+          22.6004467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0144",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403518",
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8215135,
+          22.6010831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0145",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403518",
+          "ROAD-OSM-922536942"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8209426,
+          22.6017344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0146",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403519",
+          "ROAD-OSM-922536942"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821213,
+          22.6019464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0147",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199433,
+          22.6024328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0148",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820165,
+          22.6025548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0149",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202039,
+          22.6025564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0150",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202358,
+          22.6025417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0151",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811526",
+          "ROAD-OSM-922403520"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202646,
+          22.6025115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0152",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8223615,
+          22.6053882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0153",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8224916,
+          22.6041947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0154",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8225526,
+          22.6039282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0155",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82269,
+          22.6030572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0156",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8227113,
+          22.6030148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0157",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8227502,
+          22.6029821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0158",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922424800"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8228679,
+          22.6029552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0159",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536939",
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8218018,
+          22.601379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0160",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536939"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8223744,
+          22.6018111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0161",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536940"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8214169,
+          22.6014372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0162",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536940",
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8217637,
+          22.6017172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0163",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536940"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.822589,
+          22.6023831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0164",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8217414,
+          22.6012515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0165",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8217803,
+          22.6013047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0166",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8217977,
+          22.601457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0167",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536943"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8230174,
+          22.6029308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0168",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-922536943"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8230687,
+          22.6029217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0169",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8215126,
+          22.5977445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0170",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8213969,
+          22.5979189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0171",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205961,
+          22.5991528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0172",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198934,
+          22.5998231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0173",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8196334,
+          22.6004551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0174",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811526"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8201774,
+          22.6026056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0175",
+        "nodeType": "vertex",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811526"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203459,
+          22.6027308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0176",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811526",
+          "ROAD-OSM-1506811528"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205247,
+          22.6028788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0177",
+        "nodeType": "endpoint",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811526",
+          "ROAD-OSM-1506811527"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202151,
+          22.6032197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0178",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811527"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200004,
+          22.6034548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0179",
+        "nodeType": "vertex",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811528",
+          "ROAD-OSM-1506811529"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.820915,
+          22.603206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0180",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811528"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8205499,
+          22.6035975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0181",
+        "nodeType": "endpoint",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1506811529"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8214604,
+          22.6036108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0182",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP",
+          "PED-OSM-1506811516"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8199377,
+          22.6006776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0183",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-VISTA-MAIN",
+          "ROAD-OSM-922403517"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8212142,
+          22.602699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0184",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-VISTA-MAIN",
+          "ROAD-OSM-1506811529"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8211303,
+          22.6033658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0185",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-IIIM",
+          "ROAD-OSM-922536941"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8216851,
+          22.6012099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0186",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP",
+          "ROAD-OSM-654852052"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198549,
+          22.6006457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0187",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP",
+          "ROAD-OSM-654852058"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8207819,
+          22.6010633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0188",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-RPCP",
+          "ROAD-OSM-922403518"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8212439,
+          22.6013906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-0189",
+        "nodeType": "intersection",
+        "degree": 2,
+        "connectedEdgeIds": [
+          "PED-CAD-RADIAL-CSPIT",
+          "ROAD-OSM-1506811526"
+        ],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8202178,
+          22.602562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-GATE-01",
+        "nodeType": "campus_gate",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-1225576890"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821434,
+          22.597938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-GATE-02",
+        "nodeType": "campus_gate",
+        "degree": 1,
+        "connectedEdgeIds": [
+          "ROAD-OSM-654852056"
+        ],
+        "isDeadEnd": true,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206053,
+          22.6014905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nodeId": "NODE-GATE-03",
+        "nodeType": "campus_gate",
+        "degree": 0,
+        "connectedEdgeIds": [],
+        "isDeadEnd": false,
+        "provenance": {
+          "source": "NETWORK_TOPOLOGY_AUDIT",
+          "sourceAuthority": "DERIVED",
+          "verificationStatus": "VERIFIED"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82345,
+          22.60105
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4534 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2026-10-19T12:04:43.373032+00:00",
+    "source": "OpenStreetMap API 0.6 /map endpoint",
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.826,
+      "north": 22.607
+    },
+    "feature_count": 174
+  },
+  "features": [
+    {
+      "id": "osm/node/4514854692",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8212559,
+          22.6027214
+        ]
+      },
+      "properties": {
+        "osm_id": 4514854692,
+        "element_type": "node",
+        "name": "Charusat Hospital",
+        "category": "amenity=hospital",
+        "tags": {
+          "amenity": "hospital",
+          "name": "Charusat Hospital"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/11365568359",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206053,
+          22.6014905
+        ]
+      },
+      "properties": {
+        "osm_id": 11365568359,
+        "element_type": "node",
+        "name": null,
+        "category": "barrier=gate",
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/11365568360",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8213969,
+          22.5979189
+        ]
+      },
+      "properties": {
+        "osm_id": 11365568360,
+        "element_type": "node",
+        "name": null,
+        "category": "barrier=gate",
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/11365568361",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.821472,
+          22.5979585
+        ]
+      },
+      "properties": {
+        "osm_id": 11365568361,
+        "element_type": "node",
+        "name": null,
+        "category": "barrier=gate",
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/12400448258",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8217808,
+          22.5990096
+        ]
+      },
+      "properties": {
+        "osm_id": 12400448258,
+        "element_type": "node",
+        "name": "Ground",
+        "category": "amenity=college",
+        "tags": {
+          "amenity": "college",
+          "name": "Ground"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/12400448259",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8200181,
+          22.598341
+        ]
+      },
+      "properties": {
+        "osm_id": 12400448259,
+        "element_type": "node",
+        "name": "lake",
+        "category": "amenity=university",
+        "tags": {
+          "amenity": "university",
+          "name": "lake"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/12400448268",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8195139,
+          22.6008596
+        ]
+      },
+      "properties": {
+        "osm_id": 12400448268,
+        "element_type": "node",
+        "name": null,
+        "category": "man_made=storage_tank",
+        "tags": {
+          "content": "water",
+          "man_made": "storage_tank"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425189",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8017589,
+          22.5538435
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425189,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425190",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8029793,
+          22.5550771
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425190,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425191",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8039114,
+          22.5560233
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425191,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425192",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8046745,
+          22.557138
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425192,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425193",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8053585,
+          22.5581164
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425193,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425194",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8070587,
+          22.5606005
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425194,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425195",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8060988,
+          22.5591964
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425195,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425196",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8082451,
+          22.5630701
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425196,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425197",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8078972,
+          22.5618269
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425197,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425198",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8086174,
+          22.5644004
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425198,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425199",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8090519,
+          22.5659658
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425199,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007425200",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8093563,
+          22.5670531
+        ]
+      },
+      "properties": {
+        "osm_id": 13007425200,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007468173",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8462166,
+          22.6214634
+        ]
+      },
+      "properties": {
+        "osm_id": 13007468173,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007468174",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8450672,
+          22.6202837
+        ]
+      },
+      "properties": {
+        "osm_id": 13007468174,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007468175",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8440319,
+          22.6192005
+        ]
+      },
+      "properties": {
+        "osm_id": 13007468175,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474346",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8188352,
+          22.5885207
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474346,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474347",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8193489,
+          22.5869716
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474347,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474348",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8198746,
+          22.5853755
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474348,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474349",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8203668,
+          22.5838389
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474349,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474350",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8206632,
+          22.5827603
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474350,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474351",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8188875,
+          22.581267
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474351,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007474352",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8182518,
+          22.579786
+        ]
+      },
+      "properties": {
+        "osm_id": 13007474352,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007478896",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7947517,
+          22.5475157
+        ]
+      },
+      "properties": {
+        "osm_id": 13007478896,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007478897",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7959935,
+          22.5480384
+        ]
+      },
+      "properties": {
+        "osm_id": 13007478897,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007478898",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.797171,
+          22.5491828
+        ]
+      },
+      "properties": {
+        "osm_id": 13007478898,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007478899",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7983338,
+          22.5503521
+        ]
+      },
+      "properties": {
+        "osm_id": 13007478899,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007478900",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7994657,
+          22.551494
+        ]
+      },
+      "properties": {
+        "osm_id": 13007478900,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481853",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8169067,
+          22.5993448
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481853,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481854",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81712,
+          22.5982441
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481854,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481855",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8176323,
+          22.5981463
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481855,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481856",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8189747,
+          22.5963237
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481856,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481857",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8189372,
+          22.5951537
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481857,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481858",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8189184,
+          22.5933794
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481858,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481859",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8188983,
+          22.5922786
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481859,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481860",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8188835,
+          22.5909674
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481860,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481861",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81885,
+          22.5896413
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481861,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481870",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7776727,
+          22.5390286
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481870,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481871",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7782601,
+          22.5397743
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481871,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481872",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7908106,
+          22.5459311
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481872,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481873",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7933913,
+          22.5469673
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481873,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481874",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7921003,
+          22.5464468
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481874,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481875",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7899127,
+          22.5455721
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481875,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481876",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7884766,
+          22.5450063
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481876,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481877",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7840926,
+          22.5434456
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481877,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481878",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7854136,
+          22.5437986
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481878,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481879",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7869961,
+          22.5444229
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481879,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481881",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7828842,
+          22.5428957
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481881,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481882",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7810322,
+          22.5420559
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481882,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007481887",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7770008,
+          22.5381888
+        ]
+      },
+      "properties": {
+        "osm_id": 13007481887,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482638",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8429657,
+          22.618069
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482638,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482639",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8418207,
+          22.6171864
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482639,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482640",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8404577,
+          22.6163888
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482640,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482645",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8176886,
+          22.6055638
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482645,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482646",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8194951,
+          22.6062249
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482646,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482647",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8209931,
+          22.606787
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482647,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482648",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8225031,
+          22.607354
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482648,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482649",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8236981,
+          22.6078183
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482649,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482650",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8250539,
+          22.6083172
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482650,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482651",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8266311,
+          22.608883
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482651,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482652",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8281559,
+          22.6094686
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482652,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482653",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8297263,
+          22.6100492
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482653,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482654",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8312203,
+          22.6106088
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482654,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482655",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8326312,
+          22.6111362
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482655,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482656",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8340071,
+          22.6116475
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482656,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482657",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8351283,
+          22.6127568
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482657,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482658",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8361368,
+          22.6137769
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482658,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482659",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8382222,
+          22.6151573
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482659,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482660",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.817073,
+          22.6045399
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482660,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482661",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8168772,
+          22.5998933
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482661,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482662",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8170086,
+          22.6030641
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482662,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007482663",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8169376,
+          22.601483
+        ]
+      },
+      "properties": {
+        "osm_id": 13007482663,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486801",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8007048,
+          22.5527871
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486801,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486901",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8098901,
+          22.5689801
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486901,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486902",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.810283,
+          22.570395
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486902,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486913",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8173077,
+          22.5979742
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486913,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486914",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.817757,
+          22.5969738
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486914,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486915",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8179689,
+          22.5963795
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486915,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486916",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8175719,
+          22.5947798
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486916,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486917",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8174753,
+          22.5933298
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486917,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486918",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8174016,
+          22.592187
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486918,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486919",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8172997,
+          22.5908126
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486919,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486920",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8171991,
+          22.5894852
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486920,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486921",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8171213,
+          22.5883473
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486921,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486922",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8170194,
+          22.5868131
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486922,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486923",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.816495,
+          22.5849706
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486923,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486924",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8161356,
+          22.583933
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486924,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486925",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8155214,
+          22.582582
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486925,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486926",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8141998,
+          22.57978
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486926,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486927",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8148642,
+          22.5811679
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486927,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486928",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8134574,
+          22.5782294
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486928,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486929",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8129277,
+          22.5770852
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486929,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486930",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8123765,
+          22.5759137
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486930,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486931",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8116201,
+          22.5743658
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486931,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486932",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8110622,
+          22.573198
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486932,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007486933",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8106867,
+          22.5718049
+        ]
+      },
+      "properties": {
+        "osm_id": 13007486933,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13007487103",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8469971,
+          22.622117
+        ]
+      },
+      "properties": {
+        "osm_id": 13007487103,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13008979294",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8372687,
+          22.6148849
+        ]
+      },
+      "properties": {
+        "osm_id": 13008979294,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015713756",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.776978,
+          22.6192673
+        ]
+      },
+      "properties": {
+        "osm_id": 13015713756,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015713757",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7762847,
+          22.6199333
+        ]
+      },
+      "properties": {
+        "osm_id": 13015713757,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015713758",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7759145,
+          22.6204285
+        ]
+      },
+      "properties": {
+        "osm_id": 13015713758,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716412",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7896769,
+          22.6069913
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716412,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716413",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.789064,
+          22.6076091
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716413,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716414",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7883197,
+          22.6083024
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716414,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716415",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7875325,
+          22.6089882
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716415,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716416",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7869491,
+          22.6096271
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716416,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716417",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7862518,
+          22.6103055
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716417,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716418",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7857193,
+          22.610823
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716418,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716419",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7850863,
+          22.6114284
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716419,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716420",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7844131,
+          22.6120709
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716420,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716421",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7836929,
+          22.6127704
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716421,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716422",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7832276,
+          22.6132322
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716422,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716423",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7825637,
+          22.6138636
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716423,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716424",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7817631,
+          22.6146361
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716424,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716425",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7812387,
+          22.6151436
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716425,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716426",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.780422,
+          22.6156364
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716426,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716427",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7797782,
+          22.6160238
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716427,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716428",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7800156,
+          22.6168087
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716428,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716429",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7795945,
+          22.6170241
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716429,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716430",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.778936,
+          22.6173683
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716430,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716431",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7784358,
+          22.6178498
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716431,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716432",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7778792,
+          22.6183747
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716432,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015716453",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7772637,
+          22.6189764
+        ]
+      },
+      "properties": {
+        "osm_id": 13015716453,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732540",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8162107,
+          22.599377
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732540,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732541",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8154664,
+          22.5992544
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732541,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732542",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8148575,
+          22.5991492
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732542,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732543",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.814191,
+          22.599039
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732543,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732544",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8133112,
+          22.598904
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732544,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732545",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.81241,
+          22.5989709
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732545,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732546",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8116469,
+          22.5990266
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732546,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732547",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8105338,
+          22.599138
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732547,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732548",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8098914,
+          22.599169
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732548,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732549",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8090706,
+          22.5992334
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732549,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732550",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8082901,
+          22.5992978
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732550,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732551",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8074479,
+          22.5993708
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732551,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732552",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8065158,
+          22.5994439
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732552,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732553",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8055234,
+          22.5994141
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732553,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732554",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8040723,
+          22.5995132
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732554,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732555",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8034715,
+          22.5997051
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732555,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732556",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8028117,
+          22.5997398
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732556,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732557",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8020781,
+          22.5998103
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732557,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732558",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.801197,
+          22.5999527
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732558,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732559",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8005533,
+          22.6000642
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732559,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732560",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.799876,
+          22.6001768
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732560,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732561",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.799062,
+          22.6002944
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732561,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732562",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7981742,
+          22.6004356
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732562,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732563",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7973548,
+          22.6009506
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732563,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732564",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7964093,
+          22.601535
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732564,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732565",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7955094,
+          22.6021021
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732565,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732566",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7946042,
+          22.6026778
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732566,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732567",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7940127,
+          22.6030591
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732567,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732568",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7933046,
+          22.60349
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732568,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732569",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7927856,
+          22.6039939
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732569,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732570",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7921151,
+          22.6046526
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732570,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732571",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7915786,
+          22.6051639
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732571,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732572",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7902038,
+          22.6064896
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732572,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/node/13015732573",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7909094,
+          22.6058176
+        ]
+      },
+      "properties": {
+        "osm_id": 13015732573,
+        "element_type": "node",
+        "name": null,
+        "category": "power=tower",
+        "tags": {
+          "power": "tower"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340566550",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8168978,
+              22.6056439
+            ],
+            [
+              72.8178979,
+              22.6002802
+            ],
+            [
+              72.8169879,
+              22.5995333
+            ],
+            [
+              72.8177168,
+              22.5983717
+            ],
+            [
+              72.8186007,
+              22.5988031
+            ],
+            [
+              72.8195786,
+              22.5967833
+            ],
+            [
+              72.8233418,
+              22.5985617
+            ],
+            [
+              72.8233507,
+              22.6039116
+            ],
+            [
+              72.8168978,
+              22.6056439
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340566550,
+        "element_type": "way",
+        "name": "CHARUSAT UNIVERSITY",
+        "category": "amenity=university",
+        "tags": {
+          "addr:city": "nadiad",
+          "addr:housenumber": "139",
+          "addr:postcode": "388421",
+          "addr:street": "highway off",
+          "amenity": "university",
+          "name": "CHARUSAT UNIVERSITY",
+          "website": "https://www.charusat.ac.in"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574605",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8180624,
+              22.6020817
+            ],
+            [
+              72.8187345,
+              22.6022133
+            ],
+            [
+              72.8189483,
+              22.6019595
+            ],
+            [
+              72.8189432,
+              22.6014941
+            ],
+            [
+              72.81932,
+              22.6010523
+            ],
+            [
+              72.8190807,
+              22.6007937
+            ],
+            [
+              72.8183679,
+              22.6003189
+            ],
+            [
+              72.8180064,
+              22.6008924
+            ],
+            [
+              72.8180522,
+              22.6012215
+            ],
+            [
+              72.8180471,
+              22.6013672
+            ],
+            [
+              72.817874,
+              22.601574
+            ],
+            [
+              72.8178332,
+              22.6018608
+            ],
+            [
+              72.8180624,
+              22.6020817
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574605,
+        "element_type": "way",
+        "name": "GIRLS HOSTEL",
+        "category": "tourism=hostel",
+        "tags": {
+          "building": "yes",
+          "name": "GIRLS HOSTEL",
+          "tourism": "hostel"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574608",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8199439,
+              22.5998532
+            ],
+            [
+              72.8200332,
+              22.5999053
+            ],
+            [
+              72.8200886,
+              22.5999377
+            ],
+            [
+              72.8201602,
+              22.5999795
+            ],
+            [
+              72.8203059,
+              22.6000646
+            ],
+            [
+              72.8206786,
+              22.5994453
+            ],
+            [
+              72.8205418,
+              22.5993674
+            ],
+            [
+              72.8204554,
+              22.5993182
+            ],
+            [
+              72.8203591,
+              22.5992634
+            ],
+            [
+              72.8199439,
+              22.5998532
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574608,
+        "element_type": "way",
+        "name": "ADMINISTRATIVE BUILDING",
+        "category": "amenity=university",
+        "tags": {
+          "amenity": "university",
+          "name": "ADMINISTRATIVE BUILDING"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574609",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8195114,
+              22.6026686
+            ],
+            [
+              72.8194137,
+              22.6025497
+            ],
+            [
+              72.8202728,
+              22.6015944
+            ],
+            [
+              72.8204368,
+              22.6017134
+            ],
+            [
+              72.8195114,
+              22.6026686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574609,
+        "element_type": "way",
+        "name": null,
+        "category": "amenity=parking",
+        "tags": {
+          "amenity": "parking"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574610",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8207568,
+              22.601285
+            ],
+            [
+              72.8206403,
+              22.60118
+            ],
+            [
+              72.8214178,
+              22.6002821
+            ],
+            [
+              72.8215451,
+              22.6004021
+            ],
+            [
+              72.8207568,
+              22.601285
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574610,
+        "element_type": "way",
+        "name": null,
+        "category": "amenity=parking",
+        "tags": {
+          "amenity": "parking"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1340574611",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.81847,
+              22.5999702
+            ],
+            [
+              72.8182618,
+              22.5998395
+            ],
+            [
+              72.8185658,
+              22.5993896
+            ],
+            [
+              72.8188143,
+              22.5995285
+            ],
+            [
+              72.81847,
+              22.5999702
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1340574611,
+        "element_type": "way",
+        "name": "WORKSHOP",
+        "category": "amenity=college",
+        "tags": {
+          "amenity": "college",
+          "name": "WORKSHOP"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1415499620",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8161584,
+              22.5965961
+            ],
+            [
+              72.8176054,
+              22.5968586
+            ],
+            [
+              72.8171615,
+              22.5983184
+            ],
+            [
+              72.8157198,
+              22.5980584
+            ],
+            [
+              72.8161584,
+              22.5965961
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1415499620,
+        "element_type": "way",
+        "name": "Changa",
+        "category": "barrier=fence",
+        "tags": {
+          "barrier": "fence",
+          "frequency": "50",
+          "location": "outdoor",
+          "name": "Changa",
+          "operator": "GETCO",
+          "power": "substation",
+          "substation": "transmission",
+          "voltage": "66000"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1415499621",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.81712,
+            22.5982441
+          ],
+          [
+            72.8169067,
+            22.5993448
+          ],
+          [
+            72.8168772,
+            22.5998933
+          ],
+          [
+            72.8169376,
+            22.601483
+          ],
+          [
+            72.8170086,
+            22.6030641
+          ],
+          [
+            72.817073,
+            22.6045399
+          ],
+          [
+            72.8176886,
+            22.6055638
+          ],
+          [
+            72.8194951,
+            22.6062249
+          ],
+          [
+            72.8209931,
+            22.606787
+          ],
+          [
+            72.8225031,
+            22.607354
+          ],
+          [
+            72.8236981,
+            22.6078183
+          ],
+          [
+            72.8250539,
+            22.6083172
+          ],
+          [
+            72.8266311,
+            22.608883
+          ],
+          [
+            72.8281559,
+            22.6094686
+          ],
+          [
+            72.8297263,
+            22.6100492
+          ],
+          [
+            72.8312203,
+            22.6106088
+          ],
+          [
+            72.8326312,
+            22.6111362
+          ],
+          [
+            72.8340071,
+            22.6116475
+          ],
+          [
+            72.8351283,
+            22.6127568
+          ],
+          [
+            72.8361368,
+            22.6137769
+          ],
+          [
+            72.8372687,
+            22.6148849
+          ],
+          [
+            72.8382222,
+            22.6151573
+          ],
+          [
+            72.8404577,
+            22.6163888
+          ],
+          [
+            72.8418207,
+            22.6171864
+          ],
+          [
+            72.8429657,
+            22.618069
+          ],
+          [
+            72.8440319,
+            22.6192005
+          ],
+          [
+            72.8450672,
+            22.6202837
+          ],
+          [
+            72.8462166,
+            22.6214634
+          ],
+          [
+            72.8469971,
+            22.622117
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1415499621,
+        "element_type": "way",
+        "name": null,
+        "category": "power=line",
+        "tags": {
+          "cables": "3",
+          "circuits": "1",
+          "frequency": "50",
+          "power": "line",
+          "voltage": "66000"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1415499633",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8173077,
+            22.5979742
+          ],
+          [
+            72.817757,
+            22.5969738
+          ],
+          [
+            72.8179689,
+            22.5963795
+          ],
+          [
+            72.8175719,
+            22.5947798
+          ],
+          [
+            72.8174753,
+            22.5933298
+          ],
+          [
+            72.8174016,
+            22.592187
+          ],
+          [
+            72.8172997,
+            22.5908126
+          ],
+          [
+            72.8171991,
+            22.5894852
+          ],
+          [
+            72.8171213,
+            22.5883473
+          ],
+          [
+            72.8170194,
+            22.5868131
+          ],
+          [
+            72.816495,
+            22.5849706
+          ],
+          [
+            72.8161356,
+            22.583933
+          ],
+          [
+            72.8155214,
+            22.582582
+          ],
+          [
+            72.8148642,
+            22.5811679
+          ],
+          [
+            72.8141998,
+            22.57978
+          ],
+          [
+            72.8134574,
+            22.5782294
+          ],
+          [
+            72.8129277,
+            22.5770852
+          ],
+          [
+            72.8123765,
+            22.5759137
+          ],
+          [
+            72.8116201,
+            22.5743658
+          ],
+          [
+            72.8110622,
+            22.573198
+          ],
+          [
+            72.8106867,
+            22.5718049
+          ],
+          [
+            72.810283,
+            22.570395
+          ],
+          [
+            72.8098901,
+            22.5689801
+          ],
+          [
+            72.8093563,
+            22.5670531
+          ],
+          [
+            72.8090519,
+            22.5659658
+          ],
+          [
+            72.8086174,
+            22.5644004
+          ],
+          [
+            72.8082451,
+            22.5630701
+          ],
+          [
+            72.8078972,
+            22.5618269
+          ],
+          [
+            72.8070587,
+            22.5606005
+          ],
+          [
+            72.8060988,
+            22.5591964
+          ],
+          [
+            72.8053585,
+            22.5581164
+          ],
+          [
+            72.8046745,
+            22.557138
+          ],
+          [
+            72.8039114,
+            22.5560233
+          ],
+          [
+            72.8029793,
+            22.5550771
+          ],
+          [
+            72.8017589,
+            22.5538435
+          ],
+          [
+            72.8007048,
+            22.5527871
+          ],
+          [
+            72.7994657,
+            22.551494
+          ],
+          [
+            72.7983338,
+            22.5503521
+          ],
+          [
+            72.797171,
+            22.5491828
+          ],
+          [
+            72.7959935,
+            22.5480384
+          ],
+          [
+            72.7947517,
+            22.5475157
+          ],
+          [
+            72.7933913,
+            22.5469673
+          ],
+          [
+            72.7921003,
+            22.5464468
+          ],
+          [
+            72.7908106,
+            22.5459311
+          ],
+          [
+            72.7899127,
+            22.5455721
+          ],
+          [
+            72.7884766,
+            22.5450063
+          ],
+          [
+            72.7869961,
+            22.5444229
+          ],
+          [
+            72.7854136,
+            22.5437986
+          ],
+          [
+            72.7840926,
+            22.5434456
+          ],
+          [
+            72.7828842,
+            22.5428957
+          ],
+          [
+            72.7810322,
+            22.5420559
+          ],
+          [
+            72.7782601,
+            22.5397743
+          ],
+          [
+            72.7776727,
+            22.5390286
+          ],
+          [
+            72.7770008,
+            22.5381888
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1415499633,
+        "element_type": "way",
+        "name": null,
+        "category": "power=line",
+        "tags": {
+          "cables": "3",
+          "circuits": "1",
+          "frequency": "50",
+          "power": "line",
+          "voltage": "66000"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1415499635",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8182518,
+            22.579786
+          ],
+          [
+            72.8188875,
+            22.581267
+          ],
+          [
+            72.8206632,
+            22.5827603
+          ],
+          [
+            72.8203668,
+            22.5838389
+          ],
+          [
+            72.8198746,
+            22.5853755
+          ],
+          [
+            72.8193489,
+            22.5869716
+          ],
+          [
+            72.8188352,
+            22.5885207
+          ],
+          [
+            72.81885,
+            22.5896413
+          ],
+          [
+            72.8188835,
+            22.5909674
+          ],
+          [
+            72.8188983,
+            22.5922786
+          ],
+          [
+            72.8189184,
+            22.5933794
+          ],
+          [
+            72.8189372,
+            22.5951537
+          ],
+          [
+            72.8189747,
+            22.5963237
+          ],
+          [
+            72.8176323,
+            22.5981463
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1415499635,
+        "element_type": "way",
+        "name": null,
+        "category": "power=line",
+        "tags": {
+          "cables": "3",
+          "circuits": "1",
+          "frequency": "50",
+          "power": "line",
+          "voltage": "66000"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    },
+    {
+      "id": "osm/way/1416337047",
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.7759145,
+            22.6204285
+          ],
+          [
+            72.7762847,
+            22.6199333
+          ],
+          [
+            72.776978,
+            22.6192673
+          ],
+          [
+            72.7772637,
+            22.6189764
+          ],
+          [
+            72.7778792,
+            22.6183747
+          ],
+          [
+            72.7784358,
+            22.6178498
+          ],
+          [
+            72.778936,
+            22.6173683
+          ],
+          [
+            72.7795945,
+            22.6170241
+          ],
+          [
+            72.7800156,
+            22.6168087
+          ],
+          [
+            72.7797782,
+            22.6160238
+          ],
+          [
+            72.780422,
+            22.6156364
+          ],
+          [
+            72.7812387,
+            22.6151436
+          ],
+          [
+            72.7817631,
+            22.6146361
+          ],
+          [
+            72.7825637,
+            22.6138636
+          ],
+          [
+            72.7832276,
+            22.6132322
+          ],
+          [
+            72.7836929,
+            22.6127704
+          ],
+          [
+            72.7844131,
+            22.6120709
+          ],
+          [
+            72.7850863,
+            22.6114284
+          ],
+          [
+            72.7857193,
+            22.610823
+          ],
+          [
+            72.7862518,
+            22.6103055
+          ],
+          [
+            72.7869491,
+            22.6096271
+          ],
+          [
+            72.7875325,
+            22.6089882
+          ],
+          [
+            72.7883197,
+            22.6083024
+          ],
+          [
+            72.789064,
+            22.6076091
+          ],
+          [
+            72.7896769,
+            22.6069913
+          ],
+          [
+            72.7902038,
+            22.6064896
+          ],
+          [
+            72.7909094,
+            22.6058176
+          ],
+          [
+            72.7915786,
+            22.6051639
+          ],
+          [
+            72.7921151,
+            22.6046526
+          ],
+          [
+            72.7927856,
+            22.6039939
+          ],
+          [
+            72.7933046,
+            22.60349
+          ],
+          [
+            72.7940127,
+            22.6030591
+          ],
+          [
+            72.7946042,
+            22.6026778
+          ],
+          [
+            72.7955094,
+            22.6021021
+          ],
+          [
+            72.7964093,
+            22.601535
+          ],
+          [
+            72.7973548,
+            22.6009506
+          ],
+          [
+            72.7981742,
+            22.6004356
+          ],
+          [
+            72.799062,
+            22.6002944
+          ],
+          [
+            72.799876,
+            22.6001768
+          ],
+          [
+            72.8005533,
+            22.6000642
+          ],
+          [
+            72.801197,
+            22.5999527
+          ],
+          [
+            72.8020781,
+            22.5998103
+          ],
+          [
+            72.8028117,
+            22.5997398
+          ],
+          [
+            72.8034715,
+            22.5997051
+          ],
+          [
+            72.8040723,
+            22.5995132
+          ],
+          [
+            72.8055234,
+            22.5994141
+          ],
+          [
+            72.8065158,
+            22.5994439
+          ],
+          [
+            72.8074479,
+            22.5993708
+          ],
+          [
+            72.8082901,
+            22.5992978
+          ],
+          [
+            72.8090706,
+            22.5992334
+          ],
+          [
+            72.8098914,
+            22.599169
+          ],
+          [
+            72.8105338,
+            22.599138
+          ],
+          [
+            72.8116469,
+            22.5990266
+          ],
+          [
+            72.81241,
+            22.5989709
+          ],
+          [
+            72.8133112,
+            22.598904
+          ],
+          [
+            72.814191,
+            22.599039
+          ],
+          [
+            72.8148575,
+            22.5991492
+          ],
+          [
+            72.8154664,
+            22.5992544
+          ],
+          [
+            72.8162107,
+            22.599377
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": 1416337047,
+        "element_type": "way",
+        "name": null,
+        "category": "power=line",
+        "tags": {
+          "cables": "3",
+          "circuits": "1",
+          "frequency": "50",
+          "power": "line",
+          "voltage": "66000"
+        },
+        "source": "OpenStreetMap API 0.6 /map endpoint"
+      }
+    }
+  ]
+}

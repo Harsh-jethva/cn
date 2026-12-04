@@ -1,0 +1,13 @@
+diff --git a/android/src/main/java/com/rnmaps/maps/MapView.java b/android/src/main/java/com/rnmaps/maps/MapView.java
+index ebf87802160a201504a277fff47b7a3801c075b8..46caa9358c12442d501a511ce6d142c247e9e99a 100644
+--- a/android/src/main/java/com/rnmaps/maps/MapView.java
++++ b/android/src/main/java/com/rnmaps/maps/MapView.java
+@@ -312,7 +312,7 @@ public class MapView extends com.google.android.gms.maps.MapView implements Goog
+     public MapView(ThemedReactContext reactContext, ReactApplicationContext appContext,
+                    MapManager manager,
+                    GoogleMapOptions googleMapOptions) {
+-        this(null, googleMapOptions);
++        this(reactContext, googleMapOptions);
+ 
+     }
+ 

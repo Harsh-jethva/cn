@@ -1,0 +1,52 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+  repositories {
+    google()
+    mavenCentral()
+  }
+  dependencies {
+    classpath('com.android.tools.build:gradle')
+    classpath('com.facebook.react:react-native-gradle-plugin')
+    classpath('org.jetbrains.kotlin:kotlin-gradle-plugin')
+  }
+}
+
+allprojects {
+  repositories {
+    google()
+    mavenCentral()
+    maven { url 'https://www.jitpack.io' }
+  }
+}
+
+subprojects { subproject ->
+  subproject.buildDir = new File(rootProject.buildDir, subproject.name)
+  afterEvaluate {
+    if (subproject.plugins.hasPlugin("com.android.library") || subproject.plugins.hasPlugin("com.android.application")) {
+      if (subproject.android.hasProperty("externalNativeBuild")) {
+        subproject.android.externalNativeBuild {
+          cmake {
+            buildStagingDirectory = new File(rootProject.buildDir, "cxx/${subproject.name}")
+          }
+        }
+      }
+    }
+    subproject.tasks.matching { it.name.contains("Codegen") || it.name.contains("codegen") }.configureEach {
+      doLast {
+        def genDir = new File(subproject.buildDir, "generated")
+        def legacyDir = new File(subproject.projectDir, "build/generated")
+        if (genDir.exists()) {
+          copy {
+            from genDir
+            into legacyDir
+          }
+        }
+      }
+    }
+  }
+}
+
+apply plugin: "expo-root-project"
+apply plugin: "com.facebook.react.rootproject"
+

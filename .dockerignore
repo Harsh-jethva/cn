@@ -1,0 +1,43 @@
+# Git and documentation
+.git
+.gitignore
+.github
+*.md
+!README.md
+
+# Build caches and local dependencies
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+.expo
+.vscode
+.idea
+
+# Client applications (not part of backend API container, only manifests needed for lockfile resolution)
+apps/mobile/*
+!apps/mobile/package.json
+apps/admin/*
+!apps/admin/package.json
+
+# GIS raw datasets and developer artifacts
+tools/charusat-gis/raw
+tools/charusat-gis/scripts
+tools/charusat-gis/src
+tools/charusat-gis/tests
+tools/charusat-gis/.venv
+tools/charusat-gis/__pycache__
+
+# Test files and coverage
+**/*.test.ts
+**/*.test.js
+**/*.spec.ts
+**/coverage
+**/tests
+
+# Environment files and credentials
+.env
+.env.*
+!.env.staging.example
+*.pem
+*.key
+*.log

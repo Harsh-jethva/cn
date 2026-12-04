@@ -1,0 +1,1961 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811513",
+        "fromNode": "GRAPH-NODE-0001",
+        "toNode": "GRAPH-NODE-0002",
+        "lengthMeters": 25.11,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811513",
+        "authority": "SECONDARY",
+        "class": "path",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8187876,
+            22.6034159
+          ],
+          [
+            72.8185436,
+            22.6034236
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811514",
+        "fromNode": "GRAPH-NODE-0003",
+        "toNode": "GRAPH-NODE-0004",
+        "lengthMeters": 31.71,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811514",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.819933,
+            22.6005323
+          ],
+          [
+            72.8196913,
+            22.6003546
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811515",
+        "fromNode": "GRAPH-NODE-0005",
+        "toNode": "GRAPH-NODE-0006",
+        "lengthMeters": 36.23,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811515",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195628,
+            22.6001427
+          ],
+          [
+            72.8196833,
+            22.6000322
+          ],
+          [
+            72.8198649,
+            22.6000529
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811516",
+        "fromNode": "GRAPH-NODE-0007",
+        "toNode": "GRAPH-NODE-0008",
+        "lengthMeters": 47.74,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811516",
+        "authority": "SECONDARY",
+        "class": "path",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.81982,
+            22.6006964
+          ],
+          [
+            72.8199549,
+            22.6006748
+          ],
+          [
+            72.8201372,
+            22.6005873
+          ],
+          [
+            72.820206,
+            22.6004937
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811517",
+        "fromNode": "GRAPH-NODE-0008",
+        "toNode": "GRAPH-NODE-0009",
+        "lengthMeters": 27.53,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811517",
+        "authority": "SECONDARY",
+        "class": "path",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820206,
+            22.6004937
+          ],
+          [
+            72.820166,
+            22.6003659
+          ],
+          [
+            72.820122,
+            22.6002579
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811518",
+        "fromNode": "GRAPH-NODE-0010",
+        "toNode": "GRAPH-NODE-0005",
+        "lengthMeters": 53.34,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811518",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8195884,
+            22.6005333
+          ],
+          [
+            72.8194452,
+            22.6004101
+          ],
+          [
+            72.8194486,
+            22.6002972
+          ],
+          [
+            72.8195628,
+            22.6001427
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811519",
+        "fromNode": "GRAPH-NODE-0011",
+        "toNode": "GRAPH-NODE-0012",
+        "lengthMeters": 42.88,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811519",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8199082,
+            22.5999777
+          ],
+          [
+            72.8200886,
+            22.5999377
+          ],
+          [
+            72.8201602,
+            22.5999795
+          ],
+          [
+            72.8201779,
+            22.6000387
+          ],
+          [
+            72.8201745,
+            22.6001136
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811520",
+        "fromNode": "GRAPH-NODE-0013",
+        "toNode": "GRAPH-NODE-0014",
+        "lengthMeters": 88.9,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811520",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8190566,
+            22.6015942
+          ],
+          [
+            72.8191903,
+            22.6016307
+          ],
+          [
+            72.8193635,
+            22.6016062
+          ],
+          [
+            72.8194717,
+            22.6014416
+          ],
+          [
+            72.8194412,
+            22.601263
+          ],
+          [
+            72.8193352,
+            22.6011679
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811521",
+        "fromNode": "GRAPH-NODE-0015",
+        "toNode": "GRAPH-NODE-0016",
+        "lengthMeters": 72.91,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811521",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820487,
+            22.5998993
+          ],
+          [
+            72.8205977,
+            22.5999216
+          ],
+          [
+            72.8207412,
+            22.5998801
+          ],
+          [
+            72.8208342,
+            22.599742
+          ],
+          [
+            72.8207972,
+            22.5996336
+          ],
+          [
+            72.8207097,
+            22.5995234
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811522",
+        "fromNode": "GRAPH-NODE-0017",
+        "toNode": "GRAPH-NODE-0018",
+        "lengthMeters": 41.13,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811522",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8204443,
+            22.5991944
+          ],
+          [
+            72.8204554,
+            22.5993182
+          ],
+          [
+            72.8205418,
+            22.5993674
+          ],
+          [
+            72.8206976,
+            22.5993176
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811523",
+        "fromNode": "GRAPH-NODE-0019",
+        "toNode": "GRAPH-NODE-0020",
+        "lengthMeters": 62.96,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811523",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8201913,
+            22.5993579
+          ],
+          [
+            72.8200821,
+            22.5993376
+          ],
+          [
+            72.8199514,
+            22.5993709
+          ],
+          [
+            72.8198944,
+            22.599467
+          ],
+          [
+            72.8198965,
+            22.5995592
+          ],
+          [
+            72.8199359,
+            22.5996071
+          ],
+          [
+            72.8200019,
+            22.5996536
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811524",
+        "fromNode": "GRAPH-NODE-0021",
+        "toNode": "GRAPH-NODE-0022",
+        "lengthMeters": 36.35,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811524",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8206879,
+            22.5990113
+          ],
+          [
+            72.8203755,
+            22.5988578
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-OSM-1506811525",
+        "fromNode": "GRAPH-NODE-0023",
+        "toNode": "GRAPH-NODE-0024",
+        "lengthMeters": 36.54,
+        "source": "OPENSTREETMAP_PEDESTRIAN_NETWORK",
+        "sourceId": "PED-OSM-1506811525",
+        "authority": "SECONDARY",
+        "class": "footway",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202644,
+            22.5992438
+          ],
+          [
+            72.8202267,
+            22.5990877
+          ],
+          [
+            72.820313,
+            22.5989379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-CAD-VISTA-MAIN",
+        "fromNode": "GRAPH-NODE-0025",
+        "toNode": "GRAPH-NODE-0026",
+        "lengthMeters": 264.47,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "sourceId": "PED-CAD-VISTA-MAIN",
+        "authority": "AUTHORITATIVE",
+        "class": "radial_walkway",
+        "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+        "confidence": "MEDIUM",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.82121016614394,
+            22.602731361945224
+          ],
+          [
+            72.8210693098161,
+            22.603850022616598
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-CAD-RADIAL-IIIM",
+        "fromNode": "GRAPH-NODE-0025",
+        "toNode": "GRAPH-NODE-0027",
+        "lengthMeters": 134.02,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "sourceId": "PED-CAD-RADIAL-IIIM",
+        "authority": "AUTHORITATIVE",
+        "class": "radial_walkway",
+        "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+        "confidence": "MEDIUM",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.8218884162158,
+            22.601037685506537
+          ],
+          [
+            72.82223602533313,
+            22.60058507892935
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-CAD-RADIAL-RPCP",
+        "fromNode": "GRAPH-NODE-0025",
+        "toNode": "GRAPH-NODE-0028",
+        "lengthMeters": 192.68,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "sourceId": "PED-CAD-RADIAL-RPCP",
+        "authority": "AUTHORITATIVE",
+        "class": "radial_walkway",
+        "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+        "confidence": "MEDIUM",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82136792523112,
+            22.60147846199329
+          ],
+          [
+            72.82059414981617,
+            22.600930315483748
+          ],
+          [
+            72.81976260695596,
+            22.600610144208254
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-CAD-RADIAL-CSPIT",
+        "fromNode": "GRAPH-NODE-0029",
+        "toNode": "GRAPH-NODE-0030",
+        "lengthMeters": 138.38,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "sourceId": "PED-CAD-RADIAL-CSPIT",
+        "authority": "AUTHORITATIVE",
+        "class": "radial_walkway",
+        "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+        "confidence": "MEDIUM",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.82121016614394,
+            22.602731361945224
+          ],
+          [
+            72.82054493185576,
+            22.602475224924827
+          ],
+          [
+            72.81994361783967,
+            22.60263466429829
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "PED-CAD-LAKE-PROMENADE",
+        "fromNode": "GRAPH-NODE-0031",
+        "toNode": "GRAPH-NODE-0032",
+        "lengthMeters": 289.77,
+        "source": "CHARUSAT_MASTER_PLAN_2011",
+        "sourceId": "PED-CAD-LAKE-PROMENADE",
+        "authority": "AUTHORITATIVE",
+        "class": "radial_walkway",
+        "verificationStatus": "SOURCE_OFFICIAL_UNVERIFIED_GEOMETRY",
+        "confidence": "MEDIUM",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8192597288607,
+            22.597679764699556
+          ],
+          [
+            72.8187782244776,
+            22.598041720708448
+          ],
+          [
+            72.81954403438483,
+            22.598883933630585
+          ],
+          [
+            72.82055172940917,
+            22.598959157272965
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852052",
+        "fromNode": "GRAPH-NODE-0033",
+        "toNode": "GRAPH-NODE-0034",
+        "lengthMeters": 395.26,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852052",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8197509,
+            22.6007967
+          ],
+          [
+            72.81982,
+            22.6006964
+          ],
+          [
+            72.8198448,
+            22.6006603
+          ],
+          [
+            72.8198824,
+            22.6006058
+          ],
+          [
+            72.819933,
+            22.6005323
+          ],
+          [
+            72.8200318,
+            22.6003889
+          ],
+          [
+            72.820122,
+            22.6002579
+          ],
+          [
+            72.8202092,
+            22.6001313
+          ],
+          [
+            72.8203682,
+            22.6000912
+          ],
+          [
+            72.820487,
+            22.5998993
+          ],
+          [
+            72.8207097,
+            22.5995234
+          ],
+          [
+            72.8206976,
+            22.5993176
+          ],
+          [
+            72.8206745,
+            22.5991968
+          ],
+          [
+            72.821472,
+            22.5979585
+          ],
+          [
+            72.8215919,
+            22.5977879
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852054",
+        "fromNode": "GRAPH-NODE-0035",
+        "toNode": "GRAPH-NODE-0011",
+        "lengthMeters": 35.32,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852054",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202092,
+            22.6001313
+          ],
+          [
+            72.8201745,
+            22.6001136
+          ],
+          [
+            72.8201357,
+            22.6000938
+          ],
+          [
+            72.8199528,
+            22.6000004
+          ],
+          [
+            72.8199082,
+            22.5999777
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852056",
+        "fromNode": "GRAPH-NODE-0036",
+        "toNode": "GRAPH-NODE-0037",
+        "lengthMeters": 125.32,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852056",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8197203,
+            22.6009394
+          ],
+          [
+            72.8204782,
+            22.6014113
+          ],
+          [
+            72.8206053,
+            22.6014905
+          ],
+          [
+            72.8207323,
+            22.6015696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852057",
+        "fromNode": "GRAPH-NODE-0038",
+        "toNode": "GRAPH-NODE-0039",
+        "lengthMeters": 289.53,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852057",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8194537,
+            22.6009866
+          ],
+          [
+            72.819336,
+            22.6011666
+          ],
+          [
+            72.8193352,
+            22.6011679
+          ],
+          [
+            72.8190566,
+            22.6015942
+          ],
+          [
+            72.8190082,
+            22.6016682
+          ],
+          [
+            72.8190039,
+            22.6019242
+          ],
+          [
+            72.81893,
+            22.6021053
+          ],
+          [
+            72.8185844,
+            22.6024887
+          ],
+          [
+            72.818546,
+            22.6025753
+          ],
+          [
+            72.8185631,
+            22.6026882
+          ],
+          [
+            72.8186299,
+            22.6027762
+          ],
+          [
+            72.8190679,
+            22.603149
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852058",
+        "fromNode": "GRAPH-NODE-0039",
+        "toNode": "GRAPH-NODE-0040",
+        "lengthMeters": 396.53,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852058",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8190679,
+            22.603149
+          ],
+          [
+            72.8191561,
+            22.6030361
+          ],
+          [
+            72.8195002,
+            22.6025084
+          ],
+          [
+            72.8204782,
+            22.6014113
+          ],
+          [
+            72.821427,
+            22.6003239
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852060",
+        "fromNode": "GRAPH-NODE-0041",
+        "toNode": "GRAPH-NODE-0042",
+        "lengthMeters": 286.38,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852060",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8193736,
+            22.6007847
+          ],
+          [
+            72.8183587,
+            22.6001916
+          ],
+          [
+            72.8181602,
+            22.6000763
+          ],
+          [
+            72.8181272,
+            22.6000323
+          ],
+          [
+            72.8181245,
+            22.5999836
+          ],
+          [
+            72.818151,
+            22.5999213
+          ],
+          [
+            72.8181846,
+            22.599869
+          ],
+          [
+            72.8185011,
+            22.5993761
+          ],
+          [
+            72.8185711,
+            22.5992891
+          ],
+          [
+            72.8186121,
+            22.5992382
+          ],
+          [
+            72.818768,
+            22.5990004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852062",
+        "fromNode": "GRAPH-NODE-0043",
+        "toNode": "GRAPH-NODE-0044",
+        "lengthMeters": 94.91,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852062",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8181846,
+            22.599869
+          ],
+          [
+            72.8181113,
+            22.5995725
+          ],
+          [
+            72.8182514,
+            22.5993627
+          ],
+          [
+            72.8185711,
+            22.5992891
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-654852064",
+        "fromNode": "GRAPH-NODE-0045",
+        "toNode": "GRAPH-NODE-0045",
+        "lengthMeters": 125.15,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-654852064",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8197281,
+            22.6007438
+          ],
+          [
+            72.8196886,
+            22.6007002
+          ],
+          [
+            72.8196363,
+            22.6006701
+          ],
+          [
+            72.8195764,
+            22.6006566
+          ],
+          [
+            72.8195149,
+            22.600661
+          ],
+          [
+            72.8194529,
+            22.6006859
+          ],
+          [
+            72.8194038,
+            22.6007289
+          ],
+          [
+            72.8193736,
+            22.6007847
+          ],
+          [
+            72.8193656,
+            22.6008416
+          ],
+          [
+            72.8193774,
+            22.6008979
+          ],
+          [
+            72.8194078,
+            22.600948
+          ],
+          [
+            72.8194537,
+            22.6009866
+          ],
+          [
+            72.8195081,
+            22.6010095
+          ],
+          [
+            72.8195675,
+            22.601016
+          ],
+          [
+            72.8196263,
+            22.6010056
+          ],
+          [
+            72.8196788,
+            22.6009792
+          ],
+          [
+            72.8197203,
+            22.6009394
+          ],
+          [
+            72.8197448,
+            22.6008951
+          ],
+          [
+            72.8197553,
+            22.6008463
+          ],
+          [
+            72.8197509,
+            22.6007967
+          ],
+          [
+            72.8197281,
+            22.6007438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403515",
+        "fromNode": "GRAPH-NODE-0046",
+        "toNode": "GRAPH-NODE-0047",
+        "lengthMeters": 314.43,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403515",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.818546,
+            22.6025753
+          ],
+          [
+            72.8182374,
+            22.6021954
+          ],
+          [
+            72.8182179,
+            22.6021823
+          ],
+          [
+            72.8181967,
+            22.6021758
+          ],
+          [
+            72.8180533,
+            22.6021497
+          ],
+          [
+            72.8180374,
+            22.6021431
+          ],
+          [
+            72.8180215,
+            22.6021301
+          ],
+          [
+            72.8178144,
+            22.6019307
+          ],
+          [
+            72.8177967,
+            22.6019062
+          ],
+          [
+            72.8177879,
+            22.601885
+          ],
+          [
+            72.817798,
+            22.6015272
+          ],
+          [
+            72.8178066,
+            22.6012254
+          ],
+          [
+            72.8178206,
+            22.6011521
+          ],
+          [
+            72.8178416,
+            22.6010766
+          ],
+          [
+            72.8183587,
+            22.6001916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403516",
+        "fromNode": "GRAPH-NODE-0048",
+        "toNode": "GRAPH-NODE-0049",
+        "lengthMeters": 66.72,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403516",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.817798,
+            22.6015272
+          ],
+          [
+            72.8179781,
+            22.6013735
+          ],
+          [
+            72.8180099,
+            22.6013343
+          ],
+          [
+            72.8180259,
+            22.6013016
+          ],
+          [
+            72.8180276,
+            22.601282
+          ],
+          [
+            72.8180223,
+            22.6012624
+          ],
+          [
+            72.8178416,
+            22.6010766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403517",
+        "fromNode": "GRAPH-NODE-0050",
+        "toNode": "GRAPH-NODE-0051",
+        "lengthMeters": 300.85,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403517",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8203078,
+            22.6020211
+          ],
+          [
+            72.8205557,
+            22.6022064
+          ],
+          [
+            72.820779,
+            22.6023735
+          ],
+          [
+            72.8218198,
+            22.603152
+          ],
+          [
+            72.822602,
+            22.603706
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403518",
+        "fromNode": "GRAPH-NODE-0052",
+        "toNode": "GRAPH-NODE-0053",
+        "lengthMeters": 249.6,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403518",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8220713,
+            22.6004467
+          ],
+          [
+            72.8215135,
+            22.6010831
+          ],
+          [
+            72.8209426,
+            22.6017344
+          ],
+          [
+            72.8205557,
+            22.6022064
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403519",
+        "fromNode": "GRAPH-NODE-0054",
+        "toNode": "GRAPH-NODE-0055",
+        "lengthMeters": 65.04,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403519",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.821213,
+            22.6019464
+          ],
+          [
+            72.820779,
+            22.6023735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922403520",
+        "fromNode": "GRAPH-NODE-0056",
+        "toNode": "GRAPH-NODE-0053",
+        "lengthMeters": 83.79,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922403520",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8199433,
+            22.6024328
+          ],
+          [
+            72.820165,
+            22.6025548
+          ],
+          [
+            72.8202039,
+            22.6025564
+          ],
+          [
+            72.8202358,
+            22.6025417
+          ],
+          [
+            72.8202646,
+            22.6025115
+          ],
+          [
+            72.8205557,
+            22.6022064
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922424800",
+        "fromNode": "GRAPH-NODE-0057",
+        "toNode": "GRAPH-NODE-0058",
+        "lengthMeters": 283.65,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922424800",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8223615,
+            22.6053882
+          ],
+          [
+            72.8224916,
+            22.6041947
+          ],
+          [
+            72.8225526,
+            22.6039282
+          ],
+          [
+            72.822602,
+            22.603706
+          ],
+          [
+            72.82269,
+            22.6030572
+          ],
+          [
+            72.8227113,
+            22.6030148
+          ],
+          [
+            72.8227502,
+            22.6029821
+          ],
+          [
+            72.8228679,
+            22.6029552
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922536939",
+        "fromNode": "GRAPH-NODE-0059",
+        "toNode": "GRAPH-NODE-0060",
+        "lengthMeters": 75.88,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922536939",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8218018,
+            22.601379
+          ],
+          [
+            72.8223744,
+            22.6018111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922536940",
+        "fromNode": "GRAPH-NODE-0061",
+        "toNode": "GRAPH-NODE-0062",
+        "lengthMeters": 159.71,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922536940",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8214169,
+            22.6014372
+          ],
+          [
+            72.8217637,
+            22.6017172
+          ],
+          [
+            72.822589,
+            22.6023831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922536941",
+        "fromNode": "GRAPH-NODE-0063",
+        "toNode": "GRAPH-NODE-0064",
+        "lengthMeters": 83.28,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922536941",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8215135,
+            22.6010831
+          ],
+          [
+            72.8217414,
+            22.6012515
+          ],
+          [
+            72.8217803,
+            22.6013047
+          ],
+          [
+            72.8218018,
+            22.601379
+          ],
+          [
+            72.8217977,
+            22.601457
+          ],
+          [
+            72.8217637,
+            22.6017172
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922536942",
+        "fromNode": "GRAPH-NODE-0037",
+        "toNode": "GRAPH-NODE-0054",
+        "lengthMeters": 64.7,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922536942",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8207323,
+            22.6015696
+          ],
+          [
+            72.8209426,
+            22.6017344
+          ],
+          [
+            72.821213,
+            22.6019464
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-922536943",
+        "fromNode": "GRAPH-NODE-0065",
+        "toNode": "GRAPH-NODE-0066",
+        "lengthMeters": 5.37,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-922536943",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 2,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8230174,
+            22.6029308
+          ],
+          [
+            72.8230687,
+            22.6029217
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1225576890",
+        "fromNode": "GRAPH-NODE-0067",
+        "toNode": "GRAPH-NODE-0068",
+        "lengthMeters": 395.49,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1225576890",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8215126,
+            22.5977445
+          ],
+          [
+            72.8213969,
+            22.5979189
+          ],
+          [
+            72.8206879,
+            22.5990113
+          ],
+          [
+            72.8205961,
+            22.5991528
+          ],
+          [
+            72.8204443,
+            22.5991944
+          ],
+          [
+            72.8202644,
+            22.5992438
+          ],
+          [
+            72.8201913,
+            22.5993579
+          ],
+          [
+            72.8200019,
+            22.5996536
+          ],
+          [
+            72.8198934,
+            22.5998231
+          ],
+          [
+            72.8199082,
+            22.5999777
+          ],
+          [
+            72.8198649,
+            22.6000529
+          ],
+          [
+            72.8196913,
+            22.6003546
+          ],
+          [
+            72.8196334,
+            22.6004551
+          ],
+          [
+            72.8195884,
+            22.6005333
+          ],
+          [
+            72.8195149,
+            22.600661
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1506811526",
+        "fromNode": "GRAPH-NODE-0069",
+        "toNode": "GRAPH-NODE-0070",
+        "lengthMeters": 109.97,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1506811526",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202646,
+            22.6025115
+          ],
+          [
+            72.8201774,
+            22.6026056
+          ],
+          [
+            72.8203459,
+            22.6027308
+          ],
+          [
+            72.8205247,
+            22.6028788
+          ],
+          [
+            72.8202151,
+            22.6032197
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1506811527",
+        "fromNode": "GRAPH-NODE-0070",
+        "toNode": "GRAPH-NODE-0071",
+        "lengthMeters": 34.14,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1506811527",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8202151,
+            22.6032197
+          ],
+          [
+            72.8200004,
+            22.6034548
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1506811528",
+        "fromNode": "GRAPH-NODE-0072",
+        "toNode": "GRAPH-NODE-0073",
+        "lengthMeters": 111.44,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1506811528",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8205247,
+            22.6028788
+          ],
+          [
+            72.820915,
+            22.603206
+          ],
+          [
+            72.8205499,
+            22.6035975
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1506811529",
+        "fromNode": "GRAPH-NODE-0074",
+        "toNode": "GRAPH-NODE-0075",
+        "lengthMeters": 71.81,
+        "source": "OPENSTREETMAP_CAMPUS_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1506811529",
+        "authority": "SECONDARY",
+        "class": "service_road",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.820915,
+            22.603206
+          ],
+          [
+            72.8214604,
+            22.6036108
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "edgeId": "ROAD-OSM-1506811512",
+        "fromNode": "GRAPH-NODE-0039",
+        "toNode": "GRAPH-NODE-0001",
+        "lengthMeters": 41.29,
+        "source": "OPENSTREETMAP_ROAD_NETWORK",
+        "sourceId": "ROAD-OSM-1506811512",
+        "authority": "SECONDARY",
+        "class": "service",
+        "verificationStatus": "VERIFIED",
+        "confidence": "HIGH",
+        "accessibility": "UNKNOWN",
+        "componentId": 1,
+        "isPedestrianUsable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8190679,
+            22.603149
+          ],
+          [
+            72.8187876,
+            22.6034159
+          ]
+        ]
+      }
+    }
+  ]
+}

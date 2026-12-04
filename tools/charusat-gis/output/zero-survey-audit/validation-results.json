@@ -1,0 +1,41 @@
+{
+  "validationTimestamp": "2026-10-25T18:51:51.705656+00:00",
+  "crsCheck": {
+    "inputCrs": "EPSG:4326 (WGS84 Lon/Lat)",
+    "projectedCrs": "EPSG:32643 (UTM Zone 43N Gujarat)",
+    "crsValid": true,
+    "methodology": "All geodesic distances computed via planar Euclidean metric in conformal UTM 43N projection"
+  },
+  "aoiBoundaryCheck": {
+    "aoi": {
+      "west": 72.815,
+      "south": 22.596,
+      "east": 72.8315,
+      "north": 22.6095
+    },
+    "totalCandidatesEvaluated": 31,
+    "candidatesInsideAoi": 18,
+    "candidatesOutsideAoi": 0,
+    "candidatesWithNullCoords": 13,
+    "allCoordsInBounds": true
+  },
+  "duplicateCandidatesCheck": {
+    "duplicateCount": 0,
+    "duplicates": [],
+    "hasDuplicates": false
+  },
+  "graphConnectivityCheck": {
+    "totalPlanarNodes": 88,
+    "totalPlanarEdges": 108,
+    "connectedToComponent1Count": 18,
+    "connectedToComponent2Count": 0,
+    "isolatedCount": 0
+  },
+  "facilityEvidenceSummary": {
+    "totalFacilities": 22,
+    "facilitiesWithApproachCandidates": 9,
+    "facilitiesWithNoEvidence": 13,
+    "facilitiesSafeForNavigation": 1,
+    "facilitiesBlockedForDoorNavigation": 21
+  }
+}

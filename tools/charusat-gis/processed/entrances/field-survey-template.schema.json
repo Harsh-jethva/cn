@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CampusNav Field Survey CSV Import Schema",
+  "description": "Validation schema for ground survey batch import records.",
+  "type": "object",
+  "properties": {
+    "facilityId": {
+      "type": "string",
+      "enum": [
+        "CHARUSAT-LOC-ADMIN",
+        "CHARUSAT-LOC-DEPSTAR",
+        "CHARUSAT-LOC-CSPIT-BLDG1",
+        "CHARUSAT-LOC-CSPIT-BLDG3",
+        "CHARUSAT-LOC-RPCP",
+        "CHARUSAT-LOC-PDPIAS",
+        "CHARUSAT-LOC-IIIM",
+        "CHARUSAT-LOC-CMPICA",
+        "CHARUSAT-LOC-ARIP",
+        "CHARUSAT-LOC-MTIN",
+        "CHARUSAT-LOC-WORKSHOP",
+        "CHARUSAT-LOC-GIRLS-HOSTEL",
+        "CHARUSAT-LOC-GATE-ECC",
+        "CHARUSAT-LOC-HOSPITAL",
+        "CHARUSAT-LOC-ANNAPURNA",
+        "CHARUSAT-LOC-CANTEEN",
+        "CHARUSAT-LOC-STAFF-QTR",
+        "CHARUSAT-LOC-ANIMAL-HOUSE",
+        "CHARUSAT-LOC-WATER-WORKS",
+        "CHARUSAT-LOC-OAT",
+        "CHARUSAT-LOC-SPORTS-GROUND",
+        "CHARUSAT-LOC-LAKE"
+      ]
+    },
+    "officialFacilityName": {
+      "type": "string"
+    },
+    "entranceId": {
+      "type": "string",
+      "pattern": "^ENT-[A-Z0-9-]+$"
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": 22.596,
+      "maximum": 22.6095
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": 72.815,
+      "maximum": 72.8315
+    },
+    "gpsAccuracyMeters": {
+      "type": "number",
+      "minimum": 0.01,
+      "maximum": 30.0
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "entranceType": {
+      "type": "string",
+      "enum": [
+        "MAIN_ENTRANCE",
+        "SECONDARY_ENTRANCE",
+        "SERVICE_ENTRANCE",
+        "EMERGENCY_ENTRANCE",
+        "HOSTEL_ENTRANCE",
+        "GATE_ACCESS",
+        "UNKNOWN"
+      ]
+    },
+    "publicAccess": {
+      "type": "string",
+      "enum": [
+        "true",
+        "false",
+        "TRUE",
+        "FALSE"
+      ]
+    },
+    "pedestrianAccessible": {
+      "type": "string",
+      "enum": [
+        "true",
+        "false",
+        "TRUE",
+        "FALSE"
+      ]
+    },
+    "accessibilityStatus": {
+      "type": "string",
+      "enum": [
+        "UNKNOWN",
+        "ACCESSIBLE_VERIFIED",
+        "NOT_ACCESSIBLE_VERIFIED"
+      ]
+    },
+    "photoReference": {
+      "type": "string"
+    },
+    "surveyorId": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "facilityId",
+    "entranceId",
+    "latitude",
+    "longitude",
+    "gpsAccuracyMeters",
+    "entranceType",
+    "accessibilityStatus",
+    "surveyorId"
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "registryMetadata": {
+    "title": "CampusNav \u2014 CHARUSAT Facility Capability & Production-Readiness Registry",
+    "version": "Phase 5 Zero-Survey QA Release",
+    "generatedAt": "2026-10-25T19:17:58.289460+00:00",
+    "policy": "Strict Zero-Physical-Survey & Anti-Fabrication Standards",
+    "totalCanonicalFacilities": 22,
+    "reachableApproachCount": 8,
+    "reachableOuterWaypointCount": 1,
+    "blockedCount": 13,
+    "doorToDoorAuthorizedCount": 0,
+    "wheelchairAccessibleCount": 0,
+    "demonstrationReadiness": "APPROVED_FOR_GIS_DEMO_OUTDOOR_APPROACH_ONLY",
+    "mobileAppProductionReadiness": "NOT_PRODUCTION_READY"
+  },
+  "facilities": [
+    {
+      "facilityId": "CHARUSAT-LOC-ADMIN",
+      "facilityName": "Central Administrative Building",
+      "category": "Administration",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 240.0,
+        "fromInternalServiceGate02": 302.6
+      },
+      "graphComponent": 1,
+      "candidateCount": 4,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811521-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8207097,
+          22.5995234
+        ],
+        "distanceToBuildingFacadeMeters": 7.01,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0015",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 1, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574608",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 7.01m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ANIMAL-HOUSE",
+      "facilityName": "Animal House (Research Facility)",
+      "category": "Research Facility",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-ANIMAL-HOUSE",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 20, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Building perimeter is 3.64m from service road ROAD-OSM-654852060-seg01. Dedicated research facility; no public approach path mapped."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ANNAPURNA",
+      "facilityName": "Tapas Annapurna & Dining Hall 1",
+      "category": "Dining / Food Service",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-ANNAPURNA",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 17-18, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Dining hall is situated 38.92m across open plaza from ROAD-OSM-1506811527. No paved footway mapped in vector sources."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-ARIP",
+      "facilityName": "Ashok & Rita Patel Institute of Physiotherapy",
+      "category": "Academic / Healthcare",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 718.7,
+        "fromInternalServiceGate02": 191.6
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-CSPIT-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8199436,
+          22.6026347
+        ],
+        "distanceToBuildingFacadeMeters": 31.02,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0068",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 9, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574606",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 31.02m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CANTEEN",
+      "facilityName": "Canteen & Gymnasium / Hari Om Food Plaza",
+      "category": "Amenities / Food Service",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-CANTEEN",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 19 & 46, Pages 28-29)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Campus canteen is 29.21m across open courtyard from ROAD-OSM-654852060-seg03. No paved footway mapped in vector sources."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CMPICA",
+      "facilityName": "Smt. Chandaben Mohanbhai Patel Institute of Computer Applications",
+      "category": "Academic / Computer Applications",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 775.2,
+        "fromInternalServiceGate02": 323.7
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811513-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8185436,
+          22.6034236
+        ],
+        "distanceToBuildingFacadeMeters": 0.0,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0080",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 8, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574598",
+        "matchedOverture": true,
+        "confidence": "MEDIUM",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 0.0m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CSPIT-BLDG1",
+      "facilityName": "Chandubhai S Patel Institute of Technology - EE / EC & Computer Engineering",
+      "category": "Academic / Engineering",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 332.8,
+        "fromInternalServiceGate02": 227.1
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811518-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8195628,
+          22.6001427
+        ],
+        "distanceToBuildingFacadeMeters": 0.0,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0023",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 3, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574603",
+        "matchedOverture": true,
+        "confidence": "MEDIUM",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 0.0m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-CSPIT-BLDG3",
+      "facilityName": "Chandubhai S Patel Institute of Technology - Mechanical & Civil Engineering",
+      "category": "Academic / Engineering",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-CSPIT-BLDG3",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 4, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574604",
+        "matchedOverture": true,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Building perimeter is 3.05m from service road ROAD-OSM-654852062, but no dedicated footway or doorway is mapped in OSM or CAD. Anti-fabrication policy prohibits synthesizing entrances without evidence."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-DEPSTAR",
+      "facilityName": "Devang Patel Institute of Advance Technology and Research (DEPSTAR)",
+      "category": "Academic / Engineering",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 366.7,
+        "fromInternalServiceGate02": 187.1
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811516-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.820206,
+          22.6004937
+        ],
+        "distanceToBuildingFacadeMeters": 0.0,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0029",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 2, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574600",
+        "matchedOverture": true,
+        "confidence": "MEDIUM",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 0.0m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-GATE-ECC",
+      "facilityName": "Main Entrance Gate Complex (E.C.C)",
+      "category": "Security / Entry Gate",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-GATE-ECC",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 36, Page 29) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1225577693",
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Perimeter Gatehouse Complex sits directly on main entrance driveway ROAD-OSM-654852052-seg09 (0.00m). Serves as campus entry portal GATE-01 rather than an institutional destination."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-GIRLS-HOSTEL",
+      "facilityName": "CHARUSAT Girls Hostel Complex (KKGH-1, JCPGH-2, GH-3, GH-4)",
+      "category": "Residential / Hostels",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 442.7,
+        "fromInternalServiceGate02": 163.8
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811520-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8193352,
+          22.6011679
+        ],
+        "distanceToBuildingFacadeMeters": 9.17,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0046",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 13-16, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574605",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 9.17m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-HOSPITAL",
+      "facilityName": "CHARUSAT Multi-Speciality Hospital (Ward & Diagnostic Block)",
+      "category": "Healthcare / Hospital",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-HOSPITAL",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Items 71-72, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "CHARUSAT Multi-Speciality Hospital is 356.54m from Component 2 (ROAD-OSM-922536943) and 372.15m from Component 1. External Ramol Road is 15.81m away, but lacks connecting pedestrian ways and has a 15.61m gap to campus core."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-IIIM",
+      "facilityName": "Indukaka Ipcowala Institute of Management",
+      "category": "Academic / Management",
+      "capabilityStatus": "REACHABLE_OUTER_WAYPOINT",
+      "allowedNavigationModes": [
+        "ZONAL_PROMENADE_WAYPOINT_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 697.6,
+        "fromInternalServiceGate02": 243.2
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-CAD-RADIAL-IIIM-END",
+        "spatialRole": "OUTER_PROMENADE_WAYPOINT",
+        "coordinates": [
+          72.822236,
+          22.6005851
+        ],
+        "distanceToBuildingFacadeMeters": 118.75,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0032",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 7, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574601",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outer promenade terminus. Point is located 118.75m from building; does not provide direct facade arrival. Door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-LAKE",
+      "facilityName": "Campus Retention Lake / Stormwater Catchment",
+      "category": "Water Body",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-LAKE",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "POI-Lake",
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Stormwater catchment lake retention basin. Shoreline is 16.07m from CAD promenade corridor; no pedestrian access point mapped."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-MTIN",
+      "facilityName": "Manikaka Topawala Institute of Nursing",
+      "category": "Academic / Nursing",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 828.0,
+        "fromInternalServiceGate02": 325.0
+      },
+      "graphComponent": 1,
+      "candidateCount": 1,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-CAD-VISTA-MAIN-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.8210693,
+          22.60385
+        ],
+        "distanceToBuildingFacadeMeters": 32.06,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0085",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "HCP Architectural Master Plan CAD (raw/official/site-plan/charusat_site_plan_page31_Image181.jpg)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 10, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574607",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 32.06m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-OAT",
+      "facilityName": "Open Air Theater (Technology Zone)",
+      "category": "Assembly / Theater",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-OAT",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 22, Page 28)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Open Air Theater borders CAD promenade corridor PED-CAD-LAKE-PROMENADE-seg01 (0.00m), but promenade terminates at RPCP with no mapped OAT entrance feature."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-PDPIAS",
+      "facilityName": "P D Patel Institute of Applied Sciences",
+      "category": "Academic / Applied Sciences",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-PDPIAS",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 6, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574599",
+        "matchedOverture": true,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Footway PED-OSM-1506811520 touches south boundary, but footway terminus is 25.3m away near Girls Hostel. No mapped footway branches to PDPIAS facade."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-RPCP",
+      "facilityName": "Ramanbhai Patel College of Pharmacy",
+      "category": "Academic / Pharmacy",
+      "capabilityStatus": "REACHABLE_APPROACH",
+      "allowedNavigationModes": [
+        "OUTDOOR_APPROACH_GUIDANCE"
+      ],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": "GATE-01",
+      "internalServiceGate": "GATE-02",
+      "walkingDistanceMeters": {
+        "fromPublicGate01": 231.9,
+        "fromInternalServiceGate02": 368.3
+      },
+      "graphComponent": 1,
+      "candidateCount": 3,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-CAND-PED-OSM-1506811525-END",
+        "spatialRole": "FACILITY_APPROACH_CANDIDATE",
+        "coordinates": [
+          72.820313,
+          22.5989379
+        ],
+        "distanceToBuildingFacadeMeters": 14.15,
+        "distanceToNearestWalkableEdgeMeters": 0.0,
+        "nearestPlanarNodeId": "PLANAR-NODE-0005",
+        "distanceToPlanarNodeMeters": 0.0
+      },
+      "evidenceProvenance": {
+        "source": "OpenStreetMap Footway Network (raw/osm/pedestrian_paths.geojson)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 5, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574602",
+        "matchedOverture": true,
+        "confidence": "LOW",
+        "verificationStatus": "UNVERIFIED_CANDIDATE"
+      },
+      "blockageAndLimitationNotes": "Reachable outdoor approach candidate located 14.15m from building perimeter. Exact physical door leaf is unverified on-ground; door-to-door routing blocked."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-SPORTS-GROUND",
+      "facilityName": "Main Sports Ground (Athletics & Cricket Oval)",
+      "category": "Sports / Outdoor Facility",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-SPORTS-GROUND",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 58, Page 30) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "POI-Ground",
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Main athletic oval is 121.00m from Component 1 edge ROAD-OSM-654852052-seg09. South boundary touches State Highway SH139, but highway is external to campus fence."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-STAFF-QTR",
+      "facilityName": "Staff Quarters 1",
+      "category": "Residential",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-STAFF-QTR",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 62, Page 30)",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Staff residential quarters located 671.60m from Component 1 edge. Eastern perimeter zone entirely lacking mapped pedestrian walkways in vector datasets."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-WATER-WORKS",
+      "facilityName": "Chanchalben Jivabhai Patel Water Works & Overhead Tank",
+      "category": "Utilities",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-WATER-WORKS",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 37, Page 29) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": null,
+        "matchedOverture": false,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Utility pump house and overhead tank 5.86m from service road ROAD-OSM-1506811527. Restricted infrastructure, no pedestrian approach path mapped."
+    },
+    {
+      "facilityId": "CHARUSAT-LOC-WORKSHOP",
+      "facilityName": "Central Engineering Workshop",
+      "category": "Academic Support / Workshop",
+      "capabilityStatus": "BLOCKED_NO_TRACEABLE_PATH",
+      "allowedNavigationModes": [],
+      "doorToDoorAuthorization": false,
+      "wheelchairAccessibility": "UNKNOWN",
+      "publicIngressGate": null,
+      "internalServiceGate": null,
+      "walkingDistanceMeters": {
+        "fromPublicGate01": null,
+        "fromInternalServiceGate02": null
+      },
+      "graphComponent": null,
+      "candidateCount": 0,
+      "primaryAccessPoint": {
+        "candidateId": "ENT-NOEVID-CHARUSAT-LOC-WORKSHOP",
+        "spatialRole": "NO_EVIDENCE",
+        "coordinates": null,
+        "distanceToBuildingFacadeMeters": null,
+        "distanceToNearestWalkableEdgeMeters": null,
+        "nearestPlanarNodeId": null,
+        "distanceToPlanarNodeMeters": null
+      },
+      "evidenceProvenance": {
+        "source": "None (No connected footway or doorway mapped)",
+        "sourceDocument": "Green_Audit_Report.pdf (Annexure-V, Item 11, Page 28) & charusat_official_campus_map.jpg",
+        "matchedOsmWayId": "1340574611",
+        "matchedOverture": true,
+        "confidence": "NO_EVIDENCE",
+        "verificationStatus": "NO_EVIDENCE"
+      },
+      "blockageAndLimitationNotes": "Central Engineering Workshop is 5.15m from ROAD-OSM-654852060-seg03. No dedicated footway or door mapped."
+    }
+  ]
+}
