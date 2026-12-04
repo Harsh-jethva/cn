@@ -63,11 +63,8 @@ COPY --chown=node:node --from=builder /app/package.json ./package.json
 COPY --chown=node:node --from=builder /app/pnpm-workspace.yaml ./pnpm-workspace.yaml
 
 # Copy internal packages (package manifests and compiled dist trees)
-COPY --chown=node:node --from=builder /app/packages/config/package.json ./packages/config/package.json
-COPY --chown=node:node --from=builder /app/packages/config/dist ./packages/config/dist
-
-COPY --chown=node:node --from=builder /app/packages/shared/package.json ./packages/shared/package.json
-COPY --chown=node:node --from=builder /app/packages/shared/dist ./packages/shared/dist
+COPY --chown=node:node --from=builder /app/packages/config ./packages/config
+COPY --chown=node:node --from=builder /app/packages/shared ./packages/shared
 
 COPY --chown=node:node --from=builder /app/packages/navigation/package.json ./packages/navigation/package.json
 COPY --chown=node:node --from=builder /app/packages/navigation/dist ./packages/navigation/dist
